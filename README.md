@@ -2,6 +2,10 @@
 
 A discrete-state recurrent neural network compiled directly into a **296 KB OpenType `.woff2` font** (`.ttf` also included). Zero JavaScript rewrites your text: HarfBuzz and Apple CoreText execute the RNN live inside OpenType `GSUB` shaping tables and inject contextual color emojis while keeping the underlying text 100% plain ASCII.
 
+## Live Interactive Slack Clone
+
+Try **Emojipasta Neural Sans** live in a full Slack clone (with `Off | Mild | Medium | Spicy` switcher, shimmer animation, live message sending, reactions, threads, and a Plain ASCII byte inspector) at **https://karavil.github.io/emojipasta/** (or open the RNN State X-Ray at **https://karavil.github.io/emojipasta/xray.html**).
+
 ## Highlights
 
 - **296 KB `.woff2` / 513 KB `.ttf`** built on Inter Regular with 86 embedded color `sbix` emoji glyphs
