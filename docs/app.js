@@ -278,7 +278,8 @@
     $('app').setAttribute('data-level', lvl);
     var btns = document.querySelectorAll('.ep-btn');
     for (var i = 0; i < btns.length; i++) {
-      btns[i].classList.toggle('active', btns[i].getAttribute('data-level') === lvl);
+      if (btns[i].getAttribute('data-level') === lvl) btns[i].classList.add('active');
+      else btns[i].classList.remove('active');
     }
     $('liveFeatBadge').textContent = 'font-feature-settings: ' + FEAT_STR[lvl];
     if (animate && changed) {
@@ -652,6 +653,17 @@
   document.querySelectorAll('[data-insert]').forEach(function(btn) {
     btn.addEventListener('click', function() { typeIntoComposer(btn.getAttribute('data-insert')); });
   });
+
+  // Keep iOS Safari header pinned cleanly when the virtual keyboard opens
+  if (window.visualViewport) {
+    var syncViewport = function() {
+      document.documentElement.style.setProperty('--vvh', window.visualViewport.height + 'px');
+      window.scrollTo(0, 0);
+    };
+    window.visualViewport.addEventListener('resize', syncViewport);
+    window.visualViewport.addEventListener('scroll', syncViewport);
+    syncViewport();
+  }
 
   selectChannel('eng-standup', false);
   setLevel('mild', false);
