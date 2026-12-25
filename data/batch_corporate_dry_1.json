@@ -1,0 +1,632 @@
+[
+  {
+    "t": "The Q4 roadmap remains unchanged pending one additional review of the unchanged roadmap.",
+    "v": 1,
+    "w": [
+      [
+        "roadmap",
+        "WORK_LAPTOP"
+      ],
+      [
+        "review",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Quarterly reports were submitted on time, which required no further explanation.",
+    "v": 1,
+    "w": [
+      [
+        "reports",
+        "WORK_LAPTOP"
+      ],
+      [
+        "time",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The database migration completed after the database migration had been approved.",
+    "v": 1,
+    "w": [
+      [
+        "database",
+        "BUG_CODE"
+      ],
+      [
+        "migration",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Latency is within tolerance, although the tolerance was revised this morning.",
+    "v": 1,
+    "w": [
+      [
+        "latency",
+        "STRESS_SIREN"
+      ],
+      [
+        "tolerance",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Compliance confirmed that the required compliance documentation was present in the folder.",
+    "v": 1,
+    "w": [
+      [
+        "compliance",
+        "CHECK_YES"
+      ],
+      [
+        "documentation",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The invoice was processed according to the process for processing invoices.",
+    "v": 1,
+    "w": [
+      [
+        "invoice",
+        "MONEY_CASH"
+      ],
+      [
+        "processed",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "The sync began at the scheduled time and concluded without an agenda item.",
+    "v": 0,
+    "w": [
+      [
+        "sync",
+        "WORK_LAPTOP"
+      ],
+      [
+        "time",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Calendar availability was reviewed before the calendar invitation was sent.",
+    "v": 1,
+    "w": [
+      [
+        "calendar",
+        "TIME_CLOCK"
+      ],
+      [
+        "invitation",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The standup ended when all participants had completed their updates.",
+    "v": 0,
+    "w": [
+      [
+        "standup",
+        "WORK_LAPTOP"
+      ],
+      [
+        "updates",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "The Q4 roadmap contains several priorities, each marked as a priority.",
+    "v": 1,
+    "w": [
+      [
+        "roadmap",
+        "WORK_LAPTOP"
+      ],
+      [
+        "priorities",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Quarterly reports include the quarter, the reporting period, and the report date.",
+    "v": 1,
+    "w": [
+      [
+        "reports",
+        "WORK_LAPTOP"
+      ],
+      [
+        "date",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Database migration testing passed after the test results were entered into the database.",
+    "v": 1,
+    "w": [
+      [
+        "database",
+        "BUG_CODE"
+      ],
+      [
+        "testing",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "Latency increased slightly during the test and was recorded as slightly increased.",
+    "v": 1,
+    "w": [
+      [
+        "latency",
+        "STRESS_SIREN"
+      ],
+      [
+        "test",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "Compliance review found no issues, subject to the usual review of the findings.",
+    "v": 1,
+    "w": [
+      [
+        "compliance",
+        "CHECK_YES"
+      ],
+      [
+        "review",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The invoice total matches the total displayed in the invoice system.",
+    "v": 1,
+    "w": [
+      [
+        "invoice",
+        "MONEY_CASH"
+      ],
+      [
+        "matches",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "The sync was postponed to permit a more convenient time for the sync.",
+    "v": 1,
+    "w": [
+      [
+        "sync",
+        "WORK_LAPTOP"
+      ],
+      [
+        "time",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Calendars were aligned after the meeting was moved to an aligned calendar slot.",
+    "v": 1,
+    "w": [
+      [
+        "calendars",
+        "TIME_CLOCK"
+      ],
+      [
+        "meeting",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The standup covered blockers, none of which blocked the scheduled standup.",
+    "v": 0,
+    "w": [
+      [
+        "standup",
+        "WORK_LAPTOP"
+      ],
+      [
+        "blockers",
+        "STRESS_SIREN"
+      ]
+    ]
+  },
+  {
+    "t": "Q4 roadmap ownership is assigned to the person responsible for roadmap ownership.",
+    "v": 1,
+    "w": [
+      [
+        "roadmap",
+        "WORK_LAPTOP"
+      ],
+      [
+        "ownership",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "Quarterly reports remain draft until someone changes their status from draft.",
+    "v": 1,
+    "w": [
+      [
+        "reports",
+        "WORK_LAPTOP"
+      ],
+      [
+        "draft",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The database migration plan includes a plan for migrating the database.",
+    "v": 1,
+    "w": [
+      [
+        "database",
+        "BUG_CODE"
+      ],
+      [
+        "plan",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Latency measurements are available in the measurement file, as previously measured.",
+    "v": 1,
+    "w": [
+      [
+        "latency",
+        "STRESS_SIREN"
+      ],
+      [
+        "measurements",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "Compliance training is complete for employees who completed the compliance training.",
+    "v": 1,
+    "w": [
+      [
+        "compliance",
+        "CHECK_YES"
+      ],
+      [
+        "training",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Invoices due this quarter appear in the quarterly invoice report for review.",
+    "v": 1,
+    "w": [
+      [
+        "invoices",
+        "MONEY_CASH"
+      ],
+      [
+        "quarter",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The sync notes were saved in the folder containing the notes from sync.",
+    "v": 0,
+    "w": [
+      [
+        "sync",
+        "WORK_LAPTOP"
+      ],
+      [
+        "notes",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "Calendar conflicts were resolved by selecting a time without a calendar conflict.",
+    "v": 1,
+    "w": [
+      [
+        "calendar",
+        "TIME_CLOCK"
+      ],
+      [
+        "conflicts",
+        "STRESS_SIREN"
+      ]
+    ]
+  },
+  {
+    "t": "The standup began with a brief statement that the standup would begin.",
+    "v": 0,
+    "w": [
+      [
+        "standup",
+        "WORK_LAPTOP"
+      ],
+      [
+        "statement",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The Q4 roadmap review is scheduled after the review that scheduled the roadmap.",
+    "v": 1,
+    "w": [
+      [
+        "roadmap",
+        "WORK_LAPTOP"
+      ],
+      [
+        "scheduled",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Quarterly report figures were verified against the figures in the quarterly report.",
+    "v": 1,
+    "w": [
+      [
+        "report",
+        "WORK_LAPTOP"
+      ],
+      [
+        "figures",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "Database migration access remains limited to users with database migration access.",
+    "v": 1,
+    "w": [
+      [
+        "database",
+        "BUG_CODE"
+      ],
+      [
+        "access",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "Latency alerts are enabled, including alerts for latency that remains within tolerance.",
+    "v": 1,
+    "w": [
+      [
+        "latency",
+        "STRESS_SIREN"
+      ],
+      [
+        "alerts",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Compliance evidence was uploaded to the evidence folder and marked as evidence.",
+    "v": 1,
+    "w": [
+      [
+        "compliance",
+        "CHECK_YES"
+      ],
+      [
+        "evidence",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The invoice approval process is awaiting approval from the assigned approver.",
+    "v": 1,
+    "w": [
+      [
+        "invoice",
+        "MONEY_CASH"
+      ],
+      [
+        "approval",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The sync agenda lists agenda items in the order they were listed.",
+    "v": 0,
+    "w": [
+      [
+        "sync",
+        "WORK_LAPTOP"
+      ],
+      [
+        "agenda",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Calendar reminders were sent to everyone whose calendar included the meeting.",
+    "v": 0,
+    "w": [
+      [
+        "calendar",
+        "TIME_CLOCK"
+      ],
+      [
+        "reminders",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "Standup attendance was recorded for attendees present during the attendance check.",
+    "v": 0,
+    "w": [
+      [
+        "standup",
+        "WORK_LAPTOP"
+      ],
+      [
+        "attendance",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "The Q4 roadmap is ready for circulation once circulation has been authorized.",
+    "v": 1,
+    "w": [
+      [
+        "roadmap",
+        "WORK_LAPTOP"
+      ],
+      [
+        "ready",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "Quarterly reports were archived in the archive designated for quarterly reports.",
+    "v": 1,
+    "w": [
+      [
+        "reports",
+        "WORK_LAPTOP"
+      ],
+      [
+        "archived",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "Database migration rollback instructions are documented in the migration instructions.",
+    "v": 1,
+    "w": [
+      [
+        "database",
+        "BUG_CODE"
+      ],
+      [
+        "rollback",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Latency remains stable at the current level, which is currently considered stable.",
+    "v": 1,
+    "w": [
+      [
+        "latency",
+        "STRESS_SIREN"
+      ],
+      [
+        "stable",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "Compliance exceptions were logged, then reviewed for exceptions to the logging policy.",
+    "v": 1,
+    "w": [
+      [
+        "compliance",
+        "CHECK_YES"
+      ],
+      [
+        "exceptions",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Invoice reconciliation is complete, subject to reconciliation of the remaining invoices.",
+    "v": 1,
+    "w": [
+      [
+        "invoice",
+        "MONEY_CASH"
+      ],
+      [
+        "reconciliation",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "The sync will resume when the sync owner returns to the sync.",
+    "v": 0,
+    "w": [
+      [
+        "sync",
+        "WORK_LAPTOP"
+      ],
+      [
+        "owner",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Calendar holds were placed for a meeting that has not yet been scheduled.",
+    "v": 1,
+    "w": [
+      [
+        "calendar",
+        "TIME_CLOCK"
+      ],
+      [
+        "meeting",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The standup concluded with no decisions, which were noted in the meeting record.",
+    "v": 0,
+    "w": [
+      [
+        "standup",
+        "WORK_LAPTOP"
+      ],
+      [
+        "decisions",
+        "CHECK_YES"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,724 @@
+[
+  {
+    "t": "I will be there soon.",
+    "v": 0,
+    "w": [
+      [
+        "there",
+        "TIME_CLOCK"
+      ],
+      [
+        "soon",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The package arrived this morning.",
+    "v": 0,
+    "w": [
+      [
+        "package",
+        "CHECK_YES"
+      ],
+      [
+        "morning",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "I left my keys upstairs.",
+    "v": 0,
+    "w": [
+      [
+        "left",
+        "TIME_CLOCK"
+      ],
+      [
+        "keys",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "The blue folder is yours.",
+    "v": 0,
+    "w": [
+      [
+        "folder",
+        "WORK_LAPTOP"
+      ],
+      [
+        "yours",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "We can meet after lunch.",
+    "v": 0,
+    "w": [
+      [
+        "meet",
+        "CHECK_YES"
+      ],
+      [
+        "lunch",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "Your message came through clearly.",
+    "v": 0,
+    "w": [
+      [
+        "message",
+        "CHECK_YES"
+      ],
+      [
+        "clearly",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "The bus stops outside here.",
+    "v": 0,
+    "w": [
+      [
+        "bus",
+        "TIME_CLOCK"
+      ],
+      [
+        "outside",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "I saved a seat for you.",
+    "v": 0,
+    "w": [
+      [
+        "saved",
+        "CHECK_YES"
+      ],
+      [
+        "seat",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "My inbox keeps filling up.",
+    "v": 1,
+    "w": [
+      [
+        "inbox",
+        "WORK_LAPTOP"
+      ],
+      [
+        "filling",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "I still have three deadlines.",
+    "v": 1,
+    "w": [
+      [
+        "deadlines",
+        "TIME_CLOCK"
+      ],
+      [
+        "three",
+        "STRESS_SIREN"
+      ]
+    ]
+  },
+  {
+    "t": "This spreadsheet needs another review.",
+    "v": 1,
+    "w": [
+      [
+        "spreadsheet",
+        "WORK_LAPTOP"
+      ],
+      [
+        "review",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The meeting ran over again.",
+    "v": 1,
+    "w": [
+      [
+        "meeting",
+        "WORK_LAPTOP"
+      ],
+      [
+        "over",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Coffee is keeping me functional.",
+    "v": 1,
+    "w": [
+      [
+        "coffee",
+        "COFFEE_TIRED"
+      ],
+      [
+        "functional",
+        "COFFEE_TIRED"
+      ]
+    ]
+  },
+  {
+    "t": "I need to finish these slides.",
+    "v": 1,
+    "w": [
+      [
+        "finish",
+        "TIME_CLOCK"
+      ],
+      [
+        "slides",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The printer jammed before my presentation.",
+    "v": 1,
+    "w": [
+      [
+        "printer",
+        "WORK_LAPTOP"
+      ],
+      [
+        "jammed",
+        "STRESS_SIREN"
+      ]
+    ]
+  },
+  {
+    "t": "I am checking the numbers twice.",
+    "v": 1,
+    "w": [
+      [
+        "checking",
+        "WORK_LAPTOP"
+      ],
+      [
+        "twice",
+        "STRESS_SIREN"
+      ]
+    ]
+  },
+  {
+    "t": "My sandwich just betrayed me.",
+    "v": 2,
+    "w": [
+      [
+        "sandwich",
+        "FOOD_YUM"
+      ],
+      [
+        "betrayed",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "The socks are plotting something.",
+    "v": 2,
+    "w": [
+      [
+        "socks",
+        "EYES_SUS"
+      ],
+      [
+        "plotting",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "I accidentally waved at a lamp.",
+    "v": 2,
+    "w": [
+      [
+        "accidentally",
+        "SILLY_CLOWN"
+      ],
+      [
+        "lamp",
+        "LAUGH_ROFL"
+      ]
+    ]
+  },
+  {
+    "t": "This tiny spoon means business.",
+    "v": 2,
+    "w": [
+      [
+        "tiny",
+        "SILLY_CLOWN"
+      ],
+      [
+        "spoon",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "My cat stole the warm chair.",
+    "v": 2,
+    "w": [
+      [
+        "cat",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "stole",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "The toaster has excellent timing.",
+    "v": 2,
+    "w": [
+      [
+        "toaster",
+        "SILLY_CLOWN"
+      ],
+      [
+        "timing",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "I wore mismatched shoes again.",
+    "v": 2,
+    "w": [
+      [
+        "mismatched",
+        "SILLY_CLOWN"
+      ],
+      [
+        "shoes",
+        "LAUGH_ROFL"
+      ]
+    ]
+  },
+  {
+    "t": "That pigeon looked oddly confident.",
+    "v": 2,
+    "w": [
+      [
+        "pigeon",
+        "SILLY_CLOWN"
+      ],
+      [
+        "confident",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "You absolutely nailed that presentation today.",
+    "v": 3,
+    "w": [
+      [
+        "nailed",
+        "FIRE_HYPE"
+      ],
+      [
+        "presentation",
+        "STAR_AMAZING"
+      ],
+      [
+        "today",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "Your progress is seriously impressive.",
+    "v": 3,
+    "w": [
+      [
+        "progress",
+        "STAR_AMAZING"
+      ],
+      [
+        "impressive",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "That idea could change everything.",
+    "v": 3,
+    "w": [
+      [
+        "idea",
+        "BRAIN_SMART"
+      ],
+      [
+        "everything",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "You handled that like a pro.",
+    "v": 3,
+    "w": [
+      [
+        "handled",
+        "FIRE_HYPE"
+      ],
+      [
+        "pro",
+        "CROWN_KING"
+      ]
+    ]
+  },
+  {
+    "t": "This team is on fire today.",
+    "v": 3,
+    "w": [
+      [
+        "team",
+        "FIRE_HYPE"
+      ],
+      [
+        "fire",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "You made that difficult look easy.",
+    "v": 3,
+    "w": [
+      [
+        "difficult",
+        "MUSCLE_HARD"
+      ],
+      [
+        "easy",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "Big win, and you earned it.",
+    "v": 3,
+    "w": [
+      [
+        "win",
+        "FIRE_HYPE"
+      ],
+      [
+        "earned",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "Your confidence really suits you.",
+    "v": 3,
+    "w": [
+      [
+        "confidence",
+        "CROWN_KING"
+      ],
+      [
+        "suits",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "I keep smiling at your messages.",
+    "v": 4,
+    "w": [
+      [
+        "smiling",
+        "HEART_LOVE"
+      ],
+      [
+        "your",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "You have a very charming laugh.",
+    "v": 4,
+    "w": [
+      [
+        "charming",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "laugh",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "Save me the seat beside you.",
+    "v": 4,
+    "w": [
+      [
+        "save",
+        "HEART_LOVE"
+      ],
+      [
+        "beside",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "You looked lovely in that photo.",
+    "v": 4,
+    "w": [
+      [
+        "lovely",
+        "HEART_LOVE"
+      ],
+      [
+        "photo",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "I might be flirting a little.",
+    "v": 4,
+    "w": [
+      [
+        "flirting",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "little",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "Your goodnight texts are dangerous.",
+    "v": 4,
+    "w": [
+      [
+        "goodnight",
+        "BED_NIGHT"
+      ],
+      [
+        "dangerous",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "Come sit closer, if you like.",
+    "v": 4,
+    "w": [
+      [
+        "closer",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "like",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "You make ordinary days feel brighter.",
+    "v": 4,
+    "w": [
+      [
+        "ordinary",
+        "HEART_LOVE"
+      ],
+      [
+        "brighter",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "I would love a lingering kiss.",
+    "v": 4,
+    "w": [
+      [
+        "love",
+        "HEART_LOVE"
+      ],
+      [
+        "lingering",
+        "LIPS_KISS"
+      ],
+      [
+        "kiss",
+        "LIPS_KISS"
+      ]
+    ]
+  },
+  {
+    "t": "That look is making me blush.",
+    "v": 5,
+    "w": [
+      [
+        "look",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "blush",
+        "HOT_SWEAT"
+      ]
+    ]
+  },
+  {
+    "t": "Stay close and keep teasing me.",
+    "v": 5,
+    "w": [
+      [
+        "close",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "teasing",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "You are trouble after dark.",
+    "v": 5,
+    "w": [
+      [
+        "trouble",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "dark",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "I like where this evening is going.",
+    "v": 5,
+    "w": [
+      [
+        "evening",
+        "BED_NIGHT"
+      ],
+      [
+        "going",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "Your voice has me distracted.",
+    "v": 5,
+    "w": [
+      [
+        "voice",
+        "HOT_SWEAT"
+      ],
+      [
+        "distracted",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "Come closer; I have a secret.",
+    "v": 5,
+    "w": [
+      [
+        "closer",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "secret",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "You make this tension feel delicious.",
+    "v": 5,
+    "w": [
+      [
+        "tension",
+        "HOT_SWEAT"
+      ],
+      [
+        "delicious",
+        "TONGUE_TASTE"
+      ]
+    ]
+  },
+  {
+    "t": "Keep that mischievous smile for me.",
+    "v": 5,
+    "w": [
+      [
+        "mischievous",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "smile",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "I am tempted to steal another kiss.",
+    "v": 5,
+    "w": [
+      [
+        "tempted",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "kiss",
+        "LIPS_KISS"
+      ]
+    ]
+  },
+  {
+    "t": "Tonight, I want your full attention.",
+    "v": 5,
+    "w": [
+      [
+        "tonight",
+        "BED_NIGHT"
+      ],
+      [
+        "attention",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  }
+]

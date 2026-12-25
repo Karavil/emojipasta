@@ -1,0 +1,798 @@
+[
+  {
+    "t": "Dim the lights and come a little closer; I have a secret for your ear.",
+    "v": 4,
+    "w": [
+      [
+        "lights",
+        "BED_NIGHT"
+      ],
+      [
+        "closer",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "secret",
+        "EYES_SUS"
+      ],
+      [
+        "ear",
+        "LIPS_KISS"
+      ]
+    ]
+  },
+  {
+    "t": "You keep smiling like that, and my carefully planned goodnight gets delayed again.",
+    "v": 4,
+    "w": [
+      [
+        "smiling",
+        "HEART_LOVE"
+      ],
+      [
+        "goodnight",
+        "BED_NIGHT"
+      ],
+      [
+        "delayed",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Stay a while; the rain is loud, and your shoulder looks wonderfully convenient.",
+    "v": 4,
+    "w": [
+      [
+        "rain",
+        "OCEAN_WET"
+      ],
+      [
+        "shoulder",
+        "HEART_LOVE"
+      ],
+      [
+        "convenient",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "I was going to behave, but then you leaned in close to whisper.",
+    "v": 4,
+    "w": [
+      [
+        "behave",
+        "EYES_SUS"
+      ],
+      [
+        "leaned",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "whisper",
+        "LIPS_KISS"
+      ]
+    ]
+  },
+  {
+    "t": "That little glance should come with a warning label and better lighting.",
+    "v": 4,
+    "w": [
+      [
+        "glance",
+        "EYES_SUS"
+      ],
+      [
+        "warning",
+        "STRESS_SIREN"
+      ],
+      [
+        "lighting",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "Lock the door, pick a song, and pretend we are not avoiding bedtime.",
+    "v": 4,
+    "w": [
+      [
+        "door",
+        "BED_NIGHT"
+      ],
+      [
+        "song",
+        "MUSIC_GAME"
+      ],
+      [
+        "bedtime",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Your hand brushed mine, and suddenly this ordinary evening has excellent plot twists.",
+    "v": 4,
+    "w": [
+      [
+        "hand",
+        "HEART_LOVE"
+      ],
+      [
+        "evening",
+        "BED_NIGHT"
+      ],
+      [
+        "plot",
+        "EYES_SUS"
+      ],
+      [
+        "twists",
+        "MIND_BLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "Come sit beside me; the couch is large, but I have other preferences.",
+    "v": 4,
+    "w": [
+      [
+        "sit",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "couch",
+        "BED_NIGHT"
+      ],
+      [
+        "preferences",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "I can lend you my jacket, provided you return it personally tomorrow morning.",
+    "v": 4,
+    "w": [
+      [
+        "jacket",
+        "HEART_LOVE"
+      ],
+      [
+        "personally",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "morning",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The candles are flickering, and you are making it difficult to remember dinner.",
+    "v": 4,
+    "w": [
+      [
+        "candles",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "difficult",
+        "STRESS_SIREN"
+      ],
+      [
+        "dinner",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "You are standing awfully close for someone who claims to need directions.",
+    "v": 4,
+    "w": [
+      [
+        "close",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "directions",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "Trace that little smile again; I want to study the evidence thoroughly.",
+    "v": 4,
+    "w": [
+      [
+        "smile",
+        "HEART_LOVE"
+      ],
+      [
+        "study",
+        "BRAIN_SMART"
+      ],
+      [
+        "evidence",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "I saved you the window seat, though the view beside me is better.",
+    "v": 4,
+    "w": [
+      [
+        "saved",
+        "HEART_LOVE"
+      ],
+      [
+        "window",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "view",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "Your voice is unfairly smooth, and my train of thought just missed its stop.",
+    "v": 4,
+    "w": [
+      [
+        "voice",
+        "LIPS_KISS"
+      ],
+      [
+        "smooth",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "train",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Stay until the stars come out; I promise the conversation gets even more interesting.",
+    "v": 4,
+    "w": [
+      [
+        "stay",
+        "BED_NIGHT"
+      ],
+      [
+        "stars",
+        "STAR_AMAZING"
+      ],
+      [
+        "interesting",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "You tucked your hair behind one ear, and now I have forgotten my question.",
+    "v": 4,
+    "w": [
+      [
+        "hair",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "ear",
+        "LIPS_KISS"
+      ],
+      [
+        "forgotten",
+        "MIND_BLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "Perhaps we should take the long way home; the night has excellent timing.",
+    "v": 4,
+    "w": [
+      [
+        "home",
+        "HEART_LOVE"
+      ],
+      [
+        "night",
+        "BED_NIGHT"
+      ],
+      [
+        "timing",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Your perfume arrived before you did, and it has been distracting me all evening.",
+    "v": 4,
+    "w": [
+      [
+        "perfume",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "distracting",
+        "MIND_BLOWN"
+      ],
+      [
+        "evening",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "I like how your knee keeps finding mine beneath this very innocent table.",
+    "v": 4,
+    "w": [
+      [
+        "knee",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "finding",
+        "EYES_SUS"
+      ],
+      [
+        "innocent",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "Give me that look again, and I may forget how to act casual.",
+    "v": 4,
+    "w": [
+      [
+        "look",
+        "EYES_SUS"
+      ],
+      [
+        "forget",
+        "MIND_BLOWN"
+      ],
+      [
+        "casual",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "The playlist is slow, the room is warm, and you are dangerously charming.",
+    "v": 4,
+    "w": [
+      [
+        "playlist",
+        "MUSIC_GAME"
+      ],
+      [
+        "warm",
+        "HOT_SWEAT"
+      ],
+      [
+        "charming",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "I could listen to you all night, especially when you lower your voice.",
+    "v": 4,
+    "w": [
+      [
+        "listen",
+        "LIPS_KISS"
+      ],
+      [
+        "night",
+        "BED_NIGHT"
+      ],
+      [
+        "voice",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "You brought dessert, so naturally I am reconsidering my plans to leave early.",
+    "v": 4,
+    "w": [
+      [
+        "dessert",
+        "FOOD_YUM"
+      ],
+      [
+        "plans",
+        "EYES_SUS"
+      ],
+      [
+        "leave",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "Keep your coat here; it gives you a very respectable excuse to return.",
+    "v": 4,
+    "w": [
+      [
+        "coat",
+        "HEART_LOVE"
+      ],
+      [
+        "excuse",
+        "EYES_SUS"
+      ],
+      [
+        "return",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "You brushed my collar, and my composure immediately filed for a vacation.",
+    "v": 4,
+    "w": [
+      [
+        "collar",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "composure",
+        "MIND_BLOWN"
+      ],
+      [
+        "vacation",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "We could watch the movie, or we could keep pretending to choose one.",
+    "v": 4,
+    "w": [
+      [
+        "movie",
+        "MUSIC_GAME"
+      ],
+      [
+        "pretending",
+        "EYES_SUS"
+      ],
+      [
+        "choose",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "I left the door unlocked, but only because I hoped you would knock.",
+    "v": 4,
+    "w": [
+      [
+        "door",
+        "BED_NIGHT"
+      ],
+      [
+        "hoped",
+        "HEART_LOVE"
+      ],
+      [
+        "knock",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "Your laugh is contagious, and your shoulder is suspiciously close to mine.",
+    "v": 4,
+    "w": [
+      [
+        "laugh",
+        "LAUGH_ROFL"
+      ],
+      [
+        "shoulder",
+        "HEART_LOVE"
+      ],
+      [
+        "close",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "The tea can steep longer; I would rather hear what you are thinking.",
+    "v": 4,
+    "w": [
+      [
+        "tea",
+        "DRINK_PARTY"
+      ],
+      [
+        "hear",
+        "LIPS_KISS"
+      ],
+      [
+        "thinking",
+        "BRAIN_SMART"
+      ]
+    ]
+  },
+  {
+    "t": "Come closer and tell me why you keep looking at my mouth.",
+    "v": 4,
+    "w": [
+      [
+        "closer",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "looking",
+        "EYES_SUS"
+      ],
+      [
+        "mouth",
+        "LIPS_KISS"
+      ]
+    ]
+  },
+  {
+    "t": "Your goodbye was lovely, but the pause afterward was even more persuasive.",
+    "v": 4,
+    "w": [
+      [
+        "goodbye",
+        "SAD_BROKEN"
+      ],
+      [
+        "pause",
+        "TIME_CLOCK"
+      ],
+      [
+        "persuasive",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "I bought extra blankets; the forecast mentioned a high chance of lingering.",
+    "v": 4,
+    "w": [
+      [
+        "blankets",
+        "BED_NIGHT"
+      ],
+      [
+        "forecast",
+        "EYES_SUS"
+      ],
+      [
+        "lingering",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "The elevator stopped between floors, and somehow neither of us seemed concerned.",
+    "v": 4,
+    "w": [
+      [
+        "elevator",
+        "TIME_CLOCK"
+      ],
+      [
+        "stopped",
+        "EYES_SUS"
+      ],
+      [
+        "concerned",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "Your fingers tapped mine twice, which feels like a very charming invitation.",
+    "v": 4,
+    "w": [
+      [
+        "fingers",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "tapped",
+        "EYES_SUS"
+      ],
+      [
+        "invitation",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "I know a quiet little place where nobody will interrupt our conversation.",
+    "v": 4,
+    "w": [
+      [
+        "quiet",
+        "BED_NIGHT"
+      ],
+      [
+        "place",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "conversation",
+        "LIPS_KISS"
+      ]
+    ]
+  },
+  {
+    "t": "You can borrow my scarf, but I expect an in-person return and a smile.",
+    "v": 4,
+    "w": [
+      [
+        "scarf",
+        "HEART_LOVE"
+      ],
+      [
+        "return",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "smile",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "Your eyes say stay, while your calendar insists you have an early morning.",
+    "v": 4,
+    "w": [
+      [
+        "eyes",
+        "EYES_SUS"
+      ],
+      [
+        "stay",
+        "BED_NIGHT"
+      ],
+      [
+        "calendar",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "I was reaching for the book, but your hand made a better distraction.",
+    "v": 4,
+    "w": [
+      [
+        "book",
+        "BRAIN_SMART"
+      ],
+      [
+        "hand",
+        "HEART_LOVE"
+      ],
+      [
+        "distraction",
+        "MIND_BLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "That tiny shiver was adorable; should I turn the heater up or stay closer?",
+    "v": 4,
+    "w": [
+      [
+        "shiver",
+        "HOT_SWEAT"
+      ],
+      [
+        "heater",
+        "HOT_SWEAT"
+      ],
+      [
+        "closer",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "The moon is bright, the path is quiet, and your company is dangerously lovely.",
+    "v": 4,
+    "w": [
+      [
+        "moon",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "quiet",
+        "BED_NIGHT"
+      ],
+      [
+        "lovely",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "You keep stealing my attention, and I am starting to suspect deliberate charm.",
+    "v": 4,
+    "w": [
+      [
+        "stealing",
+        "EYES_SUS"
+      ],
+      [
+        "attention",
+        "MIND_BLOWN"
+      ],
+      [
+        "charm",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "Leave your shoes by the door; this evening seems in no hurry to end.",
+    "v": 4,
+    "w": [
+      [
+        "shoes",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "door",
+        "BED_NIGHT"
+      ],
+      [
+        "evening",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Your whisper reached my ear, and my clever reply wandered completely away.",
+    "v": 4,
+    "w": [
+      [
+        "whisper",
+        "LIPS_KISS"
+      ],
+      [
+        "ear",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "reply",
+        "MIND_BLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "I saved the last dance for you, though the music has already stopped.",
+    "v": 4,
+    "w": [
+      [
+        "saved",
+        "HEART_LOVE"
+      ],
+      [
+        "dance",
+        "MUSIC_GAME"
+      ],
+      [
+        "music",
+        "MUSIC_GAME"
+      ]
+    ]
+  }
+]

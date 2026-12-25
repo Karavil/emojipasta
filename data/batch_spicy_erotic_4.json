@@ -1,0 +1,632 @@
+[
+  {
+    "t": "Your whisper just made the whole room feel warmer.",
+    "v": 5,
+    "w": [
+      [
+        "whisper",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "warmer",
+        "HOT_SWEAT"
+      ]
+    ]
+  },
+  {
+    "t": "The sheets are innocent; that grin absolutely is not.",
+    "v": 5,
+    "w": [
+      [
+        "sheets",
+        "BED_NIGHT"
+      ],
+      [
+        "grin",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "You brushed my hand, then pretended not to notice.",
+    "v": 5,
+    "w": [
+      [
+        "brushed",
+        "HOT_SWEAT"
+      ],
+      [
+        "hand",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "That little lip bite is doing entirely too much.",
+    "v": 5,
+    "w": [
+      [
+        "lip",
+        "LIPS_KISS"
+      ],
+      [
+        "bite",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "Come closer, unless you want me to ask twice.",
+    "v": 5,
+    "w": [
+      [
+        "closer",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "ask",
+        "PLEAD_NEED"
+      ]
+    ]
+  },
+  {
+    "t": "Your warm breath has me forgetting my clever comeback.",
+    "v": 5,
+    "w": [
+      [
+        "warm",
+        "HOT_SWEAT"
+      ],
+      [
+        "breath",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "The slow teasing is making patience look wildly overrated.",
+    "v": 5,
+    "w": [
+      [
+        "slow",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "teasing",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "You keep stealing the blanket and all of my focus.",
+    "v": 5,
+    "w": [
+      [
+        "blanket",
+        "BED_NIGHT"
+      ],
+      [
+        "focus",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "I was behaving perfectly before you whispered my name.",
+    "v": 5,
+    "w": [
+      [
+        "behaving",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "whispered",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "One playful nudge, and suddenly the pillows are witnesses.",
+    "v": 5,
+    "w": [
+      [
+        "playful",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "pillows",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "Your fingers lingered, and my thoughts wandered off dramatically.",
+    "v": 5,
+    "w": [
+      [
+        "fingers",
+        "HOT_SWEAT"
+      ],
+      [
+        "linger",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "The room is quiet, but your smile is making noise.",
+    "v": 5,
+    "w": [
+      [
+        "quiet",
+        "BED_NIGHT"
+      ],
+      [
+        "smile",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "You said behave, then gave me that look again.",
+    "v": 5,
+    "w": [
+      [
+        "behave",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "look",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "That soft laugh against my neck is unfairly distracting.",
+    "v": 5,
+    "w": [
+      [
+        "laugh",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "neck",
+        "HOT_SWEAT"
+      ]
+    ]
+  },
+  {
+    "t": "The closer you get, the harder it is to joke.",
+    "v": 5,
+    "w": [
+      [
+        "closer",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "harder",
+        "HOT_SWEAT"
+      ]
+    ]
+  },
+  {
+    "t": "Your hand found mine beneath the blanket, very casually.",
+    "v": 5,
+    "w": [
+      [
+        "hand",
+        "HOT_SWEAT"
+      ],
+      [
+        "blanket",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "I can hear your smile in that almost innocent whisper.",
+    "v": 5,
+    "w": [
+      [
+        "smile",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "whisper",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "You are making the slowest minute feel wonderfully endless.",
+    "v": 5,
+    "w": [
+      [
+        "slowest",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "wonderfully",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "The sheets rustled, and we both blamed the cat.",
+    "v": 5,
+    "w": [
+      [
+        "sheets",
+        "BED_NIGHT"
+      ],
+      [
+        "cat",
+        "CAT_DOG_CUTE"
+      ]
+    ]
+  },
+  {
+    "t": "Your teasing little pause says you know exactly what happens.",
+    "v": 5,
+    "w": [
+      [
+        "teasing",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "pause",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "My pulse picked up when you leaned in close.",
+    "v": 5,
+    "w": [
+      [
+        "pulse",
+        "HOT_SWEAT"
+      ],
+      [
+        "close",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "That kiss left me smiling like I forgot the punchline.",
+    "v": 5,
+    "w": [
+      [
+        "kiss",
+        "LIPS_KISS"
+      ],
+      [
+        "smiling",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "You tugged the blanket closer, then stole my attention.",
+    "v": 5,
+    "w": [
+      [
+        "blanket",
+        "BED_NIGHT"
+      ],
+      [
+        "stole",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "A quiet little dare, and suddenly I am blushing.",
+    "v": 5,
+    "w": [
+      [
+        "dare",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "blushing",
+        "HOT_SWEAT"
+      ]
+    ]
+  },
+  {
+    "t": "Your lips hovered close enough to interrupt my entire sentence.",
+    "v": 5,
+    "w": [
+      [
+        "lips",
+        "LIPS_KISS"
+      ],
+      [
+        "close",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "You moved slowly, like you knew I would notice everything.",
+    "v": 5,
+    "w": [
+      [
+        "slowly",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "notice",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "The playful smirk says you are absolutely not done teasing.",
+    "v": 5,
+    "w": [
+      [
+        "smirk",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "teasing",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "I tried to stay cool, but your touch had plans.",
+    "v": 5,
+    "w": [
+      [
+        "cool",
+        "HOT_SWEAT"
+      ],
+      [
+        "touch",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "You whispered more, and I forgot every sensible response.",
+    "v": 5,
+    "w": [
+      [
+        "whispered",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "more",
+        "PLEAD_NEED"
+      ]
+    ]
+  },
+  {
+    "t": "Even the pillows seem to be rooting for us tonight.",
+    "v": 5,
+    "w": [
+      [
+        "pillows",
+        "BED_NIGHT"
+      ],
+      [
+        "tonight",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "Your warm fingertips traced a tiny map across my palm.",
+    "v": 5,
+    "w": [
+      [
+        "warm",
+        "HOT_SWEAT"
+      ],
+      [
+        "fingertips",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "That breathless little laugh is becoming my favorite sound.",
+    "v": 5,
+    "w": [
+      [
+        "breathless",
+        "HOT_SWEAT"
+      ],
+      [
+        "laugh",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "You leaned closer, and my witty remarks quietly disappeared.",
+    "v": 5,
+    "w": [
+      [
+        "closer",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "disappeared",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "The teasing got slower, and my patience got suspiciously shorter.",
+    "v": 5,
+    "w": [
+      [
+        "teasing",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "slower",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "Your eyes asked a question your whisper answered beautifully.",
+    "v": 5,
+    "w": [
+      [
+        "eyes",
+        "EYES_SUS"
+      ],
+      [
+        "whisper",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "I wanted one more kiss, and you knew it already.",
+    "v": 5,
+    "w": [
+      [
+        "kiss",
+        "LIPS_KISS"
+      ],
+      [
+        "more",
+        "PLEAD_NEED"
+      ]
+    ]
+  },
+  {
+    "t": "The blanket slipped, and your grin became completely shameless.",
+    "v": 5,
+    "w": [
+      [
+        "blanket",
+        "BED_NIGHT"
+      ],
+      [
+        "grin",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "You said slow, then pulled me closer with that smile.",
+    "v": 5,
+    "w": [
+      [
+        "slow",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "smile",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "My composure lasted until your lips brushed my cheek.",
+    "v": 5,
+    "w": [
+      [
+        "composure",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "lips",
+        "LIPS_KISS"
+      ]
+    ]
+  },
+  {
+    "t": "A tiny bite of your lip, and I lost my train of thought.",
+    "v": 5,
+    "w": [
+      [
+        "bite",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "lip",
+        "LIPS_KISS"
+      ]
+    ]
+  },
+  {
+    "t": "You made the quiet feel charged without saying very much.",
+    "v": 5,
+    "w": [
+      [
+        "quiet",
+        "BED_NIGHT"
+      ],
+      [
+        "charged",
+        "HOT_SWEAT"
+      ]
+    ]
+  },
+  {
+    "t": "The sheets are rumpled, and your alibi needs work.",
+    "v": 5,
+    "w": [
+      [
+        "sheets",
+        "BED_NIGHT"
+      ],
+      [
+        "alibi",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "I leaned in for a whisper and stayed for the smile.",
+    "v": 5,
+    "w": [
+      [
+        "whisper",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "smile",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "You keep saying one minute, then making time disappear.",
+    "v": 5,
+    "w": [
+      [
+        "minute",
+        "TIME_CLOCK"
+      ],
+      [
+        "disappear",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "Your touch was gentle, but my thoughts were anything but.",
+    "v": 5,
+    "w": [
+      [
+        "touch",
+        "HOT_SWEAT"
+      ],
+      [
+        "gentle",
+        "HEART_LOVE"
+      ]
+    ]
+  }
+]

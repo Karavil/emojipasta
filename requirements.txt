@@ -1,0 +1,5 @@
+fonttools[woff]
+uharfbuzz
+torch
+numpy
+pillow

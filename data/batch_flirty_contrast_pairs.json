@@ -1,0 +1,802 @@
+[
+  {
+    "t": "The hard deadline moved to Friday morning.",
+    "v": 1,
+    "w": [
+      [
+        "hard",
+        "STRESS_SIREN"
+      ],
+      [
+        "deadline",
+        "TIME_CLOCK"
+      ],
+      [
+        "friday",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "That hard look you gave me has me blushing.",
+    "v": 4,
+    "w": [
+      [
+        "hard",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "look",
+        "EYES_SUS"
+      ],
+      [
+        "blushing",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "The wet sidewalk dried before the lunch break.",
+    "v": 0,
+    "w": [
+      [
+        "wet",
+        "OCEAN_WET"
+      ],
+      [
+        "sidewalk",
+        "OCEAN_WET"
+      ],
+      [
+        "lunch",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "Your wet hair looks dangerously good after the rain.",
+    "v": 4,
+    "w": [
+      [
+        "wet",
+        "HOT_SWEAT"
+      ],
+      [
+        "hair",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "rain",
+        "OCEAN_WET"
+      ]
+    ]
+  },
+  {
+    "t": "The hot soup warmed us after the chilly walk.",
+    "v": 0,
+    "w": [
+      [
+        "hot",
+        "FOOD_YUM"
+      ],
+      [
+        "soup",
+        "FOOD_YUM"
+      ],
+      [
+        "walk",
+        "MUSCLE_HARD"
+      ]
+    ]
+  },
+  {
+    "t": "You look hot in that jacket, and you know it.",
+    "v": 4,
+    "w": [
+      [
+        "hot",
+        "HOT_SWEAT"
+      ],
+      [
+        "jacket",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "know",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "Come to the meeting room when the report is ready.",
+    "v": 1,
+    "w": [
+      [
+        "come",
+        "WORK_LAPTOP"
+      ],
+      [
+        "meeting",
+        "WORK_LAPTOP"
+      ],
+      [
+        "report",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Come closer and tell me what you really want.",
+    "v": 5,
+    "w": [
+      [
+        "come",
+        "PLEAD_NEED"
+      ],
+      [
+        "closer",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "want",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "I finish the inventory before the store closes.",
+    "v": 1,
+    "w": [
+      [
+        "finish",
+        "CHECK_YES"
+      ],
+      [
+        "inventory",
+        "WORK_LAPTOP"
+      ],
+      [
+        "closes",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Let me finish that kiss before you tease me again.",
+    "v": 4,
+    "w": [
+      [
+        "finish",
+        "LIPS_KISS"
+      ],
+      [
+        "kiss",
+        "LIPS_KISS"
+      ],
+      [
+        "tease",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "The deep drawer holds the archived project files.",
+    "v": 1,
+    "w": [
+      [
+        "deep",
+        "WORK_LAPTOP"
+      ],
+      [
+        "drawer",
+        "WORK_LAPTOP"
+      ],
+      [
+        "files",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Your deep voice makes that late night call feel intimate.",
+    "v": 4,
+    "w": [
+      [
+        "deep",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "voice",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "night",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "The tight lid kept the leftovers fresh in the fridge.",
+    "v": 0,
+    "w": [
+      [
+        "tight",
+        "CHECK_YES"
+      ],
+      [
+        "lid",
+        "FOOD_YUM"
+      ],
+      [
+        "leftovers",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "That tight dress has me trying not to stare.",
+    "v": 4,
+    "w": [
+      [
+        "tight",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "dress",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "stare",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "A big shipment arrived at the warehouse this morning.",
+    "v": 1,
+    "w": [
+      [
+        "big",
+        "WORK_LAPTOP"
+      ],
+      [
+        "shipment",
+        "WORK_LAPTOP"
+      ],
+      [
+        "warehouse",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "You have a big smile that makes me want another date.",
+    "v": 4,
+    "w": [
+      [
+        "big",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "smile",
+        "HEART_LOVE"
+      ],
+      [
+        "date",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "The thick manual explains every step of the setup.",
+    "v": 1,
+    "w": [
+      [
+        "thick",
+        "WORK_LAPTOP"
+      ],
+      [
+        "manual",
+        "WORK_LAPTOP"
+      ],
+      [
+        "setup",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "That thick sweater looks cozy, but you look even better in it.",
+    "v": 4,
+    "w": [
+      [
+        "thick",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "sweater",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "better",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "The juicy peach made a perfect snack for the hike.",
+    "v": 0,
+    "w": [
+      [
+        "juicy",
+        "FOOD_YUM"
+      ],
+      [
+        "peach",
+        "FOOD_YUM"
+      ],
+      [
+        "snack",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "You gave me a juicy hint about our secret date tonight.",
+    "v": 4,
+    "w": [
+      [
+        "juicy",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "hint",
+        "EYES_SUS"
+      ],
+      [
+        "date",
+        "HEART_LOVE"
+      ],
+      [
+        "tonight",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "The creamy sauce clung to the pasta and tasted rich.",
+    "v": 0,
+    "w": [
+      [
+        "creamy",
+        "FOOD_YUM"
+      ],
+      [
+        "sauce",
+        "FOOD_YUM"
+      ],
+      [
+        "pasta",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "Your creamy voice in that message is unfairly tempting.",
+    "v": 4,
+    "w": [
+      [
+        "creamy",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "voice",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "tempting",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "The raw carrots went into the salad without cooking.",
+    "v": 0,
+    "w": [
+      [
+        "raw",
+        "FOOD_YUM"
+      ],
+      [
+        "carrots",
+        "FOOD_YUM"
+      ],
+      [
+        "salad",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "I like your raw honesty when we flirt after hours.",
+    "v": 4,
+    "w": [
+      [
+        "raw",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "honesty",
+        "HEART_LOVE"
+      ],
+      [
+        "flirt",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "We ride the shuttle to the office every morning.",
+    "v": 1,
+    "w": [
+      [
+        "ride",
+        "WORK_LAPTOP"
+      ],
+      [
+        "shuttle",
+        "WORK_LAPTOP"
+      ],
+      [
+        "office",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Want to ride with me to the coast and stay close all night?",
+    "v": 5,
+    "w": [
+      [
+        "ride",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "coast",
+        "OCEAN_WET"
+      ],
+      [
+        "night",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "Push the cart toward aisle four before the store gets busy.",
+    "v": 1,
+    "w": [
+      [
+        "push",
+        "WORK_LAPTOP"
+      ],
+      [
+        "cart",
+        "WORK_LAPTOP"
+      ],
+      [
+        "store",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Push me gently against the door and steal one more kiss.",
+    "v": 5,
+    "w": [
+      [
+        "push",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "gently",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "kiss",
+        "LIPS_KISS"
+      ]
+    ]
+  },
+  {
+    "t": "A strong wind could blow the papers off the desk.",
+    "v": 1,
+    "w": [
+      [
+        "blow",
+        "OCEAN_WET"
+      ],
+      [
+        "wind",
+        "OCEAN_WET"
+      ],
+      [
+        "papers",
+        "WORK_LAPTOP"
+      ],
+      [
+        "desk",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Blow me a kiss before you disappear into the crowd.",
+    "v": 4,
+    "w": [
+      [
+        "blow",
+        "LIPS_KISS"
+      ],
+      [
+        "kiss",
+        "LIPS_KISS"
+      ],
+      [
+        "crowd",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "The old pump can suck water from the flooded basement.",
+    "v": 1,
+    "w": [
+      [
+        "suck",
+        "WORK_LAPTOP"
+      ],
+      [
+        "water",
+        "OCEAN_WET"
+      ],
+      [
+        "basement",
+        "OCEAN_WET"
+      ]
+    ]
+  },
+  {
+    "t": "You suck me into your smile every time we meet.",
+    "v": 4,
+    "w": [
+      [
+        "suck",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "smile",
+        "HEART_LOVE"
+      ],
+      [
+        "meet",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "We grind the coffee beans before the cafe opens.",
+    "v": 0,
+    "w": [
+      [
+        "grind",
+        "COFFEE_TIRED"
+      ],
+      [
+        "coffee",
+        "COFFEE_TIRED"
+      ],
+      [
+        "cafe",
+        "COFFEE_TIRED"
+      ]
+    ]
+  },
+  {
+    "t": "Come grind close beside me while the slow song plays.",
+    "v": 5,
+    "w": [
+      [
+        "grind",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "close",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "song",
+        "MUSIC_GAME"
+      ]
+    ]
+  },
+  {
+    "t": "A loud bang came from the loading dock during the storm.",
+    "v": 1,
+    "w": [
+      [
+        "bang",
+        "STRESS_SIREN"
+      ],
+      [
+        "loading",
+        "WORK_LAPTOP"
+      ],
+      [
+        "storm",
+        "OCEAN_WET"
+      ]
+    ]
+  },
+  {
+    "t": "Your door is open, so bang on it when you get here.",
+    "v": 4,
+    "w": [
+      [
+        "bang",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "door",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "open",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "Smash the ice cubes before adding them to the lemonade.",
+    "v": 0,
+    "w": [
+      [
+        "smash",
+        "FOOD_YUM"
+      ],
+      [
+        "ice",
+        "FOOD_YUM"
+      ],
+      [
+        "lemonade",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "Smash that grin against mine when nobody is watching.",
+    "v": 5,
+    "w": [
+      [
+        "smash",
+        "LIPS_KISS"
+      ],
+      [
+        "grin",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "watching",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "The nut fell from the oak tree onto the garden path.",
+    "v": 0,
+    "w": [
+      [
+        "nut",
+        "FOOD_YUM"
+      ],
+      [
+        "oak",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "garden",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "You are a total nut, and somehow that makes you irresistible.",
+    "v": 4,
+    "w": [
+      [
+        "nut",
+        "SILLY_CLOWN"
+      ],
+      [
+        "irresistible",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "somehow",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "Pack a snack before the long afternoon training session.",
+    "v": 1,
+    "w": [
+      [
+        "snack",
+        "FOOD_YUM"
+      ],
+      [
+        "afternoon",
+        "TIME_CLOCK"
+      ],
+      [
+        "training",
+        "MUSCLE_HARD"
+      ]
+    ]
+  },
+  {
+    "t": "Be my late night snack and stay for dessert.",
+    "v": 5,
+    "w": [
+      [
+        "snack",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "night",
+        "BED_NIGHT"
+      ],
+      [
+        "dessert",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "Taste the soup and tell me whether it needs more salt.",
+    "v": 0,
+    "w": [
+      [
+        "taste",
+        "FOOD_YUM"
+      ],
+      [
+        "soup",
+        "FOOD_YUM"
+      ],
+      [
+        "salt",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "I want to taste your lipstick after that slow kiss.",
+    "v": 5,
+    "w": [
+      [
+        "taste",
+        "TONGUE_TASTE"
+      ],
+      [
+        "lipstick",
+        "LIPS_KISS"
+      ],
+      [
+        "kiss",
+        "LIPS_KISS"
+      ]
+    ]
+  }
+]

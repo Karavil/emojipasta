@@ -1,0 +1,970 @@
+[
+  {
+    "t": "We shipped the new product early, and the whole team is absolutely flying today!",
+    "v": 3,
+    "w": [
+      [
+        "shipped",
+        "ROCKET_SHIP"
+      ],
+      [
+        "product",
+        "STAR_AMAZING"
+      ],
+      [
+        "team",
+        "FIRE_HYPE"
+      ],
+      [
+        "flying",
+        "ROCKET_SHIP"
+      ]
+    ]
+  },
+  {
+    "t": "That launch went huge, and our customers are already cheering for more!",
+    "v": 3,
+    "w": [
+      [
+        "launch",
+        "ROCKET_SHIP"
+      ],
+      [
+        "huge",
+        "FIRE_HYPE"
+      ],
+      [
+        "customers",
+        "STAR_AMAZING"
+      ],
+      [
+        "cheering",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "We just won the challenge, and that victory feels completely unreal!",
+    "v": 3,
+    "w": [
+      [
+        "won",
+        "CROWN_KING"
+      ],
+      [
+        "challenge",
+        "MUSCLE_HARD"
+      ],
+      [
+        "victory",
+        "FIRE_HYPE"
+      ],
+      [
+        "unreal",
+        "MIND_BLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "Your genius idea turned a tricky project into a brilliant breakthrough!",
+    "v": 3,
+    "w": [
+      [
+        "genius",
+        "BRAIN_SMART"
+      ],
+      [
+        "idea",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "brilliant",
+        "STAR_AMAZING"
+      ],
+      [
+        "breakthrough",
+        "MIND_BLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "This new track is fire, and the beat has everybody moving!",
+    "v": 3,
+    "w": [
+      [
+        "track",
+        "MUSIC_GAME"
+      ],
+      [
+        "fire",
+        "FIRE_HYPE"
+      ],
+      [
+        "beat",
+        "MUSIC_GAME"
+      ],
+      [
+        "moving",
+        "DRINK_PARTY"
+      ]
+    ]
+  },
+  {
+    "t": "That gorgeous design looks incredible, and every detail absolutely shines!",
+    "v": 3,
+    "w": [
+      [
+        "gorgeous",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "design",
+        "STAR_AMAZING"
+      ],
+      [
+        "incredible",
+        "MIND_BLOWN"
+      ],
+      [
+        "shines",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "You crushed every goal this week, and the progress is seriously impressive!",
+    "v": 3,
+    "w": [
+      [
+        "crushed",
+        "MUSCLE_HARD"
+      ],
+      [
+        "goal",
+        "CHECK_YES"
+      ],
+      [
+        "progress",
+        "ROCKET_SHIP"
+      ],
+      [
+        "impressive",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "Friday is here, the party plans are set, and we are celebrating big!",
+    "v": 3,
+    "w": [
+      [
+        "friday",
+        "DRINK_PARTY"
+      ],
+      [
+        "party",
+        "DRINK_PARTY"
+      ],
+      [
+        "celebrating",
+        "FIRE_HYPE"
+      ],
+      [
+        "big",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "The payment landed right on time, and payday feels extra sweet!",
+    "v": 3,
+    "w": [
+      [
+        "payment",
+        "MONEY_CASH"
+      ],
+      [
+        "landed",
+        "CHECK_YES"
+      ],
+      [
+        "payday",
+        "MONEY_CASH"
+      ],
+      [
+        "sweet",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "Your magic demo worked flawlessly, and everyone left completely amazed!",
+    "v": 3,
+    "w": [
+      [
+        "magic",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "demo",
+        "MIND_BLOWN"
+      ],
+      [
+        "flawlessly",
+        "CHECK_YES"
+      ],
+      [
+        "amazed",
+        "MIND_BLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "Bestie, you are brilliant, unstoppable, and making this whole week sparkle!",
+    "v": 3,
+    "w": [
+      [
+        "bestie",
+        "HEART_LOVE"
+      ],
+      [
+        "brilliant",
+        "BRAIN_SMART"
+      ],
+      [
+        "unstoppable",
+        "MUSCLE_HARD"
+      ],
+      [
+        "sparkle",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "We launched the feature today, and the first reviews are glowing!",
+    "v": 3,
+    "w": [
+      [
+        "launched",
+        "ROCKET_SHIP"
+      ],
+      [
+        "feature",
+        "STAR_AMAZING"
+      ],
+      [
+        "reviews",
+        "CHECK_YES"
+      ],
+      [
+        "glowing",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "Our team nailed the presentation, and the room erupted in applause!",
+    "v": 3,
+    "w": [
+      [
+        "team",
+        "FIRE_HYPE"
+      ],
+      [
+        "nailed",
+        "CHECK_YES"
+      ],
+      [
+        "presentation",
+        "WORK_LAPTOP"
+      ],
+      [
+        "applause",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "That clever solution saved the day and made the whole process smooth!",
+    "v": 3,
+    "w": [
+      [
+        "clever",
+        "BRAIN_SMART"
+      ],
+      [
+        "solution",
+        "CHECK_YES"
+      ],
+      [
+        "saved",
+        "STAR_AMAZING"
+      ],
+      [
+        "smooth",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "Your playlist is pure fire, and every song keeps the energy soaring!",
+    "v": 3,
+    "w": [
+      [
+        "playlist",
+        "MUSIC_GAME"
+      ],
+      [
+        "fire",
+        "FIRE_HYPE"
+      ],
+      [
+        "song",
+        "MUSIC_GAME"
+      ],
+      [
+        "soaring",
+        "ROCKET_SHIP"
+      ]
+    ]
+  },
+  {
+    "t": "These colors and shapes make the new design look absolutely stunning!",
+    "v": 3,
+    "w": [
+      [
+        "colors",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "shapes",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "design",
+        "STAR_AMAZING"
+      ],
+      [
+        "stunning",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "We hit the milestone ahead of schedule, and that calls for celebration!",
+    "v": 3,
+    "w": [
+      [
+        "milestone",
+        "CHECK_YES"
+      ],
+      [
+        "schedule",
+        "TIME_CLOCK"
+      ],
+      [
+        "ahead",
+        "ROCKET_SHIP"
+      ],
+      [
+        "celebration",
+        "DRINK_PARTY"
+      ]
+    ]
+  },
+  {
+    "t": "Friday crew, bring your best moves because tonight is going to sparkle!",
+    "v": 3,
+    "w": [
+      [
+        "friday",
+        "DRINK_PARTY"
+      ],
+      [
+        "crew",
+        "FIRE_HYPE"
+      ],
+      [
+        "moves",
+        "MUSIC_GAME"
+      ],
+      [
+        "sparkle",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "That bonus hit the account, and the whole crew is feeling rich!",
+    "v": 3,
+    "w": [
+      [
+        "bonus",
+        "MONEY_CASH"
+      ],
+      [
+        "account",
+        "MONEY_CASH"
+      ],
+      [
+        "crew",
+        "FIRE_HYPE"
+      ],
+      [
+        "rich",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "The demo reveal was pure magic, and the audience went wild!",
+    "v": 3,
+    "w": [
+      [
+        "demo",
+        "WORK_LAPTOP"
+      ],
+      [
+        "reveal",
+        "MIND_BLOWN"
+      ],
+      [
+        "magic",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "wild",
+        "CHAINS_WILD"
+      ]
+    ]
+  },
+  {
+    "t": "You showed up, crushed the pitch, and made the whole team proud!",
+    "v": 3,
+    "w": [
+      [
+        "crushed",
+        "MUSCLE_HARD"
+      ],
+      [
+        "pitch",
+        "WORK_LAPTOP"
+      ],
+      [
+        "team",
+        "FIRE_HYPE"
+      ],
+      [
+        "proud",
+        "CROWN_KING"
+      ]
+    ]
+  },
+  {
+    "t": "Our product is live, the orders are rolling in, and this is huge!",
+    "v": 3,
+    "w": [
+      [
+        "product",
+        "STAR_AMAZING"
+      ],
+      [
+        "live",
+        "ROCKET_SHIP"
+      ],
+      [
+        "orders",
+        "MONEY_CASH"
+      ],
+      [
+        "huge",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "We took home the trophy, and this win belongs to every teammate!",
+    "v": 3,
+    "w": [
+      [
+        "trophy",
+        "CROWN_KING"
+      ],
+      [
+        "win",
+        "FIRE_HYPE"
+      ],
+      [
+        "teammate",
+        "HEART_LOVE"
+      ],
+      [
+        "home",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "Your wild idea became a real feature, and it is already a hit!",
+    "v": 3,
+    "w": [
+      [
+        "idea",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "feature",
+        "WORK_LAPTOP"
+      ],
+      [
+        "real",
+        "CHECK_YES"
+      ],
+      [
+        "hit",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "Turn up the music, because this Friday soundtrack is absolutely electric!",
+    "v": 3,
+    "w": [
+      [
+        "music",
+        "MUSIC_GAME"
+      ],
+      [
+        "friday",
+        "DRINK_PARTY"
+      ],
+      [
+        "soundtrack",
+        "MUSIC_GAME"
+      ],
+      [
+        "electric",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "The new layout is gorgeous, polished, and ready to impress everyone!",
+    "v": 3,
+    "w": [
+      [
+        "layout",
+        "WORK_LAPTOP"
+      ],
+      [
+        "gorgeous",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "polished",
+        "STAR_AMAZING"
+      ],
+      [
+        "impress",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "You smashed that target, and your focus is paying off beautifully!",
+    "v": 3,
+    "w": [
+      [
+        "smashed",
+        "MUSCLE_HARD"
+      ],
+      [
+        "target",
+        "CHECK_YES"
+      ],
+      [
+        "focus",
+        "BRAIN_SMART"
+      ],
+      [
+        "beautifully",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "The Friday party starts now, and our besties brought unstoppable energy!",
+    "v": 3,
+    "w": [
+      [
+        "friday",
+        "DRINK_PARTY"
+      ],
+      [
+        "party",
+        "DRINK_PARTY"
+      ],
+      [
+        "besties",
+        "HEART_LOVE"
+      ],
+      [
+        "energy",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "Our invoices cleared, the cash arrived, and everybody is celebrating!",
+    "v": 3,
+    "w": [
+      [
+        "invoices",
+        "WORK_LAPTOP"
+      ],
+      [
+        "cleared",
+        "CHECK_YES"
+      ],
+      [
+        "cash",
+        "MONEY_CASH"
+      ],
+      [
+        "celebrating",
+        "DRINK_PARTY"
+      ]
+    ]
+  },
+  {
+    "t": "That live demo worked like magic, and the whole room erupted!",
+    "v": 3,
+    "w": [
+      [
+        "demo",
+        "WORK_LAPTOP"
+      ],
+      [
+        "magic",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "room",
+        "DRINK_PARTY"
+      ],
+      [
+        "erupted",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "Bestie, your big win has me cheering louder than the stadium!",
+    "v": 3,
+    "w": [
+      [
+        "bestie",
+        "HEART_LOVE"
+      ],
+      [
+        "win",
+        "CROWN_KING"
+      ],
+      [
+        "cheering",
+        "FIRE_HYPE"
+      ],
+      [
+        "stadium",
+        "DRINK_PARTY"
+      ]
+    ]
+  },
+  {
+    "t": "We delivered every package on time, and customers are thrilled!",
+    "v": 3,
+    "w": [
+      [
+        "delivered",
+        "CHECK_YES"
+      ],
+      [
+        "package",
+        "ROCKET_SHIP"
+      ],
+      [
+        "time",
+        "TIME_CLOCK"
+      ],
+      [
+        "thrilled",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "The launch numbers are soaring, and our little team is unstoppable!",
+    "v": 3,
+    "w": [
+      [
+        "launch",
+        "ROCKET_SHIP"
+      ],
+      [
+        "numbers",
+        "MONEY_CASH"
+      ],
+      [
+        "soaring",
+        "FIRE_HYPE"
+      ],
+      [
+        "unstoppable",
+        "MUSCLE_HARD"
+      ]
+    ]
+  },
+  {
+    "t": "You solved the puzzle in minutes, genius, and made it look easy!",
+    "v": 3,
+    "w": [
+      [
+        "solved",
+        "CHECK_YES"
+      ],
+      [
+        "puzzle",
+        "BRAIN_SMART"
+      ],
+      [
+        "genius",
+        "BRAIN_SMART"
+      ],
+      [
+        "easy",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "This album brings the heat, and the chorus is pure fireworks!",
+    "v": 3,
+    "w": [
+      [
+        "album",
+        "MUSIC_GAME"
+      ],
+      [
+        "heat",
+        "FIRE_HYPE"
+      ],
+      [
+        "chorus",
+        "MUSIC_GAME"
+      ],
+      [
+        "fireworks",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "Every page of this gorgeous campaign looks bold, bright, and brilliant!",
+    "v": 3,
+    "w": [
+      [
+        "page",
+        "WORK_LAPTOP"
+      ],
+      [
+        "gorgeous",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "bold",
+        "FIRE_HYPE"
+      ],
+      [
+        "brilliant",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "We beat the deadline, cleared the backlog, and still had room to celebrate!",
+    "v": 3,
+    "w": [
+      [
+        "beat",
+        "FIRE_HYPE"
+      ],
+      [
+        "deadline",
+        "TIME_CLOCK"
+      ],
+      [
+        "cleared",
+        "CHECK_YES"
+      ],
+      [
+        "celebrate",
+        "DRINK_PARTY"
+      ]
+    ]
+  },
+  {
+    "t": "Friday plans are locked, the snacks are ready, and the crew is pumped!",
+    "v": 3,
+    "w": [
+      [
+        "friday",
+        "DRINK_PARTY"
+      ],
+      [
+        "plans",
+        "CHECK_YES"
+      ],
+      [
+        "snacks",
+        "FOOD_YUM"
+      ],
+      [
+        "pumped",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "The client signed, the deal closed, and our hard work paid off!",
+    "v": 3,
+    "w": [
+      [
+        "client",
+        "WORK_LAPTOP"
+      ],
+      [
+        "signed",
+        "CHECK_YES"
+      ],
+      [
+        "deal",
+        "MONEY_CASH"
+      ],
+      [
+        "paid",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "Our prototype wowed the crowd, and now everyone wants a closer look!",
+    "v": 3,
+    "w": [
+      [
+        "prototype",
+        "BUG_CODE"
+      ],
+      [
+        "wowed",
+        "MIND_BLOWN"
+      ],
+      [
+        "crowd",
+        "FIRE_HYPE"
+      ],
+      [
+        "look",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "You are a brilliant bestie, and your encouragement just made my day!",
+    "v": 3,
+    "w": [
+      [
+        "brilliant",
+        "BRAIN_SMART"
+      ],
+      [
+        "bestie",
+        "HEART_LOVE"
+      ],
+      [
+        "encouragement",
+        "PRAY_THANKS"
+      ],
+      [
+        "day",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "We made the top list, and the whole office is buzzing with pride!",
+    "v": 3,
+    "w": [
+      [
+        "top",
+        "CROWN_KING"
+      ],
+      [
+        "list",
+        "CHECK_YES"
+      ],
+      [
+        "office",
+        "WORK_LAPTOP"
+      ],
+      [
+        "pride",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "That fresh design is a total showstopper, with color in every corner!",
+    "v": 3,
+    "w": [
+      [
+        "design",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "showstopper",
+        "STAR_AMAZING"
+      ],
+      [
+        "color",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "corner",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "The party playlist is ready, the lights are glowing, and Friday looks perfect!",
+    "v": 3,
+    "w": [
+      [
+        "party",
+        "DRINK_PARTY"
+      ],
+      [
+        "playlist",
+        "MUSIC_GAME"
+      ],
+      [
+        "lights",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "friday",
+        "FIRE_HYPE"
+      ]
+    ]
+  }
+]

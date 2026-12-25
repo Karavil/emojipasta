@@ -1,0 +1,794 @@
+[
+  {
+    "t": "The hard deployment window starts after lunch, so please keep the release checklist open.",
+    "v": 1,
+    "w": [
+      [
+        "hard",
+        "STRESS_SIREN"
+      ],
+      [
+        "deployment",
+        "WORK_LAPTOP"
+      ],
+      [
+        "checklist",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "I can finish the dashboard review today if the latest sales export arrives by noon.",
+    "v": 1,
+    "w": [
+      [
+        "finish",
+        "CHECK_YES"
+      ],
+      [
+        "dashboard",
+        "WORK_LAPTOP"
+      ],
+      [
+        "noon",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The data job may come through faster once we switch to the new queue.",
+    "v": 0,
+    "w": [
+      [
+        "data",
+        "WORK_LAPTOP"
+      ],
+      [
+        "faster",
+        "TIME_CLOCK"
+      ],
+      [
+        "queue",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "We need a deep review of the incident logs before approving the reliability changes.",
+    "v": 1,
+    "w": [
+      [
+        "deep",
+        "BRAIN_SMART"
+      ],
+      [
+        "logs",
+        "BUG_CODE"
+      ],
+      [
+        "review",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The timeline is tight, but the team can still deliver the migration by Friday.",
+    "v": 1,
+    "w": [
+      [
+        "tight",
+        "STRESS_SIREN"
+      ],
+      [
+        "team",
+        "WORK_LAPTOP"
+      ],
+      [
+        "friday",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The big customer package includes onboarding notes, support contacts, and the revised pricing sheet.",
+    "v": 0,
+    "w": [
+      [
+        "big",
+        "WORK_LAPTOP"
+      ],
+      [
+        "package",
+        "WORK_LAPTOP"
+      ],
+      [
+        "pricing",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "Please push the updated branch before standup so QA can begin testing the fix.",
+    "v": 1,
+    "w": [
+      [
+        "push",
+        "BUG_CODE"
+      ],
+      [
+        "branch",
+        "BUG_CODE"
+      ],
+      [
+        "testing",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Can you pull the latest metrics from the warehouse and attach them to the report?",
+    "v": 0,
+    "w": [
+      [
+        "pull",
+        "WORK_LAPTOP"
+      ],
+      [
+        "metrics",
+        "BRAIN_SMART"
+      ],
+      [
+        "report",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "We have a long grind ahead while the team cleans up the remaining migration tickets.",
+    "v": 1,
+    "w": [
+      [
+        "grind",
+        "STRESS_SIREN"
+      ],
+      [
+        "long",
+        "TIME_CLOCK"
+      ],
+      [
+        "tickets",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "The nightly batch has a heavy load, so we should stagger the analytics jobs.",
+    "v": 1,
+    "w": [
+      [
+        "load",
+        "WORK_LAPTOP"
+      ],
+      [
+        "analytics",
+        "BRAIN_SMART"
+      ],
+      [
+        "jobs",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The hotfix is ready, but it still needs a security review before we merge.",
+    "v": 1,
+    "w": [
+      [
+        "hotfix",
+        "BUG_CODE"
+      ],
+      [
+        "security",
+        "WORK_LAPTOP"
+      ],
+      [
+        "review",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Keep the raw logs for seven days so the audit team can verify every request.",
+    "v": 1,
+    "w": [
+      [
+        "raw",
+        "BUG_CODE"
+      ],
+      [
+        "logs",
+        "BUG_CODE"
+      ],
+      [
+        "audit",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Please stroke out the deprecated field in the schema notes before sharing the document.",
+    "v": 0,
+    "w": [
+      [
+        "stroke",
+        "WORK_LAPTOP"
+      ],
+      [
+        "deprecated",
+        "BUG_CODE"
+      ],
+      [
+        "schema",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "We can mount the new volume after the backup completes and the cluster reports healthy.",
+    "v": 1,
+    "w": [
+      [
+        "mount",
+        "BUG_CODE"
+      ],
+      [
+        "backup",
+        "WORK_LAPTOP"
+      ],
+      [
+        "cluster",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "A sudden traffic blow could exceed our cache limits, so monitor the service closely.",
+    "v": 1,
+    "w": [
+      [
+        "traffic",
+        "WORK_LAPTOP"
+      ],
+      [
+        "blow",
+        "STRESS_SIREN"
+      ],
+      [
+        "monitor",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The release will bang against the legacy API unless we update the adapter first.",
+    "v": 1,
+    "w": [
+      [
+        "release",
+        "WORK_LAPTOP"
+      ],
+      [
+        "bang",
+        "BUG_CODE"
+      ],
+      [
+        "api",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "Please screw the replacement bracket into the test rig before powering on the device.",
+    "v": 0,
+    "w": [
+      [
+        "screw",
+        "WORK_LAPTOP"
+      ],
+      [
+        "test",
+        "BUG_CODE"
+      ],
+      [
+        "device",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The current search results suck because indexing skipped several archived customer records.",
+    "v": 1,
+    "w": [
+      [
+        "search",
+        "WORK_LAPTOP"
+      ],
+      [
+        "suck",
+        "STRESS_SIREN"
+      ],
+      [
+        "indexing",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "The staging database is dirty, so reset it before running the acceptance suite again.",
+    "v": 1,
+    "w": [
+      [
+        "staging",
+        "BUG_CODE"
+      ],
+      [
+        "dirty",
+        "BUG_CODE"
+      ],
+      [
+        "reset",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "We made a mess of the permissions, and now contractors can see the internal wiki.",
+    "v": 1,
+    "w": [
+      [
+        "mess",
+        "STRESS_SIREN"
+      ],
+      [
+        "permissions",
+        "BUG_CODE"
+      ],
+      [
+        "wiki",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The project head approved the revised scope and asked us to update the estimate.",
+    "v": 0,
+    "w": [
+      [
+        "head",
+        "WORK_LAPTOP"
+      ],
+      [
+        "scope",
+        "WORK_LAPTOP"
+      ],
+      [
+        "estimate",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "The top priority is fixing the login bug before the next customer demonstration.",
+    "v": 1,
+    "w": [
+      [
+        "top",
+        "WORK_LAPTOP"
+      ],
+      [
+        "bug",
+        "BUG_CODE"
+      ],
+      [
+        "customer",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The bottom section of the spreadsheet contains the regional totals and tax adjustments.",
+    "v": 0,
+    "w": [
+      [
+        "bottom",
+        "WORK_LAPTOP"
+      ],
+      [
+        "spreadsheet",
+        "WORK_LAPTOP"
+      ],
+      [
+        "totals",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "Slide the design review to Thursday because the vendor has not sent the final drawings.",
+    "v": 1,
+    "w": [
+      [
+        "slide",
+        "TIME_CLOCK"
+      ],
+      [
+        "review",
+        "WORK_LAPTOP"
+      ],
+      [
+        "vendor",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "A slip in the approval chain could delay purchasing, so flag the request for finance.",
+    "v": 1,
+    "w": [
+      [
+        "slip",
+        "STRESS_SIREN"
+      ],
+      [
+        "approval",
+        "CHECK_YES"
+      ],
+      [
+        "finance",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "Strip the debug statements from the build before publishing the package to the registry.",
+    "v": 1,
+    "w": [
+      [
+        "strip",
+        "BUG_CODE"
+      ],
+      [
+        "debug",
+        "BUG_CODE"
+      ],
+      [
+        "package",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The parser must penetrate nested blocks without losing track of the current scope.",
+    "v": 1,
+    "w": [
+      [
+        "parser",
+        "BUG_CODE"
+      ],
+      [
+        "penetrate",
+        "BUG_CODE"
+      ],
+      [
+        "scope",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "Thrust the new configuration through staging first, then compare its latency against baseline.",
+    "v": 1,
+    "w": [
+      [
+        "configuration",
+        "BUG_CODE"
+      ],
+      [
+        "staging",
+        "BUG_CODE"
+      ],
+      [
+        "latency",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The stiff approval process adds two days, so we should submit the form earlier.",
+    "v": 1,
+    "w": [
+      [
+        "stiff",
+        "STRESS_SIREN"
+      ],
+      [
+        "approval",
+        "CHECK_YES"
+      ],
+      [
+        "days",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Ride the current release train unless QA finds a blocker in the checkout flow.",
+    "v": 1,
+    "w": [
+      [
+        "ride",
+        "TIME_CLOCK"
+      ],
+      [
+        "release",
+        "WORK_LAPTOP"
+      ],
+      [
+        "blocker",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "The new report can pound through a million rows without exceeding the memory budget.",
+    "v": 0,
+    "w": [
+      [
+        "report",
+        "WORK_LAPTOP"
+      ],
+      [
+        "pound",
+        "BUG_CODE"
+      ],
+      [
+        "memory",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "Those juicy metrics belong in the executive summary, not buried in the appendix.",
+    "v": 0,
+    "w": [
+      [
+        "metrics",
+        "BRAIN_SMART"
+      ],
+      [
+        "executive",
+        "WORK_LAPTOP"
+      ],
+      [
+        "summary",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The thick client still depends on a library that our platform team plans to remove.",
+    "v": 1,
+    "w": [
+      [
+        "thick",
+        "BUG_CODE"
+      ],
+      [
+        "client",
+        "WORK_LAPTOP"
+      ],
+      [
+        "library",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "Add the cream background only to the mockup; the production interface should stay neutral.",
+    "v": 0,
+    "w": [
+      [
+        "cream",
+        "WORK_LAPTOP"
+      ],
+      [
+        "mockup",
+        "WORK_LAPTOP"
+      ],
+      [
+        "production",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "The nut of the proposal is simple: consolidate vendors and reduce duplicate software licenses.",
+    "v": 0,
+    "w": [
+      [
+        "nut",
+        "BRAIN_SMART"
+      ],
+      [
+        "proposal",
+        "WORK_LAPTOP"
+      ],
+      [
+        "licenses",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "The wood framing in the office renovation delayed installation of the conference room screens.",
+    "v": 0,
+    "w": [
+      [
+        "wood",
+        "WORK_LAPTOP"
+      ],
+      [
+        "installation",
+        "WORK_LAPTOP"
+      ],
+      [
+        "screens",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The meat of the incident report is the timeline, followed by clear remediation owners.",
+    "v": 1,
+    "w": [
+      [
+        "meat",
+        "WORK_LAPTOP"
+      ],
+      [
+        "incident",
+        "BUG_CODE"
+      ],
+      [
+        "timeline",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The wet lab sensor sent readings to the wrong endpoint during yesterday's integration test.",
+    "v": 1,
+    "w": [
+      [
+        "wet",
+        "BUG_CODE"
+      ],
+      [
+        "sensor",
+        "BUG_CODE"
+      ],
+      [
+        "endpoint",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "Keep the dry run brief so every department can review the launch checklist before approval.",
+    "v": 1,
+    "w": [
+      [
+        "dry",
+        "WORK_LAPTOP"
+      ],
+      [
+        "review",
+        "WORK_LAPTOP"
+      ],
+      [
+        "checklist",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "The long query is timing out because the join scans every historical transaction table.",
+    "v": 1,
+    "w": [
+      [
+        "long",
+        "TIME_CLOCK"
+      ],
+      [
+        "query",
+        "BUG_CODE"
+      ],
+      [
+        "table",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "A slow network connection made the remote demo difficult, so we recorded a backup.",
+    "v": 1,
+    "w": [
+      [
+        "slow",
+        "TIME_CLOCK"
+      ],
+      [
+        "network",
+        "BUG_CODE"
+      ],
+      [
+        "backup",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Fast approval from legal lets us send the revised contract to the supplier today.",
+    "v": 1,
+    "w": [
+      [
+        "fast",
+        "TIME_CLOCK"
+      ],
+      [
+        "approval",
+        "CHECK_YES"
+      ],
+      [
+        "contract",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The sweet spot for worker counts is six, according to our latest load testing.",
+    "v": 0,
+    "w": [
+      [
+        "sweet",
+        "BRAIN_SMART"
+      ],
+      [
+        "worker",
+        "WORK_LAPTOP"
+      ],
+      [
+        "load",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "Please come to the planning call with estimates for the remaining infrastructure tasks.",
+    "v": 1,
+    "w": [
+      [
+        "come",
+        "WORK_LAPTOP"
+      ],
+      [
+        "planning",
+        "WORK_LAPTOP"
+      ],
+      [
+        "estimates",
+        "MONEY_CASH"
+      ]
+    ]
+  }
+]

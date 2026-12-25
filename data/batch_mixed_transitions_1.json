@@ -1,0 +1,1172 @@
+[
+  {
+    "t": "I opened the weekly report with a tired sigh, but the final chart revealed our sales had doubled overnight.",
+    "v": 3,
+    "w": [
+      [
+        "report",
+        "WORK_LAPTOP"
+      ],
+      [
+        "sigh",
+        "COFFEE_TIRED"
+      ],
+      [
+        "chart",
+        "BRAIN_SMART"
+      ],
+      [
+        "sales",
+        "MONEY_CASH"
+      ],
+      [
+        "doubled",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "The office printer jammed again during my deadline, then spit out a page that said you look amazing.",
+    "v": 4,
+    "w": [
+      [
+        "printer",
+        "WORK_LAPTOP"
+      ],
+      [
+        "jammed",
+        "STRESS_SIREN"
+      ],
+      [
+        "deadline",
+        "TIME_CLOCK"
+      ],
+      [
+        "amazing",
+        "STAR_AMAZING"
+      ],
+      [
+        "look",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "I was nervously checking my inbox when your sweet message arrived, and suddenly my whole afternoon sparkled.",
+    "v": 4,
+    "w": [
+      [
+        "inbox",
+        "WORK_LAPTOP"
+      ],
+      [
+        "nervously",
+        "STRESS_SIREN"
+      ],
+      [
+        "sweet",
+        "HEART_LOVE"
+      ],
+      [
+        "message",
+        "LIPS_KISS"
+      ],
+      [
+        "sparkled",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "The meeting started with budget worries, but one clever idea turned the room into a rocket launch.",
+    "v": 3,
+    "w": [
+      [
+        "meeting",
+        "WORK_LAPTOP"
+      ],
+      [
+        "budget",
+        "MONEY_CASH"
+      ],
+      [
+        "worries",
+        "STRESS_SIREN"
+      ],
+      [
+        "clever",
+        "BRAIN_SMART"
+      ],
+      [
+        "rocket",
+        "ROCKET_SHIP"
+      ]
+    ]
+  },
+  {
+    "t": "I planned to send a serious calendar update, then accidentally invited my crush to our spreadsheet picnic.",
+    "v": 2,
+    "w": [
+      [
+        "serious",
+        "WORK_LAPTOP"
+      ],
+      [
+        "calendar",
+        "TIME_CLOCK"
+      ],
+      [
+        "crush",
+        "HEART_LOVE"
+      ],
+      [
+        "spreadsheet",
+        "WORK_LAPTOP"
+      ],
+      [
+        "picnic",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "My coffee was cold and the spreadsheet looked grim, but the team nailed every target before lunch.",
+    "v": 3,
+    "w": [
+      [
+        "coffee",
+        "COFFEE_TIRED"
+      ],
+      [
+        "spreadsheet",
+        "WORK_LAPTOP"
+      ],
+      [
+        "grim",
+        "STRESS_SIREN"
+      ],
+      [
+        "team",
+        "MUSCLE_HARD"
+      ],
+      [
+        "nailed",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "I started the presentation sweating over the slides, then the audience laughed and gave me a standing ovation.",
+    "v": 3,
+    "w": [
+      [
+        "presentation",
+        "WORK_LAPTOP"
+      ],
+      [
+        "sweating",
+        "HOT_SWEAT"
+      ],
+      [
+        "slides",
+        "WORK_LAPTOP"
+      ],
+      [
+        "laughed",
+        "LAUGH_ROFL"
+      ],
+      [
+        "ovation",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "The invoice looked impossible beside my empty wallet, then a surprise payment landed and rescued the weekend.",
+    "v": 3,
+    "w": [
+      [
+        "invoice",
+        "WORK_LAPTOP"
+      ],
+      [
+        "impossible",
+        "STRESS_SIREN"
+      ],
+      [
+        "wallet",
+        "MONEY_CASH"
+      ],
+      [
+        "payment",
+        "MONEY_CASH"
+      ],
+      [
+        "weekend",
+        "DRINK_PARTY"
+      ]
+    ]
+  },
+  {
+    "t": "I wrote a polite follow up about the project, but your wink made the whole email feel flirtatious.",
+    "v": 4,
+    "w": [
+      [
+        "follow",
+        "WORK_LAPTOP"
+      ],
+      [
+        "project",
+        "WORK_LAPTOP"
+      ],
+      [
+        "wink",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "email",
+        "WORK_LAPTOP"
+      ],
+      [
+        "flirtatious",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "The deadline crept closer while my laptop froze, then it rebooted and completed the task in seconds.",
+    "v": 3,
+    "w": [
+      [
+        "deadline",
+        "TIME_CLOCK"
+      ],
+      [
+        "laptop",
+        "WORK_LAPTOP"
+      ],
+      [
+        "froze",
+        "STRESS_SIREN"
+      ],
+      [
+        "rebooted",
+        "BUG_CODE"
+      ],
+      [
+        "completed",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "I dreaded the awkward team lunch, but someone brought excellent tacos and the whole table became friends.",
+    "v": 3,
+    "w": [
+      [
+        "dreaded",
+        "STRESS_SIREN"
+      ],
+      [
+        "team",
+        "WORK_LAPTOP"
+      ],
+      [
+        "lunch",
+        "FOOD_YUM"
+      ],
+      [
+        "tacos",
+        "FOOD_YUM"
+      ],
+      [
+        "friends",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "The client began with a stern complaint, then praised our design so warmly that everyone started cheering.",
+    "v": 3,
+    "w": [
+      [
+        "client",
+        "WORK_LAPTOP"
+      ],
+      [
+        "stern",
+        "ANGRY_RAGE"
+      ],
+      [
+        "complaint",
+        "STRESS_SIREN"
+      ],
+      [
+        "praised",
+        "STAR_AMAZING"
+      ],
+      [
+        "cheering",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "I checked the clock during another dull training, then the instructor revealed a surprise game with absurd prizes.",
+    "v": 2,
+    "w": [
+      [
+        "clock",
+        "TIME_CLOCK"
+      ],
+      [
+        "dull",
+        "COFFEE_TIRED"
+      ],
+      [
+        "training",
+        "WORK_LAPTOP"
+      ],
+      [
+        "game",
+        "MUSIC_GAME"
+      ],
+      [
+        "prizes",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "My code failed the test and I braced for disaster, but one tiny fix made the whole app shine.",
+    "v": 3,
+    "w": [
+      [
+        "code",
+        "BUG_CODE"
+      ],
+      [
+        "failed",
+        "CROSS_NO"
+      ],
+      [
+        "test",
+        "STRESS_SIREN"
+      ],
+      [
+        "fix",
+        "CHECK_YES"
+      ],
+      [
+        "shine",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "I sent a formal note about tomorrow's schedule, then added a heart and hoped you would notice.",
+    "v": 4,
+    "w": [
+      [
+        "formal",
+        "WORK_LAPTOP"
+      ],
+      [
+        "schedule",
+        "TIME_CLOCK"
+      ],
+      [
+        "heart",
+        "HEART_LOVE"
+      ],
+      [
+        "hoped",
+        "PLEAD_NEED"
+      ],
+      [
+        "notice",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "The commute began in pouring rain with a dead phone, but a friendly dog turned everything around.",
+    "v": 3,
+    "w": [
+      [
+        "commute",
+        "TIME_CLOCK"
+      ],
+      [
+        "rain",
+        "OCEAN_WET"
+      ],
+      [
+        "dead",
+        "SKULL_DEAD"
+      ],
+      [
+        "phone",
+        "WORK_LAPTOP"
+      ],
+      [
+        "dog",
+        "CAT_DOG_CUTE"
+      ]
+    ]
+  },
+  {
+    "t": "I was tense about the exam until the first question asked for my favorite pizza topping, and I relaxed.",
+    "v": 0,
+    "w": [
+      [
+        "tense",
+        "STRESS_SIREN"
+      ],
+      [
+        "exam",
+        "BRAIN_SMART"
+      ],
+      [
+        "question",
+        "BRAIN_SMART"
+      ],
+      [
+        "pizza",
+        "FOOD_YUM"
+      ],
+      [
+        "relaxed",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "The manager announced another policy change, then revealed Friday afternoons were now reserved for naps and snacks.",
+    "v": 3,
+    "w": [
+      [
+        "manager",
+        "WORK_LAPTOP"
+      ],
+      [
+        "policy",
+        "WORK_LAPTOP"
+      ],
+      [
+        "friday",
+        "DRINK_PARTY"
+      ],
+      [
+        "naps",
+        "COFFEE_TIRED"
+      ],
+      [
+        "snacks",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "I entered the quiet library to finish my notes, but a tiny kitten stole my pen and became supervisor.",
+    "v": 2,
+    "w": [
+      [
+        "library",
+        "BRAIN_SMART"
+      ],
+      [
+        "notes",
+        "WORK_LAPTOP"
+      ],
+      [
+        "kitten",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "pen",
+        "WORK_LAPTOP"
+      ],
+      [
+        "supervisor",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "The forecast promised gray skies for our picnic, then sunlight broke through and the strawberries tasted like victory.",
+    "v": 3,
+    "w": [
+      [
+        "forecast",
+        "OCEAN_WET"
+      ],
+      [
+        "gray",
+        "SAD_BROKEN"
+      ],
+      [
+        "picnic",
+        "FOOD_YUM"
+      ],
+      [
+        "sunlight",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "strawberries",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "I started a careful budget review after breakfast, but the numbers showed enough savings for a tiny celebration.",
+    "v": 3,
+    "w": [
+      [
+        "budget",
+        "MONEY_CASH"
+      ],
+      [
+        "review",
+        "WORK_LAPTOP"
+      ],
+      [
+        "breakfast",
+        "FOOD_YUM"
+      ],
+      [
+        "savings",
+        "MONEY_CASH"
+      ],
+      [
+        "celebration",
+        "DRINK_PARTY"
+      ]
+    ]
+  },
+  {
+    "t": "Your message began with a question about dinner, then ended with a kiss that made me forget my errands.",
+    "v": 4,
+    "w": [
+      [
+        "message",
+        "LIPS_KISS"
+      ],
+      [
+        "dinner",
+        "FOOD_YUM"
+      ],
+      [
+        "kiss",
+        "LIPS_KISS"
+      ],
+      [
+        "forget",
+        "MIND_BLOWN"
+      ],
+      [
+        "errands",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "I worried the workshop would drag on all afternoon, but the hands on robot demo was delightfully chaotic.",
+    "v": 2,
+    "w": [
+      [
+        "worried",
+        "STRESS_SIREN"
+      ],
+      [
+        "workshop",
+        "WORK_LAPTOP"
+      ],
+      [
+        "afternoon",
+        "TIME_CLOCK"
+      ],
+      [
+        "robot",
+        "BUG_CODE"
+      ],
+      [
+        "chaotic",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "The spreadsheet had a mysterious error, and after one deep breath I spotted the missing zero and fixed it.",
+    "v": 3,
+    "w": [
+      [
+        "spreadsheet",
+        "WORK_LAPTOP"
+      ],
+      [
+        "error",
+        "BUG_CODE"
+      ],
+      [
+        "breath",
+        "PRAY_THANKS"
+      ],
+      [
+        "spotted",
+        "EYES_SUS"
+      ],
+      [
+        "fixed",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "I expected a plain birthday card from the team, but inside was a crown and a coupon for cake.",
+    "v": 2,
+    "w": [
+      [
+        "birthday",
+        "DRINK_PARTY"
+      ],
+      [
+        "card",
+        "HEART_LOVE"
+      ],
+      [
+        "team",
+        "WORK_LAPTOP"
+      ],
+      [
+        "crown",
+        "CROWN_KING"
+      ],
+      [
+        "cake",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "The lab report began with cautious results, then our tiny prototype survived the stress test and earned applause.",
+    "v": 3,
+    "w": [
+      [
+        "report",
+        "WORK_LAPTOP"
+      ],
+      [
+        "cautious",
+        "STRESS_SIREN"
+      ],
+      [
+        "prototype",
+        "BUG_CODE"
+      ],
+      [
+        "survived",
+        "MUSCLE_HARD"
+      ],
+      [
+        "applause",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "I opened the group chat to coordinate chores, then found everyone sharing clown photos and laughing uncontrollably.",
+    "v": 2,
+    "w": [
+      [
+        "chat",
+        "WORK_LAPTOP"
+      ],
+      [
+        "chores",
+        "WORK_LAPTOP"
+      ],
+      [
+        "clown",
+        "SILLY_CLOWN"
+      ],
+      [
+        "photos",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "laughing",
+        "LAUGH_ROFL"
+      ]
+    ]
+  },
+  {
+    "t": "The grocery list looked boring until I added mangoes, warm bread, and enough chocolate to make dinner legendary.",
+    "v": 3,
+    "w": [
+      [
+        "grocery",
+        "FOOD_YUM"
+      ],
+      [
+        "list",
+        "WORK_LAPTOP"
+      ],
+      [
+        "mangoes",
+        "FOOD_YUM"
+      ],
+      [
+        "bread",
+        "FOOD_YUM"
+      ],
+      [
+        "chocolate",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "I dreaded the long train ride with no plans, but your playlist made the rainy window feel magical.",
+    "v": 4,
+    "w": [
+      [
+        "dreaded",
+        "STRESS_SIREN"
+      ],
+      [
+        "train",
+        "TIME_CLOCK"
+      ],
+      [
+        "playlist",
+        "MUSIC_GAME"
+      ],
+      [
+        "rainy",
+        "OCEAN_WET"
+      ],
+      [
+        "magical",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "The review started with tough questions about quality, then the director called our work brilliant and promoted the team.",
+    "v": 3,
+    "w": [
+      [
+        "review",
+        "WORK_LAPTOP"
+      ],
+      [
+        "questions",
+        "BRAIN_SMART"
+      ],
+      [
+        "quality",
+        "WORK_LAPTOP"
+      ],
+      [
+        "brilliant",
+        "STAR_AMAZING"
+      ],
+      [
+        "promoted",
+        "CROWN_KING"
+      ]
+    ]
+  },
+  {
+    "t": "I was hungry and grumpy after missing lunch, then found a warm dumpling cart and forgave the entire city.",
+    "v": 2,
+    "w": [
+      [
+        "hungry",
+        "FOOD_YUM"
+      ],
+      [
+        "grumpy",
+        "ANGRY_RAGE"
+      ],
+      [
+        "lunch",
+        "FOOD_YUM"
+      ],
+      [
+        "dumpling",
+        "FOOD_YUM"
+      ],
+      [
+        "forgave",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "The rehearsal began with a nervous wrong note, but the band found its groove and filled the hall with joy.",
+    "v": 3,
+    "w": [
+      [
+        "rehearsal",
+        "MUSIC_GAME"
+      ],
+      [
+        "nervous",
+        "STRESS_SIREN"
+      ],
+      [
+        "note",
+        "MUSIC_GAME"
+      ],
+      [
+        "band",
+        "MUSIC_GAME"
+      ],
+      [
+        "joy",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "I sent a sensible reminder about the meeting, then your playful reply turned my serious face into a grin.",
+    "v": 4,
+    "w": [
+      [
+        "reminder",
+        "TIME_CLOCK"
+      ],
+      [
+        "meeting",
+        "WORK_LAPTOP"
+      ],
+      [
+        "playful",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "serious",
+        "WORK_LAPTOP"
+      ],
+      [
+        "grin",
+        "LAUGH_ROFL"
+      ]
+    ]
+  },
+  {
+    "t": "The repair estimate looked painful at first, but the mechanic found a loose cable and saved my whole paycheck.",
+    "v": 3,
+    "w": [
+      [
+        "repair",
+        "WORK_LAPTOP"
+      ],
+      [
+        "estimate",
+        "MONEY_CASH"
+      ],
+      [
+        "painful",
+        "STRESS_SIREN"
+      ],
+      [
+        "cable",
+        "BUG_CODE"
+      ],
+      [
+        "paycheck",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "I began the morning buried under emails, then a kind note from my friend reminded me to breathe and smile.",
+    "v": 3,
+    "w": [
+      [
+        "morning",
+        "TIME_CLOCK"
+      ],
+      [
+        "emails",
+        "WORK_LAPTOP"
+      ],
+      [
+        "kind",
+        "HEART_LOVE"
+      ],
+      [
+        "friend",
+        "HEART_LOVE"
+      ],
+      [
+        "smile",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "The cooking plan seemed ambitious for one sleepy evening, but our lopsided noodles became the funniest dinner ever.",
+    "v": 2,
+    "w": [
+      [
+        "cooking",
+        "FOOD_YUM"
+      ],
+      [
+        "ambitious",
+        "STRESS_SIREN"
+      ],
+      [
+        "sleepy",
+        "COFFEE_TIRED"
+      ],
+      [
+        "noodles",
+        "FOOD_YUM"
+      ],
+      [
+        "funniest",
+        "LAUGH_ROFL"
+      ]
+    ]
+  },
+  {
+    "t": "I approached the interview with shaky hands, then answered the final question so well that they offered me the job.",
+    "v": 3,
+    "w": [
+      [
+        "interview",
+        "WORK_LAPTOP"
+      ],
+      [
+        "shaky",
+        "STRESS_SIREN"
+      ],
+      [
+        "question",
+        "BRAIN_SMART"
+      ],
+      [
+        "offered",
+        "MONEY_CASH"
+      ],
+      [
+        "job",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The hallway was quiet after everyone left, but your note on my desk made the lonely evening feel warm.",
+    "v": 4,
+    "w": [
+      [
+        "hallway",
+        "SAD_BROKEN"
+      ],
+      [
+        "quiet",
+        "SAD_BROKEN"
+      ],
+      [
+        "note",
+        "HEART_LOVE"
+      ],
+      [
+        "desk",
+        "WORK_LAPTOP"
+      ],
+      [
+        "warm",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "I worried the garden had dried out during vacation, then spotted fresh green leaves and a buzzing bee party.",
+    "v": 2,
+    "w": [
+      [
+        "worried",
+        "STRESS_SIREN"
+      ],
+      [
+        "garden",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "dried",
+        "SAD_BROKEN"
+      ],
+      [
+        "leaves",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "bee",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "The team started with a cautious launch plan, then our first users cheered, shared links, and broke the signup record.",
+    "v": 3,
+    "w": [
+      [
+        "team",
+        "WORK_LAPTOP"
+      ],
+      [
+        "cautious",
+        "STRESS_SIREN"
+      ],
+      [
+        "launch",
+        "ROCKET_SHIP"
+      ],
+      [
+        "cheered",
+        "FIRE_HYPE"
+      ],
+      [
+        "record",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "I planned to clean my room before bedtime, but one sock wore a tiny hat and became tonight's celebrity.",
+    "v": 2,
+    "w": [
+      [
+        "clean",
+        "WORK_LAPTOP"
+      ],
+      [
+        "room",
+        "BED_NIGHT"
+      ],
+      [
+        "bedtime",
+        "BED_NIGHT"
+      ],
+      [
+        "sock",
+        "SILLY_CLOWN"
+      ],
+      [
+        "celebrity",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "The bank alert made me tense during breakfast, then I saw it was a refund and ordered extra pancakes.",
+    "v": 3,
+    "w": [
+      [
+        "bank",
+        "MONEY_CASH"
+      ],
+      [
+        "alert",
+        "STRESS_SIREN"
+      ],
+      [
+        "tense",
+        "STRESS_SIREN"
+      ],
+      [
+        "refund",
+        "MONEY_CASH"
+      ],
+      [
+        "pancakes",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "I opened our serious planning document, but your doodled heart in the margin made the whole day sweeter.",
+    "v": 4,
+    "w": [
+      [
+        "planning",
+        "WORK_LAPTOP"
+      ],
+      [
+        "document",
+        "WORK_LAPTOP"
+      ],
+      [
+        "doodled",
+        "SILLY_CLOWN"
+      ],
+      [
+        "heart",
+        "HEART_LOVE"
+      ],
+      [
+        "sweeter",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "The storm canceled our beach trip, then friends arrived with hot cocoa and turned the living room into camp.",
+    "v": 3,
+    "w": [
+      [
+        "storm",
+        "OCEAN_WET"
+      ],
+      [
+        "canceled",
+        "CROSS_NO"
+      ],
+      [
+        "beach",
+        "OCEAN_WET"
+      ],
+      [
+        "friends",
+        "HEART_LOVE"
+      ],
+      [
+        "cocoa",
+        "DRINK_PARTY"
+      ]
+    ]
+  },
+  {
+    "t": "I started drafting a stern reply to the messy thread, then reread it and replaced everything with one laughing cat.",
+    "v": 2,
+    "w": [
+      [
+        "drafting",
+        "WORK_LAPTOP"
+      ],
+      [
+        "stern",
+        "ANGRY_RAGE"
+      ],
+      [
+        "thread",
+        "WORK_LAPTOP"
+      ],
+      [
+        "reread",
+        "EYES_SUS"
+      ],
+      [
+        "cat",
+        "CAT_DOG_CUTE"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,812 @@
+[
+  {
+    "t": "The group chat elected a pigeon mayor and immediately questioned its tax policy.",
+    "v": 2,
+    "w": [
+      [
+        "pigeon",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "mayor",
+        "SILLY_CLOWN"
+      ],
+      [
+        "chat",
+        "LAUGH_ROFL"
+      ]
+    ]
+  },
+  {
+    "t": "She said he was mysterious, but he just forgot how calendars work.",
+    "v": 2,
+    "w": [
+      [
+        "mysterious",
+        "EYES_SUS"
+      ],
+      [
+        "forgot",
+        "SKULL_DEAD"
+      ],
+      [
+        "calendars",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Breaking news: someone liked their own message and called it community support.",
+    "v": 2,
+    "w": [
+      [
+        "breaking",
+        "MIND_BLOWN"
+      ],
+      [
+        "liked",
+        "SILLY_CLOWN"
+      ],
+      [
+        "support",
+        "LAUGH_ROFL"
+      ]
+    ]
+  },
+  {
+    "t": "My leftover noodles started a podcast about betrayal and kitchen politics.",
+    "v": 2,
+    "w": [
+      [
+        "noodles",
+        "FOOD_YUM"
+      ],
+      [
+        "podcast",
+        "MUSIC_GAME"
+      ],
+      [
+        "betrayal",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "That red flag has a loyalty card and collects stamps from every ex.",
+    "v": 2,
+    "w": [
+      [
+        "flag",
+        "EYES_SUS"
+      ],
+      [
+        "loyalty",
+        "SILLY_CLOWN"
+      ],
+      [
+        "ex",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "The vibes are cooked, the rice is undercooked, and nobody trusts the chef.",
+    "v": 2,
+    "w": [
+      [
+        "vibes",
+        "SKULL_DEAD"
+      ],
+      [
+        "rice",
+        "FOOD_YUM"
+      ],
+      [
+        "chef",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "I am not delulu; the raccoon clearly sent that email with intent.",
+    "v": 2,
+    "w": [
+      [
+        "delulu",
+        "EYES_SUS"
+      ],
+      [
+        "raccoon",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "email",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Someone brought a single grape to the potluck and demanded a standing ovation.",
+    "v": 2,
+    "w": [
+      [
+        "grape",
+        "FOOD_YUM"
+      ],
+      [
+        "potluck",
+        "DRINK_PARTY"
+      ],
+      [
+        "ovation",
+        "LAUGH_ROFL"
+      ]
+    ]
+  },
+  {
+    "t": "This meeting could have been a duck, and frankly the duck agrees.",
+    "v": 2,
+    "w": [
+      [
+        "meeting",
+        "WORK_LAPTOP"
+      ],
+      [
+        "duck",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "agrees",
+        "LAUGH_ROFL"
+      ]
+    ]
+  },
+  {
+    "t": "He called himself a catch, but the fishing pole filed a complaint.",
+    "v": 2,
+    "w": [
+      [
+        "catch",
+        "EYES_SUS"
+      ],
+      [
+        "fishing",
+        "OCEAN_WET"
+      ],
+      [
+        "complaint",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "The rumor has legs, a tiny hat, and absolutely no source whatsoever.",
+    "v": 2,
+    "w": [
+      [
+        "rumor",
+        "EYES_SUS"
+      ],
+      [
+        "hat",
+        "SILLY_CLOWN"
+      ],
+      [
+        "source",
+        "SKULL_DEAD"
+      ]
+    ]
+  },
+  {
+    "t": "I laughed so hard the houseplant started asking for emotional support.",
+    "v": 2,
+    "w": [
+      [
+        "laughed",
+        "LAUGH_ROFL"
+      ],
+      [
+        "houseplant",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "support",
+        "SOB_CRY"
+      ]
+    ]
+  },
+  {
+    "t": "Our group project is four clowns sharing one brain cell and a charger.",
+    "v": 2,
+    "w": [
+      [
+        "project",
+        "WORK_LAPTOP"
+      ],
+      [
+        "clowns",
+        "SILLY_CLOWN"
+      ],
+      [
+        "brain",
+        "BRAIN_SMART"
+      ]
+    ]
+  },
+  {
+    "t": "The lasagna looks suspiciously confident for something with that many layers.",
+    "v": 2,
+    "w": [
+      [
+        "lasagna",
+        "FOOD_YUM"
+      ],
+      [
+        "confident",
+        "CROWN_KING"
+      ],
+      [
+        "suspiciously",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "She posted a cryptic quote, then blamed the moon for the comments.",
+    "v": 2,
+    "w": [
+      [
+        "cryptic",
+        "EYES_SUS"
+      ],
+      [
+        "moon",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "comments",
+        "LAUGH_ROFL"
+      ]
+    ]
+  },
+  {
+    "t": "The hamster escaped again and now apparently has a small business empire.",
+    "v": 2,
+    "w": [
+      [
+        "hamster",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "escaped",
+        "SILLY_CLOWN"
+      ],
+      [
+        "empire",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "This timeline is just soup with notifications, and somehow the soup is winning.",
+    "v": 2,
+    "w": [
+      [
+        "timeline",
+        "TIME_CLOCK"
+      ],
+      [
+        "soup",
+        "FOOD_YUM"
+      ],
+      [
+        "winning",
+        "CROWN_KING"
+      ]
+    ]
+  },
+  {
+    "t": "He sent one thumbs-up and the entire friend group filed a wellness check.",
+    "v": 2,
+    "w": [
+      [
+        "thumbsup",
+        "CHECK_YES"
+      ],
+      [
+        "friend",
+        "HEART_LOVE"
+      ],
+      [
+        "wellness",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "The vibes changed when the parrot started repeating everyone's search history.",
+    "v": 2,
+    "w": [
+      [
+        "vibes",
+        "EYES_SUS"
+      ],
+      [
+        "parrot",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "history",
+        "SKULL_DEAD"
+      ]
+    ]
+  },
+  {
+    "t": "I came for gossip and left with three theories and a suspicious muffin.",
+    "v": 2,
+    "w": [
+      [
+        "gossip",
+        "EYES_SUS"
+      ],
+      [
+        "theories",
+        "BRAIN_SMART"
+      ],
+      [
+        "muffin",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "That apology had the emotional depth of a wet tortilla on vacation.",
+    "v": 2,
+    "w": [
+      [
+        "apology",
+        "SOB_CRY"
+      ],
+      [
+        "tortilla",
+        "FOOD_YUM"
+      ],
+      [
+        "vacation",
+        "OCEAN_WET"
+      ]
+    ]
+  },
+  {
+    "t": "The cat knocked over one cup and accepted its promotion to household manager.",
+    "v": 2,
+    "w": [
+      [
+        "cat",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "cup",
+        "FOOD_YUM"
+      ],
+      [
+        "promotion",
+        "CROWN_KING"
+      ]
+    ]
+  },
+  {
+    "t": "My brain opened seventeen tabs, then forgot which one was making whale noises.",
+    "v": 2,
+    "w": [
+      [
+        "brain",
+        "BRAIN_SMART"
+      ],
+      [
+        "tabs",
+        "WORK_LAPTOP"
+      ],
+      [
+        "whale",
+        "OCEAN_WET"
+      ]
+    ]
+  },
+  {
+    "t": "A single eyebrow raise just launched a full investigation in the chat.",
+    "v": 2,
+    "w": [
+      [
+        "eyebrow",
+        "EYES_SUS"
+      ],
+      [
+        "investigation",
+        "BUG_CODE"
+      ],
+      [
+        "chat",
+        "MIND_BLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "They are not dating; they are just exchanging soup and suspiciously long glances.",
+    "v": 2,
+    "w": [
+      [
+        "dating",
+        "HEART_LOVE"
+      ],
+      [
+        "soup",
+        "FOOD_YUM"
+      ],
+      [
+        "glances",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "The sandwich vanished, and now every lunchbox is under formal interrogation.",
+    "v": 2,
+    "w": [
+      [
+        "sandwich",
+        "FOOD_YUM"
+      ],
+      [
+        "vanished",
+        "SKULL_DEAD"
+      ],
+      [
+        "interrogation",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "My calendar has more plot twists than the raccoon soap opera upstairs.",
+    "v": 2,
+    "w": [
+      [
+        "calendar",
+        "TIME_CLOCK"
+      ],
+      [
+        "plot",
+        "MIND_BLOWN"
+      ],
+      [
+        "raccoon",
+        "CAT_DOG_CUTE"
+      ]
+    ]
+  },
+  {
+    "t": "The clown behavior is immaculate, but the spreadsheet remains deeply offended.",
+    "v": 2,
+    "w": [
+      [
+        "clown",
+        "SILLY_CLOWN"
+      ],
+      [
+        "immaculate",
+        "STAR_AMAZING"
+      ],
+      [
+        "spreadsheet",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "He called it a soft launch; the neighborhood already knows the dog's name.",
+    "v": 2,
+    "w": [
+      [
+        "launch",
+        "ROCKET_SHIP"
+      ],
+      [
+        "neighborhood",
+        "EYES_SUS"
+      ],
+      [
+        "dog",
+        "CAT_DOG_CUTE"
+      ]
+    ]
+  },
+  {
+    "t": "Our houseplant has better boundaries than the entire family group chat.",
+    "v": 2,
+    "w": [
+      [
+        "houseplant",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "boundaries",
+        "CROWN_KING"
+      ],
+      [
+        "chat",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "I said one tiny secret, and now the pigeons have a group thread.",
+    "v": 2,
+    "w": [
+      [
+        "secret",
+        "EYES_SUS"
+      ],
+      [
+        "pigeons",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "thread",
+        "LAUGH_ROFL"
+      ]
+    ]
+  },
+  {
+    "t": "The fridge light witnessed everything and still refuses to testify publicly.",
+    "v": 2,
+    "w": [
+      [
+        "fridge",
+        "FOOD_YUM"
+      ],
+      [
+        "witnessed",
+        "EYES_SUS"
+      ],
+      [
+        "testify",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "This friendship is mostly memes, emergency snacks, and aggressively incorrect directions.",
+    "v": 2,
+    "w": [
+      [
+        "friendship",
+        "HEART_LOVE"
+      ],
+      [
+        "memes",
+        "LAUGH_ROFL"
+      ],
+      [
+        "snacks",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "Someone yelled plot twist, and a potato rolled dramatically under the couch.",
+    "v": 2,
+    "w": [
+      [
+        "plot",
+        "MIND_BLOWN"
+      ],
+      [
+        "potato",
+        "FOOD_YUM"
+      ],
+      [
+        "dramatically",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "The group chat is conducting a trial, and the defendant is one suspicious lasagna.",
+    "v": 2,
+    "w": [
+      [
+        "chat",
+        "EYES_SUS"
+      ],
+      [
+        "trial",
+        "SILLY_CLOWN"
+      ],
+      [
+        "lasagna",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "I have reached peak nonsense and am now accepting snacks as legal counsel.",
+    "v": 2,
+    "w": [
+      [
+        "nonsense",
+        "SILLY_CLOWN"
+      ],
+      [
+        "snacks",
+        "FOOD_YUM"
+      ],
+      [
+        "counsel",
+        "BRAIN_SMART"
+      ]
+    ]
+  },
+  {
+    "t": "The raccoon wore sunglasses indoors and somehow became the most employable person here.",
+    "v": 2,
+    "w": [
+      [
+        "raccoon",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "sunglasses",
+        "CROWN_KING"
+      ],
+      [
+        "employable",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "A cucumber just rolled off the counter like it had unfinished business.",
+    "v": 2,
+    "w": [
+      [
+        "cucumber",
+        "FOOD_YUM"
+      ],
+      [
+        "rolled",
+        "SILLY_CLOWN"
+      ],
+      [
+        "business",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The gossip is stale, but the delivery has fresh circus tent energy.",
+    "v": 2,
+    "w": [
+      [
+        "gossip",
+        "EYES_SUS"
+      ],
+      [
+        "stale",
+        "SKULL_DEAD"
+      ],
+      [
+        "circus",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "My inbox is a haunted swamp where unread emails gather and whisper politely.",
+    "v": 2,
+    "w": [
+      [
+        "inbox",
+        "WORK_LAPTOP"
+      ],
+      [
+        "haunted",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "emails",
+        "SKULL_DEAD"
+      ]
+    ]
+  },
+  {
+    "t": "They made eye contact once and now the chat is drafting wedding seating charts.",
+    "v": 2,
+    "w": [
+      [
+        "eye",
+        "EYES_SUS"
+      ],
+      [
+        "chat",
+        "HEART_LOVE"
+      ],
+      [
+        "wedding",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "The soup was so dramatic it needed a tiny violin and personal boundaries.",
+    "v": 2,
+    "w": [
+      [
+        "soup",
+        "FOOD_YUM"
+      ],
+      [
+        "violin",
+        "MUSIC_GAME"
+      ],
+      [
+        "dramatic",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "Someone brought a spreadsheet to brunch and the eggs immediately called security.",
+    "v": 2,
+    "w": [
+      [
+        "spreadsheet",
+        "WORK_LAPTOP"
+      ],
+      [
+        "brunch",
+        "FOOD_YUM"
+      ],
+      [
+        "eggs",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "We are one group text away from appointing the dog chief chaos officer.",
+    "v": 2,
+    "w": [
+      [
+        "text",
+        "LAUGH_ROFL"
+      ],
+      [
+        "dog",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "chaos",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "The red flags formed a marching band and somehow the sousaphone is on fire.",
+    "v": 2,
+    "w": [
+      [
+        "flags",
+        "EYES_SUS"
+      ],
+      [
+        "band",
+        "MUSIC_GAME"
+      ],
+      [
+        "fire",
+        "FIRE_HYPE"
+      ]
+    ]
+  }
+]

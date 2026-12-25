@@ -1,0 +1,654 @@
+[
+  {
+    "t": "I made extra pasta, so there is plenty if you want some.",
+    "v": 0,
+    "w": [
+      [
+        "pasta",
+        "FOOD_YUM"
+      ],
+      [
+        "plenty",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "The coffee shop on the corner has a quiet table by the window.",
+    "v": 0,
+    "w": [
+      [
+        "coffee",
+        "COFFEE_TIRED"
+      ],
+      [
+        "window",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "It might rain later, so I packed my light jacket just in case.",
+    "v": 0,
+    "w": [
+      [
+        "rain",
+        "OCEAN_WET"
+      ],
+      [
+        "jacket",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "That movie was longer than I expected, but the ending worked for me.",
+    "v": 0,
+    "w": [
+      [
+        "movie",
+        "MUSIC_GAME"
+      ],
+      [
+        "ending",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "My train gets in around six, and I should be home by seven.",
+    "v": 0,
+    "w": [
+      [
+        "train",
+        "TIME_CLOCK"
+      ],
+      [
+        "home",
+        "CAT_DOG_CUTE"
+      ]
+    ]
+  },
+  {
+    "t": "I slept pretty well and finally woke up before my alarm today.",
+    "v": 0,
+    "w": [
+      [
+        "slept",
+        "BED_NIGHT"
+      ],
+      [
+        "alarm",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "I took the dog around the block before breakfast this morning.",
+    "v": 0,
+    "w": [
+      [
+        "dog",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "breakfast",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "My sister called to ask how the new apartment is coming along.",
+    "v": 0,
+    "w": [
+      [
+        "sister",
+        "HEART_LOVE"
+      ],
+      [
+        "apartment",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "The weekend looks open, so I might visit the farmers market Saturday.",
+    "v": 0,
+    "w": [
+      [
+        "weekend",
+        "TIME_CLOCK"
+      ],
+      [
+        "market",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "I have been listening to that playlist while doing dishes lately.",
+    "v": 0,
+    "w": [
+      [
+        "playlist",
+        "MUSIC_GAME"
+      ],
+      [
+        "dishes",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "We can play a quick round after dinner if everyone is still around.",
+    "v": 0,
+    "w": [
+      [
+        "play",
+        "MUSIC_GAME"
+      ],
+      [
+        "dinner",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "Thanks for checking in yesterday; I was a little quiet but feeling better.",
+    "v": 0,
+    "w": [
+      [
+        "thanks",
+        "PRAY_THANKS"
+      ],
+      [
+        "better",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "I put the soup in the fridge, where it can chill with the leftovers.",
+    "v": 2,
+    "w": [
+      [
+        "soup",
+        "FOOD_YUM"
+      ],
+      [
+        "chill",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "The forecast says sunshine, so my umbrella can enjoy a day off.",
+    "v": 2,
+    "w": [
+      [
+        "sunshine",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "umbrella",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "I made coffee so strong it probably just applied for a second job.",
+    "v": 2,
+    "w": [
+      [
+        "coffee",
+        "COFFEE_TIRED"
+      ],
+      [
+        "strong",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "My cat inspected the suitcase and decided it was now her vacation home.",
+    "v": 2,
+    "w": [
+      [
+        "cat",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "suitcase",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "I tried a workout video and my legs filed a very dramatic complaint.",
+    "v": 2,
+    "w": [
+      [
+        "workout",
+        "MUSCLE_HARD"
+      ],
+      [
+        "legs",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "The movie snacks disappeared so fast I think the popcorn learned to teleport.",
+    "v": 2,
+    "w": [
+      [
+        "movie",
+        "MUSIC_GAME"
+      ],
+      [
+        "popcorn",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "My brother brought a board game and somehow lost to the houseplant.",
+    "v": 2,
+    "w": [
+      [
+        "game",
+        "MUSIC_GAME"
+      ],
+      [
+        "houseplant",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "I packed three sweaters for a weekend trip that lasts exactly one night.",
+    "v": 2,
+    "w": [
+      [
+        "sweaters",
+        "SILLY_CLOWN"
+      ],
+      [
+        "trip",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The dog stole my sock and left a toy as a suspicious replacement.",
+    "v": 2,
+    "w": [
+      [
+        "dog",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "sock",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "I danced while making toast and gave the kitchen a tiny concert.",
+    "v": 2,
+    "w": [
+      [
+        "toast",
+        "FOOD_YUM"
+      ],
+      [
+        "concert",
+        "MUSIC_GAME"
+      ]
+    ]
+  },
+  {
+    "t": "My friends brought snacks, jokes, and a puzzle with one deeply confusing piece.",
+    "v": 2,
+    "w": [
+      [
+        "snacks",
+        "FOOD_YUM"
+      ],
+      [
+        "puzzle",
+        "MIND_BLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "I went to bed early, then stayed awake naming imaginary vacation spots.",
+    "v": 2,
+    "w": [
+      [
+        "bed",
+        "BED_NIGHT"
+      ],
+      [
+        "vacation",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "We found a cozy cafe with excellent cake and a sunny little patio.",
+    "v": 3,
+    "w": [
+      [
+        "cafe",
+        "COFFEE_TIRED"
+      ],
+      [
+        "cake",
+        "FOOD_YUM"
+      ],
+      [
+        "sunny",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "That new song has been stuck in my head all day, and I love it.",
+    "v": 3,
+    "w": [
+      [
+        "song",
+        "MUSIC_GAME"
+      ],
+      [
+        "love",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "The weather cleared up right as we reached the beach, perfect timing.",
+    "v": 3,
+    "w": [
+      [
+        "weather",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "beach",
+        "OCEAN_WET"
+      ]
+    ]
+  },
+  {
+    "t": "I finally beat the game level that had been bothering me all week.",
+    "v": 3,
+    "w": [
+      [
+        "beat",
+        "CROWN_KING"
+      ],
+      [
+        "game",
+        "MUSIC_GAME"
+      ]
+    ]
+  },
+  {
+    "t": "Our road trip playlist is ready, and the snacks are packed for everyone.",
+    "v": 3,
+    "w": [
+      [
+        "playlist",
+        "MUSIC_GAME"
+      ],
+      [
+        "snacks",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "My friend got the job, and we are celebrating with noodles tonight.",
+    "v": 3,
+    "w": [
+      [
+        "job",
+        "WORK_LAPTOP"
+      ],
+      [
+        "celebrating",
+        "DRINK_PARTY"
+      ]
+    ]
+  },
+  {
+    "t": "I finished the workout and feel stronger than I did when I started.",
+    "v": 3,
+    "w": [
+      [
+        "workout",
+        "MUSCLE_HARD"
+      ],
+      [
+        "stronger",
+        "MUSCLE_HARD"
+      ]
+    ]
+  },
+  {
+    "t": "The family dinner was loud, warm, and full of everyone's favorite dishes.",
+    "v": 3,
+    "w": [
+      [
+        "family",
+        "HEART_LOVE"
+      ],
+      [
+        "dinner",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "I slept through the night and woke up with enough energy for everything.",
+    "v": 3,
+    "w": [
+      [
+        "slept",
+        "BED_NIGHT"
+      ],
+      [
+        "energy",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "You picked the perfect movie, and I am still thinking about that ending.",
+    "v": 3,
+    "w": [
+      [
+        "movie",
+        "MUSIC_GAME"
+      ],
+      [
+        "perfect",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "I saved you the window seat and the last slice of strawberry cake.",
+    "v": 4,
+    "w": [
+      [
+        "you",
+        "HEART_LOVE"
+      ],
+      [
+        "seat",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "cake",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "Want to share coffee tomorrow and pretend neither of us checks the time?",
+    "v": 4,
+    "w": [
+      [
+        "share",
+        "HEART_LOVE"
+      ],
+      [
+        "coffee",
+        "COFFEE_TIRED"
+      ],
+      [
+        "tomorrow",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "Your smile made this rainy walk feel like the nicest part of my day.",
+    "v": 4,
+    "w": [
+      [
+        "smile",
+        "LIPS_KISS"
+      ],
+      [
+        "rainy",
+        "OCEAN_WET"
+      ],
+      [
+        "nicest",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "You can pick the movie if I get to sit close on the couch.",
+    "v": 4,
+    "w": [
+      [
+        "movie",
+        "MUSIC_GAME"
+      ],
+      [
+        "close",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "couch",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "I packed an extra snack for you, mostly because you are easy to spoil.",
+    "v": 4,
+    "w": [
+      [
+        "snack",
+        "FOOD_YUM"
+      ],
+      [
+        "spoil",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "This song reminds me of you, and now the whole bus ride feels sweeter.",
+    "v": 4,
+    "w": [
+      [
+        "song",
+        "MUSIC_GAME"
+      ],
+      [
+        "you",
+        "HEART_LOVE"
+      ],
+      [
+        "sweeter",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "Your dog likes me, so I think I have an excellent chance with you.",
+    "v": 4,
+    "w": [
+      [
+        "dog",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "chance",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "I would gladly miss one more train if it meant walking home with you.",
+    "v": 4,
+    "w": [
+      [
+        "train",
+        "TIME_CLOCK"
+      ],
+      [
+        "walking",
+        "HEART_LOVE"
+      ],
+      [
+        "home",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "You looked so cozy in that sweater that I almost forgot what I was saying.",
+    "v": 4,
+    "w": [
+      [
+        "cozy",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "sweater",
+        "HEART_LOVE"
+      ],
+      [
+        "forgot",
+        "MIND_BLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "Save me a spot beside you this weekend, and I will bring the good coffee.",
+    "v": 4,
+    "w": [
+      [
+        "beside",
+        "HEART_LOVE"
+      ],
+      [
+        "weekend",
+        "TIME_CLOCK"
+      ],
+      [
+        "coffee",
+        "COFFEE_TIRED"
+      ]
+    ]
+  }
+]

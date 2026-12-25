@@ -1,0 +1,798 @@
+[
+  {
+    "t": "My toaster launched breakfast like it was late for a meeting.",
+    "v": 2,
+    "w": [
+      [
+        "toaster",
+        "SILLY_CLOWN"
+      ],
+      [
+        "breakfast",
+        "FOOD_YUM"
+      ],
+      [
+        "meeting",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The cat stared at my salad and filed a formal complaint.",
+    "v": 2,
+    "w": [
+      [
+        "cat",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "salad",
+        "FOOD_YUM"
+      ],
+      [
+        "complaint",
+        "ANGRY_RAGE"
+      ]
+    ]
+  },
+  {
+    "t": "I waved at a stranger, then kept waving because panic took over.",
+    "v": 2,
+    "w": [
+      [
+        "stranger",
+        "EYES_SUS"
+      ],
+      [
+        "waving",
+        "SILLY_CLOWN"
+      ],
+      [
+        "panic",
+        "STRESS_SIREN"
+      ]
+    ]
+  },
+  {
+    "t": "My socks vanished in the laundry and started a tiny underground society.",
+    "v": 2,
+    "w": [
+      [
+        "socks",
+        "SILLY_CLOWN"
+      ],
+      [
+        "laundry",
+        "WORK_LAPTOP"
+      ],
+      [
+        "society",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "The banana slipped from my hand like it had dramatic theater training.",
+    "v": 2,
+    "w": [
+      [
+        "banana",
+        "FOOD_YUM"
+      ],
+      [
+        "slipped",
+        "SILLY_CLOWN"
+      ],
+      [
+        "dramatic",
+        "LAUGH_ROFL"
+      ]
+    ]
+  },
+  {
+    "t": "I opened the fridge for answers and found one suspicious pickle.",
+    "v": 2,
+    "w": [
+      [
+        "fridge",
+        "FOOD_YUM"
+      ],
+      [
+        "answers",
+        "BRAIN_SMART"
+      ],
+      [
+        "pickle",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "My dog barked at a leaf, and the leaf showed absolutely no remorse.",
+    "v": 2,
+    "w": [
+      [
+        "dog",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "leaf",
+        "SILLY_CLOWN"
+      ],
+      [
+        "remorse",
+        "LAUGH_ROFL"
+      ]
+    ]
+  },
+  {
+    "t": "The elevator doors closed just as I reached them, which felt deeply personal.",
+    "v": 2,
+    "w": [
+      [
+        "elevator",
+        "TIME_CLOCK"
+      ],
+      [
+        "doors",
+        "CROSS_NO"
+      ],
+      [
+        "personal",
+        "SAD_BROKEN"
+      ]
+    ]
+  },
+  {
+    "t": "I tried to whisper a secret and accidentally announced it to the whole room.",
+    "v": 2,
+    "w": [
+      [
+        "whisper",
+        "EYES_SUS"
+      ],
+      [
+        "secret",
+        "EYES_SUS"
+      ],
+      [
+        "room",
+        "SKULL_DEAD"
+      ]
+    ]
+  },
+  {
+    "t": "My coffee got cold while I searched for the mug I was holding.",
+    "v": 2,
+    "w": [
+      [
+        "coffee",
+        "COFFEE_TIRED"
+      ],
+      [
+        "cold",
+        "SAD_BROKEN"
+      ],
+      [
+        "mug",
+        "SKULL_DEAD"
+      ]
+    ]
+  },
+  {
+    "t": "The grocery cart had one wobbly wheel and a grudge against every aisle.",
+    "v": 2,
+    "w": [
+      [
+        "cart",
+        "SILLY_CLOWN"
+      ],
+      [
+        "wobbly",
+        "LAUGH_ROFL"
+      ],
+      [
+        "aisle",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "I told my plant to hang in there, and it dropped a leaf for emphasis.",
+    "v": 2,
+    "w": [
+      [
+        "plant",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "leaf",
+        "SILLY_CLOWN"
+      ],
+      [
+        "emphasis",
+        "SKULL_DEAD"
+      ]
+    ]
+  },
+  {
+    "t": "My phone autocorrected a normal text into a message from a confused wizard.",
+    "v": 2,
+    "w": [
+      [
+        "phone",
+        "BUG_CODE"
+      ],
+      [
+        "text",
+        "BUG_CODE"
+      ],
+      [
+        "wizard",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "The microwave beeped so loudly that my leftovers filed for witness protection.",
+    "v": 2,
+    "w": [
+      [
+        "microwave",
+        "SILLY_CLOWN"
+      ],
+      [
+        "beeped",
+        "STRESS_SIREN"
+      ],
+      [
+        "leftovers",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "I wore two different shoes and walked like a confused penguin with a schedule.",
+    "v": 2,
+    "w": [
+      [
+        "shoes",
+        "SILLY_CLOWN"
+      ],
+      [
+        "penguin",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "schedule",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "My umbrella flipped inside out and became a tiny wet satellite.",
+    "v": 2,
+    "w": [
+      [
+        "umbrella",
+        "OCEAN_WET"
+      ],
+      [
+        "flipped",
+        "SILLY_CLOWN"
+      ],
+      [
+        "satellite",
+        "ROCKET_SHIP"
+      ]
+    ]
+  },
+  {
+    "t": "The bread fell butter side down and somehow looked smug about it.",
+    "v": 2,
+    "w": [
+      [
+        "bread",
+        "FOOD_YUM"
+      ],
+      [
+        "butter",
+        "FOOD_YUM"
+      ],
+      [
+        "smug",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "I practiced a cool greeting in the mirror and still high fived the air.",
+    "v": 2,
+    "w": [
+      [
+        "greeting",
+        "SILLY_CLOWN"
+      ],
+      [
+        "mirror",
+        "EYES_SUS"
+      ],
+      [
+        "high",
+        "LAUGH_ROFL"
+      ]
+    ]
+  },
+  {
+    "t": "My neighbor's rooster seems to believe sunrise is a personal concert request.",
+    "v": 2,
+    "w": [
+      [
+        "rooster",
+        "MUSIC_GAME"
+      ],
+      [
+        "sunrise",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "concert",
+        "MUSIC_GAME"
+      ]
+    ]
+  },
+  {
+    "t": "The couch swallowed my remote and refused to discuss the situation.",
+    "v": 2,
+    "w": [
+      [
+        "couch",
+        "SILLY_CLOWN"
+      ],
+      [
+        "remote",
+        "MUSIC_GAME"
+      ],
+      [
+        "situation",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "I sneezed during a quiet meeting and startled the entire spreadsheet.",
+    "v": 2,
+    "w": [
+      [
+        "sneezed",
+        "LAUGH_ROFL"
+      ],
+      [
+        "meeting",
+        "WORK_LAPTOP"
+      ],
+      [
+        "spreadsheet",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "My pancake came out shaped like a map to a very syrupy kingdom.",
+    "v": 2,
+    "w": [
+      [
+        "pancake",
+        "FOOD_YUM"
+      ],
+      [
+        "map",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "syrupy",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "The dog stole my sock and then looked offended by the accusation.",
+    "v": 2,
+    "w": [
+      [
+        "dog",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "sock",
+        "SILLY_CLOWN"
+      ],
+      [
+        "offended",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "I tried a fancy font and my grocery list suddenly looked like royal decrees.",
+    "v": 2,
+    "w": [
+      [
+        "font",
+        "SILLY_CLOWN"
+      ],
+      [
+        "grocery",
+        "FOOD_YUM"
+      ],
+      [
+        "royal",
+        "CROWN_KING"
+      ]
+    ]
+  },
+  {
+    "t": "My date said they loved surprises, so I showed up carrying a cabbage.",
+    "v": 2,
+    "w": [
+      [
+        "date",
+        "HEART_LOVE"
+      ],
+      [
+        "surprises",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "cabbage",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "The vending machine ate my coin and offered a long, silent stare.",
+    "v": 2,
+    "w": [
+      [
+        "vending",
+        "MONEY_CASH"
+      ],
+      [
+        "coin",
+        "MONEY_CASH"
+      ],
+      [
+        "stare",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "I said enjoy your meal to the cashier, and now we both live with it.",
+    "v": 2,
+    "w": [
+      [
+        "meal",
+        "FOOD_YUM"
+      ],
+      [
+        "cashier",
+        "SKULL_DEAD"
+      ],
+      [
+        "enjoy",
+        "LAUGH_ROFL"
+      ]
+    ]
+  },
+  {
+    "t": "My alarm clock rang, and I negotiated for five more minutes like a tiny lawyer.",
+    "v": 2,
+    "w": [
+      [
+        "alarm",
+        "TIME_CLOCK"
+      ],
+      [
+        "minutes",
+        "TIME_CLOCK"
+      ],
+      [
+        "lawyer",
+        "BRAIN_SMART"
+      ]
+    ]
+  },
+  {
+    "t": "A pigeon walked past me with the confidence of a tiny city mayor.",
+    "v": 2,
+    "w": [
+      [
+        "pigeon",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "confidence",
+        "CROWN_KING"
+      ],
+      [
+        "mayor",
+        "CROWN_KING"
+      ]
+    ]
+  },
+  {
+    "t": "The soup was so hot that my spoon needed a brief vacation.",
+    "v": 2,
+    "w": [
+      [
+        "soup",
+        "FOOD_YUM"
+      ],
+      [
+        "hot",
+        "HOT_SWEAT"
+      ],
+      [
+        "spoon",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "I tried to take a quick nap and woke up with the blanket as my boss.",
+    "v": 2,
+    "w": [
+      [
+        "nap",
+        "BED_NIGHT"
+      ],
+      [
+        "blanket",
+        "BED_NIGHT"
+      ],
+      [
+        "boss",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "My hair had one wild strand that seemed to be running for office.",
+    "v": 2,
+    "w": [
+      [
+        "hair",
+        "SILLY_CLOWN"
+      ],
+      [
+        "wild",
+        "CHAINS_WILD"
+      ],
+      [
+        "office",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The ice cream dripped onto my shirt before I could say cone-gratulations.",
+    "v": 2,
+    "w": [
+      [
+        "ice",
+        "FOOD_YUM"
+      ],
+      [
+        "cream",
+        "FOOD_YUM"
+      ],
+      [
+        "dripped",
+        "OCEAN_WET"
+      ],
+      [
+        "shirt",
+        "SKULL_DEAD"
+      ]
+    ]
+  },
+  {
+    "t": "I called the dog buddy and my actual buddy looked betrayed.",
+    "v": 2,
+    "w": [
+      [
+        "dog",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "buddy",
+        "HEART_LOVE"
+      ],
+      [
+        "betrayed",
+        "SAD_BROKEN"
+      ]
+    ]
+  },
+  {
+    "t": "My suitcase refused to close, so I sat on it like a dramatic king.",
+    "v": 2,
+    "w": [
+      [
+        "suitcase",
+        "SILLY_CLOWN"
+      ],
+      [
+        "close",
+        "CROSS_NO"
+      ],
+      [
+        "king",
+        "CROWN_KING"
+      ]
+    ]
+  },
+  {
+    "t": "I dropped one crumb and the ants formed a very organized parade.",
+    "v": 2,
+    "w": [
+      [
+        "crumb",
+        "FOOD_YUM"
+      ],
+      [
+        "ants",
+        "BUG_CODE"
+      ],
+      [
+        "parade",
+        "MUSIC_GAME"
+      ]
+    ]
+  },
+  {
+    "t": "The soap slipped away and made my shower feel like a low budget heist.",
+    "v": 2,
+    "w": [
+      [
+        "soap",
+        "OCEAN_WET"
+      ],
+      [
+        "slipped",
+        "SILLY_CLOWN"
+      ],
+      [
+        "heist",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "My date asked for a cheesy line, so I complimented the pizza's personality.",
+    "v": 2,
+    "w": [
+      [
+        "date",
+        "HEART_LOVE"
+      ],
+      [
+        "cheesy",
+        "FOOD_YUM"
+      ],
+      [
+        "pizza",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "I waved goodbye to a bus that was not my bus, and it waved back with exhaust.",
+    "v": 2,
+    "w": [
+      [
+        "waved",
+        "SILLY_CLOWN"
+      ],
+      [
+        "bus",
+        "TIME_CLOCK"
+      ],
+      [
+        "exhaust",
+        "SKULL_DEAD"
+      ]
+    ]
+  },
+  {
+    "t": "The printer made a noise like a tiny robot experiencing soup for the first time.",
+    "v": 2,
+    "w": [
+      [
+        "printer",
+        "BUG_CODE"
+      ],
+      [
+        "robot",
+        "BUG_CODE"
+      ],
+      [
+        "soup",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "My goldfish watched me clean the tank like it was judging my life choices.",
+    "v": 2,
+    "w": [
+      [
+        "goldfish",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "tank",
+        "OCEAN_WET"
+      ],
+      [
+        "judging",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "I opened a snack quietly, and the wrapper announced dinner to the neighborhood.",
+    "v": 2,
+    "w": [
+      [
+        "snack",
+        "FOOD_YUM"
+      ],
+      [
+        "wrapper",
+        "STRESS_SIREN"
+      ],
+      [
+        "dinner",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "The pillow fell off the bed, and I took it as a personal resignation letter.",
+    "v": 2,
+    "w": [
+      [
+        "pillow",
+        "BED_NIGHT"
+      ],
+      [
+        "bed",
+        "BED_NIGHT"
+      ],
+      [
+        "resignation",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "I tried to look mysterious, but my stomach made a sound like a hungry trumpet.",
+    "v": 2,
+    "w": [
+      [
+        "mysterious",
+        "EYES_SUS"
+      ],
+      [
+        "stomach",
+        "FOOD_YUM"
+      ],
+      [
+        "trumpet",
+        "MUSIC_GAME"
+      ]
+    ]
+  }
+]

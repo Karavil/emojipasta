@@ -1,0 +1,798 @@
+[
+  {
+    "t": "I stayed up way too late replaying your dangerously charming goodnight text.",
+    "v": 4,
+    "w": [
+      [
+        "late",
+        "BED_NIGHT"
+      ],
+      [
+        "charming",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "goodnight",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "You can come over for tea, though we both know tea is not the point.",
+    "v": 5,
+    "w": [
+      [
+        "come",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "tea",
+        "FOOD_YUM"
+      ],
+      [
+        "point",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "The bedroom got quiet, and suddenly your smile was doing all the talking.",
+    "v": 4,
+    "w": [
+      [
+        "bedroom",
+        "BED_NIGHT"
+      ],
+      [
+        "quiet",
+        "BED_NIGHT"
+      ],
+      [
+        "smile",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "Keep teasing me like that and I might forget why I invited you over.",
+    "v": 5,
+    "w": [
+      [
+        "teasing",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "invited",
+        "HEART_LOVE"
+      ],
+      [
+        "over",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "I want your attention, your playlist, and maybe the rest of your evening.",
+    "v": 4,
+    "w": [
+      [
+        "want",
+        "PLEAD_NEED"
+      ],
+      [
+        "playlist",
+        "MUSIC_GAME"
+      ],
+      [
+        "evening",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "You said you needed a blanket, but your grin suggests a warmer plan.",
+    "v": 5,
+    "w": [
+      [
+        "needed",
+        "PLEAD_NEED"
+      ],
+      [
+        "blanket",
+        "BED_NIGHT"
+      ],
+      [
+        "warmer",
+        "HOT_SWEAT"
+      ]
+    ]
+  },
+  {
+    "t": "One compliment from you and I am melting faster than the ice in our drinks.",
+    "v": 4,
+    "w": [
+      [
+        "compliment",
+        "HEART_LOVE"
+      ],
+      [
+        "melting",
+        "HOT_SWEAT"
+      ],
+      [
+        "drinks",
+        "DRINK_PARTY"
+      ]
+    ]
+  },
+  {
+    "t": "I am a little obsessed with how confidently you steal the good pillow.",
+    "v": 4,
+    "w": [
+      [
+        "obsessed",
+        "HEART_LOVE"
+      ],
+      [
+        "steal",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "pillow",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "Your hair is dripping from the rain, and my thoughts are getting less innocent.",
+    "v": 5,
+    "w": [
+      [
+        "dripping",
+        "OCEAN_WET"
+      ],
+      [
+        "rain",
+        "OCEAN_WET"
+      ],
+      [
+        "innocent",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "That spicy little smile says you came prepared to ruin my bedtime routine.",
+    "v": 5,
+    "w": [
+      [
+        "spicy",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "smile",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "bedtime",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "You bring wild energy to a room that was only supposed to have snacks.",
+    "v": 4,
+    "w": [
+      [
+        "wild",
+        "CHAINS_WILD"
+      ],
+      [
+        "room",
+        "BED_NIGHT"
+      ],
+      [
+        "snacks",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "Our pillow talk somehow turned into a very persuasive argument for staying longer.",
+    "v": 5,
+    "w": [
+      [
+        "pillow",
+        "BED_NIGHT"
+      ],
+      [
+        "talk",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "longer",
+        "PLEAD_NEED"
+      ]
+    ]
+  },
+  {
+    "t": "Candlelight, red wine, and you looking at me like dessert is already served.",
+    "v": 5,
+    "w": [
+      [
+        "candlelight",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "wine",
+        "DRINK_PARTY"
+      ],
+      [
+        "dessert",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "I should head home, but your couch has started making excellent points.",
+    "v": 4,
+    "w": [
+      [
+        "home",
+        "HEART_LOVE"
+      ],
+      [
+        "couch",
+        "BED_NIGHT"
+      ],
+      [
+        "points",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "You have the kind of voice that makes a simple hello feel suspiciously intimate.",
+    "v": 4,
+    "w": [
+      [
+        "voice",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "hello",
+        "HEART_LOVE"
+      ],
+      [
+        "intimate",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "I saved you the warm side of the bed, which is practically a declaration.",
+    "v": 5,
+    "w": [
+      [
+        "warm",
+        "HOT_SWEAT"
+      ],
+      [
+        "bed",
+        "BED_NIGHT"
+      ],
+      [
+        "declaration",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "Your little smirk has me forgetting every sensible reason to behave tonight.",
+    "v": 5,
+    "w": [
+      [
+        "smirk",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "sensible",
+        "BRAIN_SMART"
+      ],
+      [
+        "tonight",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "Come closer and tell me why your innocent questions sound so carefully chosen.",
+    "v": 5,
+    "w": [
+      [
+        "closer",
+        "HEART_LOVE"
+      ],
+      [
+        "innocent",
+        "EYES_SUS"
+      ],
+      [
+        "chosen",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "I can share my dessert, but I make no promises about sharing my attention.",
+    "v": 4,
+    "w": [
+      [
+        "dessert",
+        "FOOD_YUM"
+      ],
+      [
+        "promises",
+        "HEART_LOVE"
+      ],
+      [
+        "attention",
+        "PLEAD_NEED"
+      ]
+    ]
+  },
+  {
+    "t": "You look cozy in my shirt, and I am trying not to make that weird.",
+    "v": 5,
+    "w": [
+      [
+        "cozy",
+        "BED_NIGHT"
+      ],
+      [
+        "shirt",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "weird",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "The late hour is innocent; the way you keep looking over here is not.",
+    "v": 5,
+    "w": [
+      [
+        "late",
+        "BED_NIGHT"
+      ],
+      [
+        "innocent",
+        "EYES_SUS"
+      ],
+      [
+        "looking",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "You can borrow my jacket, but returning it may require a personal delivery.",
+    "v": 4,
+    "w": [
+      [
+        "borrow",
+        "HEART_LOVE"
+      ],
+      [
+        "jacket",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "delivery",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "I like your confidence, especially when it comes with that raised eyebrow.",
+    "v": 4,
+    "w": [
+      [
+        "confidence",
+        "MUSCLE_HARD"
+      ],
+      [
+        "comes",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "eyebrow",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "Your texts are getting bold, and my self control is filing a complaint.",
+    "v": 5,
+    "w": [
+      [
+        "texts",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "bold",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "complaint",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "We could watch a movie, or we could keep pretending to choose one.",
+    "v": 5,
+    "w": [
+      [
+        "watch",
+        "EYES_SUS"
+      ],
+      [
+        "movie",
+        "MUSIC_GAME"
+      ],
+      [
+        "choose",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "I brought strawberries and a suspiciously tiny amount of useful conversation.",
+    "v": 5,
+    "w": [
+      [
+        "strawberries",
+        "FOOD_YUM"
+      ],
+      [
+        "suspiciously",
+        "EYES_SUS"
+      ],
+      [
+        "conversation",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "Your hand brushed mine, and suddenly the whole room felt warmer.",
+    "v": 4,
+    "w": [
+      [
+        "hand",
+        "HEART_LOVE"
+      ],
+      [
+        "brushed",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "warmer",
+        "HOT_SWEAT"
+      ]
+    ]
+  },
+  {
+    "t": "I am not saying stay the night, but I did make extra coffee for morning.",
+    "v": 5,
+    "w": [
+      [
+        "stay",
+        "PLEAD_NEED"
+      ],
+      [
+        "night",
+        "BED_NIGHT"
+      ],
+      [
+        "coffee",
+        "COFFEE_TIRED"
+      ]
+    ]
+  },
+  {
+    "t": "You laugh at my jokes like you want an encore and a better seat.",
+    "v": 4,
+    "w": [
+      [
+        "laugh",
+        "LAUGH_ROFL"
+      ],
+      [
+        "encore",
+        "MUSIC_GAME"
+      ],
+      [
+        "seat",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "That perfume has officially made the hallway feel like a very tempting detour.",
+    "v": 5,
+    "w": [
+      [
+        "perfume",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "hallway",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "tempting",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "I have been trying to focus, but your good morning keeps replaying in my head.",
+    "v": 4,
+    "w": [
+      [
+        "focus",
+        "BRAIN_SMART"
+      ],
+      [
+        "morning",
+        "HEART_LOVE"
+      ],
+      [
+        "replaying",
+        "MUSIC_GAME"
+      ]
+    ]
+  },
+  {
+    "t": "Your idea of a quiet night somehow involves candles, wine, and excellent eye contact.",
+    "v": 5,
+    "w": [
+      [
+        "quiet",
+        "BED_NIGHT"
+      ],
+      [
+        "candles",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "wine",
+        "DRINK_PARTY"
+      ],
+      [
+        "eye",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "You said you were cold, then somehow ended up borrowing my entire personal space.",
+    "v": 5,
+    "w": [
+      [
+        "cold",
+        "HOT_SWEAT"
+      ],
+      [
+        "borrowing",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "space",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "I could get used to you showing up right when the evening gets interesting.",
+    "v": 4,
+    "w": [
+      [
+        "used",
+        "HEART_LOVE"
+      ],
+      [
+        "showing",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "interesting",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "You call it a casual visit, but you wore that smile on purpose.",
+    "v": 5,
+    "w": [
+      [
+        "casual",
+        "EYES_SUS"
+      ],
+      [
+        "visit",
+        "HEART_LOVE"
+      ],
+      [
+        "smile",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "My favorite kind of trouble arrives late and asks whether I have snacks.",
+    "v": 4,
+    "w": [
+      [
+        "trouble",
+        "CHAINS_WILD"
+      ],
+      [
+        "late",
+        "BED_NIGHT"
+      ],
+      [
+        "snacks",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "Your whisper is doing a lot of work for a sentence about the weather.",
+    "v": 5,
+    "w": [
+      [
+        "whisper",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "work",
+        "WORK_LAPTOP"
+      ],
+      [
+        "weather",
+        "OCEAN_WET"
+      ]
+    ]
+  },
+  {
+    "t": "I am trying to be normal, but you keep making the couch look romantic.",
+    "v": 4,
+    "w": [
+      [
+        "normal",
+        "BRAIN_SMART"
+      ],
+      [
+        "couch",
+        "BED_NIGHT"
+      ],
+      [
+        "romantic",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "One more glass of wine and I might admit how much I missed you.",
+    "v": 5,
+    "w": [
+      [
+        "glass",
+        "DRINK_PARTY"
+      ],
+      [
+        "wine",
+        "DRINK_PARTY"
+      ],
+      [
+        "missed",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "You look too pleased with yourself for someone who only borrowed my hoodie.",
+    "v": 4,
+    "w": [
+      [
+        "pleased",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "borrowed",
+        "HEART_LOVE"
+      ],
+      [
+        "hoodie",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "The rain keeps tapping the window, and you keep finding reasons to stay inside.",
+    "v": 5,
+    "w": [
+      [
+        "rain",
+        "OCEAN_WET"
+      ],
+      [
+        "window",
+        "BED_NIGHT"
+      ],
+      [
+        "stay",
+        "PLEAD_NEED"
+      ]
+    ]
+  },
+  {
+    "t": "I like when you get playful, especially when you pretend not to know why.",
+    "v": 5,
+    "w": [
+      [
+        "playful",
+        "SILLY_CLOWN"
+      ],
+      [
+        "pretend",
+        "EYES_SUS"
+      ],
+      [
+        "know",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "You said goodnight twice, yet somehow neither of us has moved toward the door.",
+    "v": 5,
+    "w": [
+      [
+        "goodnight",
+        "BED_NIGHT"
+      ],
+      [
+        "moved",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "door",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "Your kisses are so sweet that dessert has started feeling a little redundant.",
+    "v": 4,
+    "w": [
+      [
+        "kisses",
+        "LIPS_KISS"
+      ],
+      [
+        "sweet",
+        "HEART_LOVE"
+      ],
+      [
+        "dessert",
+        "FOOD_YUM"
+      ]
+    ]
+  }
+]

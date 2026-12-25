@@ -1,0 +1,794 @@
+[
+  {
+    "t": "The intern had to slip the signed form under the office door before lunch.",
+    "v": 1,
+    "w": [
+      [
+        "intern",
+        "WORK_LAPTOP"
+      ],
+      [
+        "office",
+        "WORK_LAPTOP"
+      ],
+      [
+        "lunch",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Slip closer and let me steal one more kiss before you go.",
+    "v": 4,
+    "w": [
+      [
+        "slip",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "kiss",
+        "LIPS_KISS"
+      ],
+      [
+        "closer",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "Slide the baking tray onto the center rack and set the timer.",
+    "v": 0,
+    "w": [
+      [
+        "slide",
+        "FOOD_YUM"
+      ],
+      [
+        "baking",
+        "FOOD_YUM"
+      ],
+      [
+        "timer",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Slide into the seat beside me; I saved you the best view.",
+    "v": 4,
+    "w": [
+      [
+        "slide",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "beside",
+        "HEART_LOVE"
+      ],
+      [
+        "saved",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "A little oil in the pan keeps the onions from sticking.",
+    "v": 0,
+    "w": [
+      [
+        "oil",
+        "FOOD_YUM"
+      ],
+      [
+        "pan",
+        "FOOD_YUM"
+      ],
+      [
+        "onions",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "That oil on your shoulders makes you look dangerously tempting.",
+    "v": 5,
+    "w": [
+      [
+        "oil",
+        "HOT_SWEAT"
+      ],
+      [
+        "shoulders",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "tempting",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "The recipe calls for cream, flour, and a pinch of salt.",
+    "v": 0,
+    "w": [
+      [
+        "cream",
+        "FOOD_YUM"
+      ],
+      [
+        "flour",
+        "FOOD_YUM"
+      ],
+      [
+        "salt",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "Come closer, darling, and let me whisper something sweet in your ear.",
+    "v": 4,
+    "w": [
+      [
+        "closer",
+        "HEART_LOVE"
+      ],
+      [
+        "darling",
+        "HEART_LOVE"
+      ],
+      [
+        "sweet",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "We baked a cake for the team's Friday celebration.",
+    "v": 0,
+    "w": [
+      [
+        "cake",
+        "FOOD_YUM"
+      ],
+      [
+        "teams",
+        "WORK_LAPTOP"
+      ],
+      [
+        "friday",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "You look like the kind of cake I would save for after dark.",
+    "v": 5,
+    "w": [
+      [
+        "cake",
+        "FOOD_YUM"
+      ],
+      [
+        "save",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "dark",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "She added a cherry to each bowl of vanilla ice cream.",
+    "v": 0,
+    "w": [
+      [
+        "cherry",
+        "FOOD_YUM"
+      ],
+      [
+        "bowl",
+        "FOOD_YUM"
+      ],
+      [
+        "ice",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "That cherry-red smile is making it hard to behave tonight.",
+    "v": 4,
+    "w": [
+      [
+        "cherryred",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "smile",
+        "LIPS_KISS"
+      ],
+      [
+        "tonight",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "The butcher wrapped the meat and labeled the package for pickup.",
+    "v": 0,
+    "w": [
+      [
+        "meat",
+        "FOOD_YUM"
+      ],
+      [
+        "wrapped",
+        "FOOD_YUM"
+      ],
+      [
+        "package",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "You bring the heat, and I am not talking about dinner, meat.",
+    "v": 5,
+    "w": [
+      [
+        "heat",
+        "HOT_SWEAT"
+      ],
+      [
+        "dinner",
+        "FOOD_YUM"
+      ],
+      [
+        "meat",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "The carpenter measured the wood twice before cutting the shelf.",
+    "v": 1,
+    "w": [
+      [
+        "carpenter",
+        "WORK_LAPTOP"
+      ],
+      [
+        "wood",
+        "WORK_LAPTOP"
+      ],
+      [
+        "measured",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "I love the way your hands feel on warm wood by the fire.",
+    "v": 4,
+    "w": [
+      [
+        "love",
+        "HEART_LOVE"
+      ],
+      [
+        "hands",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "fire",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "Tighten the jar lid so the sauce stays fresh in the fridge.",
+    "v": 0,
+    "w": [
+      [
+        "tighten",
+        "FOOD_YUM"
+      ],
+      [
+        "sauce",
+        "FOOD_YUM"
+      ],
+      [
+        "fridge",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "Hold me tight and tell me you missed this as much as I did.",
+    "v": 4,
+    "w": [
+      [
+        "tight",
+        "HEART_LOVE"
+      ],
+      [
+        "hold",
+        "HEART_LOVE"
+      ],
+      [
+        "missed",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "The long report is due by noon, so I am trimming the draft.",
+    "v": 1,
+    "w": [
+      [
+        "long",
+        "WORK_LAPTOP"
+      ],
+      [
+        "report",
+        "WORK_LAPTOP"
+      ],
+      [
+        "noon",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "I could spend a long night listening to you flirt with me.",
+    "v": 4,
+    "w": [
+      [
+        "long",
+        "BED_NIGHT"
+      ],
+      [
+        "night",
+        "BED_NIGHT"
+      ],
+      [
+        "flirt",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "The wet paint sign kept everyone away from the hallway wall.",
+    "v": 0,
+    "w": [
+      [
+        "wet",
+        "WORK_LAPTOP"
+      ],
+      [
+        "paint",
+        "WORK_LAPTOP"
+      ],
+      [
+        "sign",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Your wet hair and that mischievous grin are quite a combination.",
+    "v": 4,
+    "w": [
+      [
+        "wet",
+        "OCEAN_WET"
+      ],
+      [
+        "hair",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "grin",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "The soup is hot, so let it cool before serving the kids.",
+    "v": 0,
+    "w": [
+      [
+        "hot",
+        "FOOD_YUM"
+      ],
+      [
+        "soup",
+        "FOOD_YUM"
+      ],
+      [
+        "cool",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "You are hot enough to make this quiet room feel like summer.",
+    "v": 4,
+    "w": [
+      [
+        "hot",
+        "HOT_SWEAT"
+      ],
+      [
+        "quiet",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "summer",
+        "HOT_SWEAT"
+      ]
+    ]
+  },
+  {
+    "t": "Please finish the spreadsheet before the client call starts.",
+    "v": 1,
+    "w": [
+      [
+        "finish",
+        "WORK_LAPTOP"
+      ],
+      [
+        "spreadsheet",
+        "WORK_LAPTOP"
+      ],
+      [
+        "client",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Finish that slow dance with me, and I might ask for an encore.",
+    "v": 4,
+    "w": [
+      [
+        "finish",
+        "MUSIC_GAME"
+      ],
+      [
+        "dance",
+        "MUSIC_GAME"
+      ],
+      [
+        "encore",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "Come to the front desk when your appointment is ready.",
+    "v": 0,
+    "w": [
+      [
+        "come",
+        "WORK_LAPTOP"
+      ],
+      [
+        "desk",
+        "WORK_LAPTOP"
+      ],
+      [
+        "appointment",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Come a little closer; I have been hoping to see you all evening.",
+    "v": 4,
+    "w": [
+      [
+        "come",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "closer",
+        "HEART_LOVE"
+      ],
+      [
+        "hoping",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "The deep drawer holds the spare cables and office supplies.",
+    "v": 0,
+    "w": [
+      [
+        "deep",
+        "WORK_LAPTOP"
+      ],
+      [
+        "drawer",
+        "WORK_LAPTOP"
+      ],
+      [
+        "cables",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Your deep voice has me leaning in closer than I planned.",
+    "v": 4,
+    "w": [
+      [
+        "deep",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "voice",
+        "HEART_LOVE"
+      ],
+      [
+        "closer",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "Grind the coffee beans just before you brew the morning pot.",
+    "v": 0,
+    "w": [
+      [
+        "grind",
+        "COFFEE_TIRED"
+      ],
+      [
+        "coffee",
+        "COFFEE_TIRED"
+      ],
+      [
+        "brew",
+        "COFFEE_TIRED"
+      ]
+    ]
+  },
+  {
+    "t": "Give me that slow, playful grind on the dance floor, gorgeous.",
+    "v": 5,
+    "w": [
+      [
+        "grind",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "dance",
+        "MUSIC_GAME"
+      ],
+      [
+        "gorgeous",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "A strong wind can blow leaves across the parking lot.",
+    "v": 0,
+    "w": [
+      [
+        "blow",
+        "OCEAN_WET"
+      ],
+      [
+        "leaves",
+        "OCEAN_WET"
+      ],
+      [
+        "parking",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Blow me a kiss from across the room and watch me blush.",
+    "v": 4,
+    "w": [
+      [
+        "blow",
+        "LIPS_KISS"
+      ],
+      [
+        "kiss",
+        "LIPS_KISS"
+      ],
+      [
+        "blush",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "Push the cart gently so the stacked boxes do not fall.",
+    "v": 0,
+    "w": [
+      [
+        "push",
+        "WORK_LAPTOP"
+      ],
+      [
+        "cart",
+        "WORK_LAPTOP"
+      ],
+      [
+        "boxes",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Push me gently against the doorway and give me that knowing smile.",
+    "v": 5,
+    "w": [
+      [
+        "push",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "gently",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "smile",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "Pull the dough into a smooth ball before letting it rise.",
+    "v": 0,
+    "w": [
+      [
+        "pull",
+        "FOOD_YUM"
+      ],
+      [
+        "dough",
+        "FOOD_YUM"
+      ],
+      [
+        "rise",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "Pull me closer and let the rest of the party fade away.",
+    "v": 4,
+    "w": [
+      [
+        "pull",
+        "HEART_LOVE"
+      ],
+      [
+        "closer",
+        "HEART_LOVE"
+      ],
+      [
+        "party",
+        "DRINK_PARTY"
+      ]
+    ]
+  },
+  {
+    "t": "Stroke the cat gently while you wait for the kettle to boil.",
+    "v": 0,
+    "w": [
+      [
+        "stroke",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "cat",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "kettle",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "Stroke my hair softly and tell me I look irresistible.",
+    "v": 4,
+    "w": [
+      [
+        "stroke",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "hair",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "irresistible",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "One bite of the sandwich should hold you until the meeting ends.",
+    "v": 0,
+    "w": [
+      [
+        "bite",
+        "FOOD_YUM"
+      ],
+      [
+        "sandwich",
+        "FOOD_YUM"
+      ],
+      [
+        "meeting",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Bite your lip like that again, and I may forget what I was saying.",
+    "v": 5,
+    "w": [
+      [
+        "bite",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "lip",
+        "LIPS_KISS"
+      ],
+      [
+        "forget",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "The sweet apples went into the pie for tomorrow's lunch.",
+    "v": 0,
+    "w": [
+      [
+        "sweet",
+        "FOOD_YUM"
+      ],
+      [
+        "apples",
+        "FOOD_YUM"
+      ],
+      [
+        "pie",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "You are sweet, charming, and entirely too good at making me blush.",
+    "v": 4,
+    "w": [
+      [
+        "sweet",
+        "HEART_LOVE"
+      ],
+      [
+        "charming",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "blush",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  }
+]

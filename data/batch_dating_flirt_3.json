@@ -1,0 +1,834 @@
+[
+  {
+    "t": "Still awake? I could use a charming distraction and maybe your company.",
+    "v": 4,
+    "w": [
+      [
+        "awake",
+        "BED_NIGHT"
+      ],
+      [
+        "charming",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "company",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "Your smile has been distracting me all evening, and I am not complaining.",
+    "v": 4,
+    "w": [
+      [
+        "smile",
+        "HEART_LOVE"
+      ],
+      [
+        "distracting",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "evening",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "Come over for a nightcap; I promise the conversation will be dangerously good.",
+    "v": 5,
+    "w": [
+      [
+        "nightcap",
+        "BED_NIGHT"
+      ],
+      [
+        "dangerously",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "good",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "That outfit deserves a proper entrance, preferably right into my evening plans.",
+    "v": 4,
+    "w": [
+      [
+        "outfit",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "entrance",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "evening",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "I have been missing your laugh more than I expected today.",
+    "v": 4,
+    "w": [
+      [
+        "missing",
+        "HEART_LOVE"
+      ],
+      [
+        "laugh",
+        "LAUGH_ROFL"
+      ],
+      [
+        "today",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "You look so good that my clever reply just quietly left the chat.",
+    "v": 4,
+    "w": [
+      [
+        "good",
+        "STAR_AMAZING"
+      ],
+      [
+        "clever",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "chat",
+        "SILLY_CLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "Careful with that eye contact; I might start thinking you like me.",
+    "v": 4,
+    "w": [
+      [
+        "careful",
+        "EYES_SUS"
+      ],
+      [
+        "eye",
+        "EYES_SUS"
+      ],
+      [
+        "like",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "One more compliment and I might have to invite you over for dessert.",
+    "v": 5,
+    "w": [
+      [
+        "compliment",
+        "HEART_LOVE"
+      ],
+      [
+        "invite",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "dessert",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "I dressed up a little, mostly hoping you would notice the details.",
+    "v": 4,
+    "w": [
+      [
+        "dressed",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "hoping",
+        "HEART_LOVE"
+      ],
+      [
+        "notice",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "Your voice after midnight should probably come with a warning label.",
+    "v": 5,
+    "w": [
+      [
+        "voice",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "midnight",
+        "BED_NIGHT"
+      ],
+      [
+        "warning",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "Are you always this charming, or am I getting the deluxe treatment?",
+    "v": 4,
+    "w": [
+      [
+        "charming",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "deluxe",
+        "STAR_AMAZING"
+      ],
+      [
+        "treatment",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "I miss your hugs; they have become an unreasonable standard for everyone else.",
+    "v": 4,
+    "w": [
+      [
+        "miss",
+        "HEART_LOVE"
+      ],
+      [
+        "hugs",
+        "HEART_LOVE"
+      ],
+      [
+        "unreasonable",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "If you keep looking at me like that, I will forget my question.",
+    "v": 4,
+    "w": [
+      [
+        "looking",
+        "EYES_SUS"
+      ],
+      [
+        "forget",
+        "MIND_BLOWN"
+      ],
+      [
+        "question",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "My evening is free, my standards are high, and you seem promising.",
+    "v": 4,
+    "w": [
+      [
+        "evening",
+        "BED_NIGHT"
+      ],
+      [
+        "standards",
+        "CROWN_KING"
+      ],
+      [
+        "promising",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "You bring the confidence; I will bring the questionable late-night snack choices.",
+    "v": 4,
+    "w": [
+      [
+        "confidence",
+        "MUSCLE_HARD"
+      ],
+      [
+        "late",
+        "BED_NIGHT"
+      ],
+      [
+        "snack",
+        "FOOD_YUM"
+      ]
+    ]
+  },
+  {
+    "t": "That little smirk is making it very difficult to behave normally.",
+    "v": 5,
+    "w": [
+      [
+        "smirk",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "difficult",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "behave",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "I had plans tonight, but your invitation sounds suspiciously more interesting.",
+    "v": 4,
+    "w": [
+      [
+        "plans",
+        "TIME_CLOCK"
+      ],
+      [
+        "invitation",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "interesting",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "You could wear pajamas and still somehow outshine the whole room.",
+    "v": 4,
+    "w": [
+      [
+        "pajamas",
+        "BED_NIGHT"
+      ],
+      [
+        "outshine",
+        "STAR_AMAZING"
+      ],
+      [
+        "room",
+        "SPARKLE_MAGIC"
+      ]
+    ]
+  },
+  {
+    "t": "Tell me something sweet, then pretend you did not make me blush.",
+    "v": 4,
+    "w": [
+      [
+        "sweet",
+        "HEART_LOVE"
+      ],
+      [
+        "pretend",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "blush",
+        "HOT_SWEAT"
+      ]
+    ]
+  },
+  {
+    "t": "I like your face, your wit, and this mildly dangerous chemistry.",
+    "v": 5,
+    "w": [
+      [
+        "like",
+        "HEART_LOVE"
+      ],
+      [
+        "wit",
+        "BRAIN_SMART"
+      ],
+      [
+        "chemistry",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "You are trouble in excellent shoes, and I am considering my options.",
+    "v": 4,
+    "w": [
+      [
+        "trouble",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "excellent",
+        "STAR_AMAZING"
+      ],
+      [
+        "options",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "Come keep me company; the movie can serve as our very polite excuse.",
+    "v": 5,
+    "w": [
+      [
+        "company",
+        "HEART_LOVE"
+      ],
+      [
+        "movie",
+        "MUSIC_GAME"
+      ],
+      [
+        "excuse",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "I am trying to focus, but your last message has other plans.",
+    "v": 4,
+    "w": [
+      [
+        "focus",
+        "BRAIN_SMART"
+      ],
+      [
+        "message",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "plans",
+        "EYES_SUS"
+      ]
+    ]
+  },
+  {
+    "t": "Your date-night look deserves candlelight, compliments, and my full attention.",
+    "v": 4,
+    "w": [
+      [
+        "look",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "compliments",
+        "HEART_LOVE"
+      ],
+      [
+        "attention",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "I could get used to ending long days with your company.",
+    "v": 4,
+    "w": [
+      [
+        "ending",
+        "BED_NIGHT"
+      ],
+      [
+        "days",
+        "TIME_CLOCK"
+      ],
+      [
+        "company",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "Is it flirting if I say your profile made me forget how swiping works?",
+    "v": 4,
+    "w": [
+      [
+        "flirting",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "profile",
+        "STAR_AMAZING"
+      ],
+      [
+        "forget",
+        "MIND_BLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "You seem like someone who steals blankets and then offers excellent cuddles.",
+    "v": 4,
+    "w": [
+      [
+        "steals",
+        "SILLY_CLOWN"
+      ],
+      [
+        "blankets",
+        "BED_NIGHT"
+      ],
+      [
+        "cuddles",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "I am not saying you are my type, but my type just texted.",
+    "v": 4,
+    "w": [
+      [
+        "type",
+        "HEART_LOVE"
+      ],
+      [
+        "texted",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "just",
+        "MIND_BLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "That compliment was unfairly smooth; now I owe you one in person.",
+    "v": 4,
+    "w": [
+      [
+        "compliment",
+        "HEART_LOVE"
+      ],
+      [
+        "smooth",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "person",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "If we stay up talking, I am blaming your dangerously good conversation.",
+    "v": 5,
+    "w": [
+      [
+        "stay",
+        "BED_NIGHT"
+      ],
+      [
+        "talking",
+        "HEART_LOVE"
+      ],
+      [
+        "dangerously",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "You look like a very compelling reason to cancel my quiet night in.",
+    "v": 4,
+    "w": [
+      [
+        "look",
+        "STAR_AMAZING"
+      ],
+      [
+        "compelling",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "night",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "I have a soft spot for confidence, especially when it comes with that grin.",
+    "v": 4,
+    "w": [
+      [
+        "soft",
+        "HEART_LOVE"
+      ],
+      [
+        "confidence",
+        "MUSCLE_HARD"
+      ],
+      [
+        "grin",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "The tension between us could make even small talk feel scandalously entertaining.",
+    "v": 5,
+    "w": [
+      [
+        "tension",
+        "SPICY_SUGGESTIVE"
+      ],
+      [
+        "talk",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "scandalously",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "Do you always look this kissable, or did you plan that photo?",
+    "v": 5,
+    "w": [
+      [
+        "look",
+        "EYES_SUS"
+      ],
+      [
+        "kissable",
+        "LIPS_KISS"
+      ],
+      [
+        "photo",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "I would invite you for coffee, but I suspect we would forget the coffee.",
+    "v": 5,
+    "w": [
+      [
+        "invite",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "coffee",
+        "COFFEE_TIRED"
+      ],
+      [
+        "forget",
+        "MIND_BLOWN"
+      ]
+    ]
+  },
+  {
+    "t": "You are annoyingly cute; please stop making this crush so convenient.",
+    "v": 4,
+    "w": [
+      [
+        "annoyingly",
+        "SILLY_CLOWN"
+      ],
+      [
+        "cute",
+        "CAT_DOG_CUTE"
+      ],
+      [
+        "crush",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "My favorite outfit is whichever one makes you feel irresistible tonight.",
+    "v": 4,
+    "w": [
+      [
+        "outfit",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "irresistible",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "tonight",
+        "BED_NIGHT"
+      ]
+    ]
+  },
+  {
+    "t": "I would pretend not to notice you staring, but the attention is flattering.",
+    "v": 4,
+    "w": [
+      [
+        "pretend",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "staring",
+        "EYES_SUS"
+      ],
+      [
+        "flattering",
+        "HEART_LOVE"
+      ]
+    ]
+  },
+  {
+    "t": "Your place or mine, for a very innocent chat that gets suspiciously late?",
+    "v": 5,
+    "w": [
+      [
+        "place",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "innocent",
+        "EYES_SUS"
+      ],
+      [
+        "late",
+        "BED_NIGHT"
+      ],
+      [
+        "suspiciously",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "You have the kind of smile that makes a simple goodnight feel unfinished.",
+    "v": 4,
+    "w": [
+      [
+        "smile",
+        "HEART_LOVE"
+      ],
+      [
+        "goodnight",
+        "BED_NIGHT"
+      ],
+      [
+        "unfinished",
+        "PLEAD_NEED"
+      ]
+    ]
+  },
+  {
+    "t": "I miss our banter; nobody else makes teasing feel quite this adorable.",
+    "v": 4,
+    "w": [
+      [
+        "miss",
+        "HEART_LOVE"
+      ],
+      [
+        "banter",
+        "LAUGH_ROFL"
+      ],
+      [
+        "teasing",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  },
+  {
+    "t": "Wear something you love, then let me spend the evening admiring you.",
+    "v": 4,
+    "w": [
+      [
+        "wear",
+        "SPARKLE_MAGIC"
+      ],
+      [
+        "love",
+        "HEART_LOVE"
+      ],
+      [
+        "admiring",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "Your texts have excellent timing; my evening suddenly looks much more interesting.",
+    "v": 4,
+    "w": [
+      [
+        "texts",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "timing",
+        "TIME_CLOCK"
+      ],
+      [
+        "interesting",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "I am craving your company, your jokes, and maybe one lingering goodbye.",
+    "v": 5,
+    "w": [
+      [
+        "craving",
+        "PLEAD_NEED"
+      ],
+      [
+        "company",
+        "HEART_LOVE"
+      ],
+      [
+        "goodbye",
+        "LIPS_KISS"
+      ]
+    ]
+  },
+  {
+    "t": "You flirt like you know exactly what that little smile does to me.",
+    "v": 5,
+    "w": [
+      [
+        "flirt",
+        "FLIRT_SMIRK"
+      ],
+      [
+        "smile",
+        "HEART_LOVE"
+      ],
+      [
+        "exactly",
+        "SPICY_SUGGESTIVE"
+      ]
+    ]
+  },
+  {
+    "t": "Care to make tonight memorable, with good conversation and a little mischief?",
+    "v": 5,
+    "w": [
+      [
+        "tonight",
+        "BED_NIGHT"
+      ],
+      [
+        "conversation",
+        "HEART_LOVE"
+      ],
+      [
+        "mischief",
+        "FLIRT_SMIRK"
+      ]
+    ]
+  }
+]

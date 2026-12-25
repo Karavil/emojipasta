@@ -1,0 +1,818 @@
+[
+  {
+    "t": "The team moved the deadline after reviewing the updated project scope.",
+    "v": 0,
+    "w": [
+      [
+        "team",
+        "WORK_LAPTOP"
+      ],
+      [
+        "deadline",
+        "TIME_CLOCK"
+      ],
+      [
+        "project",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "I added the latest customer feedback to the shared spreadsheet this morning.",
+    "v": 0,
+    "w": [
+      [
+        "customer",
+        "WORK_LAPTOP"
+      ],
+      [
+        "feedback",
+        "WORK_LAPTOP"
+      ],
+      [
+        "spreadsheet",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Our weekly meeting starts at ten, so please bring the revised plan.",
+    "v": 0,
+    "w": [
+      [
+        "meeting",
+        "WORK_LAPTOP"
+      ],
+      [
+        "plan",
+        "WORK_LAPTOP"
+      ],
+      [
+        "ten",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The pull request includes a small fix for the login page layout.",
+    "v": 0,
+    "w": [
+      [
+        "request",
+        "WORK_LAPTOP"
+      ],
+      [
+        "fix",
+        "BUG_CODE"
+      ],
+      [
+        "login",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "We deployed the reporting update after testing it with sample accounts.",
+    "v": 0,
+    "w": [
+      [
+        "deployed",
+        "BUG_CODE"
+      ],
+      [
+        "update",
+        "WORK_LAPTOP"
+      ],
+      [
+        "testing",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "A minor bug appeared when the form received an empty response.",
+    "v": 0,
+    "w": [
+      [
+        "bug",
+        "BUG_CODE"
+      ],
+      [
+        "form",
+        "BUG_CODE"
+      ],
+      [
+        "response",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "The instructor posted three practice problems before the math exam.",
+    "v": 0,
+    "w": [
+      [
+        "instructor",
+        "WORK_LAPTOP"
+      ],
+      [
+        "problems",
+        "BRAIN_SMART"
+      ],
+      [
+        "exam",
+        "STRESS_SIREN"
+      ]
+    ]
+  },
+  {
+    "t": "I reviewed the budget numbers and left notes beside the travel costs.",
+    "v": 0,
+    "w": [
+      [
+        "budget",
+        "MONEY_CASH"
+      ],
+      [
+        "numbers",
+        "BRAIN_SMART"
+      ],
+      [
+        "costs",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "Coffee is ready in the kitchen if anyone wants a fresh cup.",
+    "v": 0,
+    "w": [
+      [
+        "coffee",
+        "COFFEE_TIRED"
+      ],
+      [
+        "kitchen",
+        "FOOD_YUM"
+      ],
+      [
+        "cup",
+        "COFFEE_TIRED"
+      ]
+    ]
+  },
+  {
+    "t": "The Monday schedule looks manageable, with no meetings before lunch.",
+    "v": 0,
+    "w": [
+      [
+        "monday",
+        "TIME_CLOCK"
+      ],
+      [
+        "schedule",
+        "TIME_CLOCK"
+      ],
+      [
+        "meetings",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "She checked the spreadsheet formulas before sending the forecast to finance.",
+    "v": 0,
+    "w": [
+      [
+        "spreadsheet",
+        "WORK_LAPTOP"
+      ],
+      [
+        "formulas",
+        "BRAIN_SMART"
+      ],
+      [
+        "forecast",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "Our study group solved the first equation and compared each step.",
+    "v": 0,
+    "w": [
+      [
+        "study",
+        "BRAIN_SMART"
+      ],
+      [
+        "equation",
+        "BRAIN_SMART"
+      ],
+      [
+        "step",
+        "BRAIN_SMART"
+      ]
+    ]
+  },
+  {
+    "t": "The product team shared a draft agenda for tomorrow's planning meeting.",
+    "v": 0,
+    "w": [
+      [
+        "product",
+        "WORK_LAPTOP"
+      ],
+      [
+        "agenda",
+        "WORK_LAPTOP"
+      ],
+      [
+        "meeting",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "I will update the pull request after the reviewer leaves comments.",
+    "v": 0,
+    "w": [
+      [
+        "request",
+        "BUG_CODE"
+      ],
+      [
+        "reviewer",
+        "WORK_LAPTOP"
+      ],
+      [
+        "comments",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The deploy window is scheduled for Thursday afternoon, pending final approval.",
+    "v": 0,
+    "w": [
+      [
+        "deploy",
+        "BUG_CODE"
+      ],
+      [
+        "thursday",
+        "TIME_CLOCK"
+      ],
+      [
+        "approval",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "We have enough time to verify the calculations before submitting the assignment.",
+    "v": 0,
+    "w": [
+      [
+        "time",
+        "TIME_CLOCK"
+      ],
+      [
+        "calculations",
+        "BRAIN_SMART"
+      ],
+      [
+        "assignment",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The new dashboard shows monthly expenses alongside the approved budget.",
+    "v": 0,
+    "w": [
+      [
+        "dashboard",
+        "WORK_LAPTOP"
+      ],
+      [
+        "expenses",
+        "MONEY_CASH"
+      ],
+      [
+        "budget",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "I brought coffee to the library and started reviewing the lecture notes.",
+    "v": 0,
+    "w": [
+      [
+        "coffee",
+        "COFFEE_TIRED"
+      ],
+      [
+        "library",
+        "BRAIN_SMART"
+      ],
+      [
+        "notes",
+        "BRAIN_SMART"
+      ]
+    ]
+  },
+  {
+    "t": "The team agreed to split the coding task into two smaller tickets.",
+    "v": 0,
+    "w": [
+      [
+        "team",
+        "WORK_LAPTOP"
+      ],
+      [
+        "coding",
+        "BUG_CODE"
+      ],
+      [
+        "tickets",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Our Monday check in is short, and the project milestones remain on track.",
+    "v": 0,
+    "w": [
+      [
+        "monday",
+        "TIME_CLOCK"
+      ],
+      [
+        "project",
+        "WORK_LAPTOP"
+      ],
+      [
+        "milestones",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "The client moved the deadline forward, leaving us little room for review.",
+    "v": 1,
+    "w": [
+      [
+        "client",
+        "WORK_LAPTOP"
+      ],
+      [
+        "deadline",
+        "STRESS_SIREN"
+      ],
+      [
+        "review",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Three back to back meetings pushed my spreadsheet cleanup into tonight.",
+    "v": 1,
+    "w": [
+      [
+        "meetings",
+        "STRESS_SIREN"
+      ],
+      [
+        "spreadsheet",
+        "WORK_LAPTOP"
+      ],
+      [
+        "tonight",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The release is blocked by a bug that only appears in production.",
+    "v": 1,
+    "w": [
+      [
+        "release",
+        "STRESS_SIREN"
+      ],
+      [
+        "bug",
+        "BUG_CODE"
+      ],
+      [
+        "production",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "I need to finish this pull request before the review queue grows again.",
+    "v": 1,
+    "w": [
+      [
+        "request",
+        "BUG_CODE"
+      ],
+      [
+        "review",
+        "STRESS_SIREN"
+      ],
+      [
+        "queue",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The deploy failed twice, and the team is checking logs before the deadline.",
+    "v": 1,
+    "w": [
+      [
+        "deploy",
+        "BUG_CODE"
+      ],
+      [
+        "failed",
+        "STRESS_SIREN"
+      ],
+      [
+        "deadline",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Our budget is tight, so every new software expense needs approval today.",
+    "v": 1,
+    "w": [
+      [
+        "budget",
+        "MONEY_CASH"
+      ],
+      [
+        "expense",
+        "MONEY_CASH"
+      ],
+      [
+        "approval",
+        "STRESS_SIREN"
+      ]
+    ]
+  },
+  {
+    "t": "I have an exam tomorrow and still need to review the harder math problems.",
+    "v": 1,
+    "w": [
+      [
+        "exam",
+        "STRESS_SIREN"
+      ],
+      [
+        "review",
+        "BRAIN_SMART"
+      ],
+      [
+        "problems",
+        "BRAIN_SMART"
+      ]
+    ]
+  },
+  {
+    "t": "Monday started with a broken build, a full inbox, and cold coffee.",
+    "v": 1,
+    "w": [
+      [
+        "monday",
+        "TIME_CLOCK"
+      ],
+      [
+        "build",
+        "BUG_CODE"
+      ],
+      [
+        "coffee",
+        "COFFEE_TIRED"
+      ]
+    ]
+  },
+  {
+    "t": "The spreadsheet totals do not match, and finance needs the report by noon.",
+    "v": 1,
+    "w": [
+      [
+        "spreadsheet",
+        "WORK_LAPTOP"
+      ],
+      [
+        "totals",
+        "BRAIN_SMART"
+      ],
+      [
+        "report",
+        "WORK_LAPTOP"
+      ],
+      [
+        "noon",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "We are behind schedule because the test environment keeps dropping connections.",
+    "v": 1,
+    "w": [
+      [
+        "schedule",
+        "STRESS_SIREN"
+      ],
+      [
+        "test",
+        "BUG_CODE"
+      ],
+      [
+        "connections",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "The meeting ran long, so I have only an hour to prepare the demo.",
+    "v": 1,
+    "w": [
+      [
+        "meeting",
+        "STRESS_SIREN"
+      ],
+      [
+        "hour",
+        "TIME_CLOCK"
+      ],
+      [
+        "demo",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "A last minute scope change means we need to rewrite the launch checklist.",
+    "v": 1,
+    "w": [
+      [
+        "scope",
+        "STRESS_SIREN"
+      ],
+      [
+        "rewrite",
+        "BUG_CODE"
+      ],
+      [
+        "launch",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "I have been debugging since breakfast, and the same error keeps returning.",
+    "v": 1,
+    "w": [
+      [
+        "debugging",
+        "BUG_CODE"
+      ],
+      [
+        "breakfast",
+        "FOOD_YUM"
+      ],
+      [
+        "error",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "The final exam covers several chapters, and I am not ready for the timed section.",
+    "v": 1,
+    "w": [
+      [
+        "exam",
+        "STRESS_SIREN"
+      ],
+      [
+        "chapters",
+        "BRAIN_SMART"
+      ],
+      [
+        "timed",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Our forecast changed again, leaving the budget review with more questions than answers.",
+    "v": 1,
+    "w": [
+      [
+        "forecast",
+        "MONEY_CASH"
+      ],
+      [
+        "budget",
+        "MONEY_CASH"
+      ],
+      [
+        "review",
+        "STRESS_SIREN"
+      ]
+    ]
+  },
+  {
+    "t": "The team shipped the fix ahead of schedule, and customers can use it now.",
+    "v": 3,
+    "w": [
+      [
+        "shipped",
+        "FIRE_HYPE"
+      ],
+      [
+        "fix",
+        "BUG_CODE"
+      ],
+      [
+        "customers",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "We merged the final pull request and launched the new dashboard this afternoon.",
+    "v": 3,
+    "w": [
+      [
+        "merged",
+        "CHECK_YES"
+      ],
+      [
+        "request",
+        "BUG_CODE"
+      ],
+      [
+        "launched",
+        "FIRE_HYPE"
+      ],
+      [
+        "dashboard",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "The deploy is green, the tests passed, and the release is ready for everyone.",
+    "v": 3,
+    "w": [
+      [
+        "deploy",
+        "BUG_CODE"
+      ],
+      [
+        "tests",
+        "CHECK_YES"
+      ],
+      [
+        "release",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "Our team beat the deadline and delivered a clean version of the product.",
+    "v": 3,
+    "w": [
+      [
+        "team",
+        "WORK_LAPTOP"
+      ],
+      [
+        "deadline",
+        "TIME_CLOCK"
+      ],
+      [
+        "delivered",
+        "FIRE_HYPE"
+      ],
+      [
+        "product",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "We found the bug, fixed the checkout flow, and cleared the release blocker.",
+    "v": 3,
+    "w": [
+      [
+        "bug",
+        "BUG_CODE"
+      ],
+      [
+        "fixed",
+        "CHECK_YES"
+      ],
+      [
+        "release",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "The spreadsheet is reconciled, the budget is approved, and the forecast looks strong.",
+    "v": 3,
+    "w": [
+      [
+        "spreadsheet",
+        "WORK_LAPTOP"
+      ],
+      [
+        "budget",
+        "MONEY_CASH"
+      ],
+      [
+        "approved",
+        "CHECK_YES"
+      ],
+      [
+        "forecast",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "I solved the last math problem and finished the exam with time to spare.",
+    "v": 3,
+    "w": [
+      [
+        "solved",
+        "BRAIN_SMART"
+      ],
+      [
+        "problem",
+        "BRAIN_SMART"
+      ],
+      [
+        "exam",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "Coffee is on the desk, the Monday backlog is clear, and our sprint is rolling.",
+    "v": 3,
+    "w": [
+      [
+        "coffee",
+        "COFFEE_TIRED"
+      ],
+      [
+        "monday",
+        "TIME_CLOCK"
+      ],
+      [
+        "backlog",
+        "CHECK_YES"
+      ],
+      [
+        "sprint",
+        "FIRE_HYPE"
+      ]
+    ]
+  },
+  {
+    "t": "The team wrapped the planning meeting early and shipped the first version before lunch.",
+    "v": 3,
+    "w": [
+      [
+        "team",
+        "WORK_LAPTOP"
+      ],
+      [
+        "meeting",
+        "WORK_LAPTOP"
+      ],
+      [
+        "shipped",
+        "FIRE_HYPE"
+      ],
+      [
+        "version",
+        "STAR_AMAZING"
+      ]
+    ]
+  }
+]

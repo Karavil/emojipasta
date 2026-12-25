@@ -1,0 +1,227 @@
+[
+  {
+    "t": "The quarterly review is due before Friday.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "I am updating the spreadsheet with the latest figures.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The standup meeting starts in ten minutes.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "Please process the urgent invoice today.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The compliance audit needs complete documentation.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "A production bug is affecting customer accounts.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "We are investigating a sudden latency spike.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "My pull request is still blocked on review.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The inbox is filling up with unanswered emails.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The release deadline moved up to Wednesday.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "Finance needs the revised budget spreadsheet.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The team has a backlog of unresolved tickets.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "We need to finish the quarterly metrics report.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The deployment is paused until the checks pass.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "I have three client calls packed into this afternoon.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The audit team requested another batch of records.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The server error rate increased after the update.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "We are behind schedule on the migration plan.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "Please approve the purchase order before close of business.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The standup agenda includes two blocked tasks.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "I am reconciling the invoice totals with accounting.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The pull request needs one more security review.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "Our response time is above the service target.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The email thread now has twenty unread replies.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The production fix must ship before the maintenance window.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The spreadsheet formulas broke after the data import.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The quarterly review requires updated project notes.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "We have an urgent request from the compliance team.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The build pipeline failed during the final test stage.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "I need to send the status report before lunch.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The meeting ran long, so the next task is delayed.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "A database migration is waiting on approval.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The invoice is overdue and needs immediate follow-up.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "We found a regression in the latest production release.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The compliance checklist is missing two signatures.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "My calendar is full of planning meetings today.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The latest latency chart shows another increase.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The client is waiting for the revised delivery estimate.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "I am sorting a queue of unanswered support emails.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The pull request cannot merge until the tests pass.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The team is preparing evidence for the internal audit.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "A critical bug was reported during the release review.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The weekly forecast needs corrections before submission.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "We need to close the open action items this week.",
+    "v": 1,
+    "w": []
+  },
+  {
+    "t": "The deadline is approaching, and the test report is unfinished.",
+    "v": 1,
+    "w": []
+  }
+]

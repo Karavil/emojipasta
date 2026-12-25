@@ -1,0 +1,676 @@
+[
+  {
+    "t": "Can we ship the onboarding fixes before the afternoon review?",
+    "v": 1,
+    "w": [
+      [
+        "ship",
+        "WORK_LAPTOP"
+      ],
+      [
+        "review",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Pushed the API patch; staging checks are green.",
+    "v": 3,
+    "w": [
+      [
+        "pushed",
+        "WORK_LAPTOP"
+      ],
+      [
+        "green",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "The deploy is queued until the database migration finishes.",
+    "v": 1,
+    "w": [
+      [
+        "deploy",
+        "WORK_LAPTOP"
+      ],
+      [
+        "queued",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "That merge introduced a bug in invoice reconciliation.",
+    "v": 1,
+    "w": [
+      [
+        "merge",
+        "WORK_LAPTOP"
+      ],
+      [
+        "bug",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "The dashboard crashed under load during yesterday's customer demo.",
+    "v": 1,
+    "w": [
+      [
+        "crashed",
+        "BUG_CODE"
+      ],
+      [
+        "load",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "We need a hard estimate for the launch timeline.",
+    "v": 1,
+    "w": [
+      [
+        "hard",
+        "STRESS_SIREN"
+      ],
+      [
+        "launch",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Investor feedback was positive, especially on the retention numbers.",
+    "v": 3,
+    "w": [
+      [
+        "investor",
+        "MONEY_CASH"
+      ],
+      [
+        "positive",
+        "STAR_AMAZING"
+      ],
+      [
+        "retention",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "Can someone sync with finance on the revised forecast?",
+    "v": 1,
+    "w": [
+      [
+        "sync",
+        "WORK_LAPTOP"
+      ],
+      [
+        "finance",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "Ping me when the package is ready for review.",
+    "v": 1,
+    "w": [
+      [
+        "ping",
+        "WORK_LAPTOP"
+      ],
+      [
+        "package",
+        "WORK_LAPTOP"
+      ],
+      [
+        "review",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Traffic is scaling faster than our current queue can handle.",
+    "v": 1,
+    "w": [
+      [
+        "scaling",
+        "ROCKET_SHIP"
+      ],
+      [
+        "queue",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The deadline is tight, but the core flow is nearly done.",
+    "v": 1,
+    "w": [
+      [
+        "deadline",
+        "TIME_CLOCK"
+      ],
+      [
+        "tight",
+        "STRESS_SIREN"
+      ],
+      [
+        "done",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "Pulled the latest metrics into the product planning doc.",
+    "v": 0,
+    "w": [
+      [
+        "pulled",
+        "WORK_LAPTOP"
+      ],
+      [
+        "metrics",
+        "BRAIN_SMART"
+      ]
+    ]
+  },
+  {
+    "t": "We should push the pricing experiment to a smaller cohort.",
+    "v": 0,
+    "w": [
+      [
+        "push",
+        "WORK_LAPTOP"
+      ],
+      [
+        "pricing",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "The new checkout flow reduced payment failures by twelve percent.",
+    "v": 3,
+    "w": [
+      [
+        "checkout",
+        "CHECK_YES"
+      ],
+      [
+        "reduced",
+        "CHECK_YES"
+      ],
+      [
+        "percent",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "QA found a reproducible bug in the mobile signup flow.",
+    "v": 1,
+    "w": [
+      [
+        "qa",
+        "WORK_LAPTOP"
+      ],
+      [
+        "bug",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "Let's merge after the analytics event names are finalized.",
+    "v": 1,
+    "w": [
+      [
+        "merge",
+        "WORK_LAPTOP"
+      ],
+      [
+        "analytics",
+        "BRAIN_SMART"
+      ]
+    ]
+  },
+  {
+    "t": "The release package includes migration notes and rollback instructions.",
+    "v": 0,
+    "w": [
+      [
+        "package",
+        "WORK_LAPTOP"
+      ],
+      [
+        "release",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "Our cloud bill jumped after the image processing rollout.",
+    "v": 1,
+    "w": [
+      [
+        "bill",
+        "MONEY_CASH"
+      ],
+      [
+        "rollout",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The investor deck needs updated revenue projections by Thursday.",
+    "v": 1,
+    "w": [
+      [
+        "investor",
+        "MONEY_CASH"
+      ],
+      [
+        "revenue",
+        "MONEY_CASH"
+      ],
+      [
+        "thursday",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Could we sync on ownership before the customer call?",
+    "v": 1,
+    "w": [
+      [
+        "sync",
+        "WORK_LAPTOP"
+      ],
+      [
+        "customer",
+        "WORK_LAPTOP"
+      ],
+      [
+        "call",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The deployment succeeded, and error rates are back to baseline.",
+    "v": 3,
+    "w": [
+      [
+        "deployment",
+        "WORK_LAPTOP"
+      ],
+      [
+        "succeeded",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "We hit a capacity limit when batch jobs overlap.",
+    "v": 1,
+    "w": [
+      [
+        "capacity",
+        "WORK_LAPTOP"
+      ],
+      [
+        "limit",
+        "STRESS_SIREN"
+      ]
+    ]
+  },
+  {
+    "t": "Please pull the latest contract terms into the deal tracker.",
+    "v": 0,
+    "w": [
+      [
+        "pull",
+        "WORK_LAPTOP"
+      ],
+      [
+        "contract",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "The launch checklist is short; security signoff is still pending.",
+    "v": 1,
+    "w": [
+      [
+        "launch",
+        "TIME_CLOCK"
+      ],
+      [
+        "pending",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Nice work getting the billing migration shipped before noon.",
+    "v": 3,
+    "w": [
+      [
+        "nice",
+        "STAR_AMAZING"
+      ],
+      [
+        "shipped",
+        "CHECK_YES"
+      ],
+      [
+        "noon",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The latest build fixes the crash we saw in search.",
+    "v": 3,
+    "w": [
+      [
+        "build",
+        "WORK_LAPTOP"
+      ],
+      [
+        "fixes",
+        "CHECK_YES"
+      ],
+      [
+        "crash",
+        "BUG_CODE"
+      ]
+    ]
+  },
+  {
+    "t": "Let's package the SDK after the docs pass review.",
+    "v": 0,
+    "w": [
+      [
+        "package",
+        "WORK_LAPTOP"
+      ],
+      [
+        "review",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "We need a clearer scale plan for the next region.",
+    "v": 1,
+    "w": [
+      [
+        "scale",
+        "ROCKET_SHIP"
+      ],
+      [
+        "plan",
+        "BRAIN_SMART"
+      ]
+    ]
+  },
+  {
+    "t": "Finance approved the revised budget for the infrastructure work.",
+    "v": 3,
+    "w": [
+      [
+        "finance",
+        "MONEY_CASH"
+      ],
+      [
+        "approved",
+        "CHECK_YES"
+      ],
+      [
+        "budget",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "Ping the data team about the delayed warehouse refresh.",
+    "v": 1,
+    "w": [
+      [
+        "ping",
+        "WORK_LAPTOP"
+      ],
+      [
+        "delayed",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "A hard refresh resolved the stale configuration on staging.",
+    "v": 0,
+    "w": [
+      [
+        "hard",
+        "WORK_LAPTOP"
+      ],
+      [
+        "resolved",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "The model's latency stayed stable during the traffic spike.",
+    "v": 3,
+    "w": [
+      [
+        "latency",
+        "WORK_LAPTOP"
+      ],
+      [
+        "stable",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "We should pull this feature from launch until consent is clear.",
+    "v": 1,
+    "w": [
+      [
+        "pull",
+        "WORK_LAPTOP"
+      ],
+      [
+        "launch",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "Can you merge the tested hotfix into the release branch?",
+    "v": 1,
+    "w": [
+      [
+        "merge",
+        "WORK_LAPTOP"
+      ],
+      [
+        "tested",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "The package upload is slow because artifact storage is throttled.",
+    "v": 1,
+    "w": [
+      [
+        "package",
+        "WORK_LAPTOP"
+      ],
+      [
+        "slow",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "We landed the enterprise pilot after simplifying procurement requirements.",
+    "v": 3,
+    "w": [
+      [
+        "landed",
+        "CHECK_YES"
+      ],
+      [
+        "enterprise",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "Product analytics show stronger activation among first-week users.",
+    "v": 3,
+    "w": [
+      [
+        "analytics",
+        "BRAIN_SMART"
+      ],
+      [
+        "stronger",
+        "STAR_AMAZING"
+      ]
+    ]
+  },
+  {
+    "t": "The deadline moved up, so we are cutting two dashboard charts.",
+    "v": 1,
+    "w": [
+      [
+        "deadline",
+        "TIME_CLOCK"
+      ],
+      [
+        "cutting",
+        "STRESS_SIREN"
+      ]
+    ]
+  },
+  {
+    "t": "The queue drained after we increased worker capacity overnight.",
+    "v": 3,
+    "w": [
+      [
+        "drained",
+        "CHECK_YES"
+      ],
+      [
+        "increased",
+        "ROCKET_SHIP"
+      ]
+    ]
+  },
+  {
+    "t": "Investor questions focused on margins, churn, and the expansion plan.",
+    "v": 1,
+    "w": [
+      [
+        "investor",
+        "MONEY_CASH"
+      ],
+      [
+        "margins",
+        "MONEY_CASH"
+      ]
+    ]
+  },
+  {
+    "t": "Please sync the final numbers before the board packet goes out.",
+    "v": 1,
+    "w": [
+      [
+        "sync",
+        "WORK_LAPTOP"
+      ],
+      [
+        "numbers",
+        "MONEY_CASH"
+      ],
+      [
+        "board",
+        "TIME_CLOCK"
+      ]
+    ]
+  },
+  {
+    "t": "The new deploy pipeline cut release preparation time in half.",
+    "v": 3,
+    "w": [
+      [
+        "deploy",
+        "WORK_LAPTOP"
+      ],
+      [
+        "cut",
+        "CHECK_YES"
+      ]
+    ]
+  },
+  {
+    "t": "We found a bug in the retry logic for failed uploads.",
+    "v": 1,
+    "w": [
+      [
+        "bug",
+        "BUG_CODE"
+      ],
+      [
+        "uploads",
+        "WORK_LAPTOP"
+      ]
+    ]
+  },
+  {
+    "t": "The launch page is ready; legal review is the last blocker.",
+    "v": 1,
+    "w": [
+      [
+        "launch",
+        "TIME_CLOCK"
+      ],
+      [
+        "blocker",
+        "STRESS_SIREN"
+      ]
+    ]
+  },
+  {
+    "t": "Great push this week; the integration is live with three partners.",
+    "v": 3,
+    "w": [
+      [
+        "great",
+        "STAR_AMAZING"
+      ],
+      [
+        "push",
+        "WORK_LAPTOP"
+      ],
+      [
+        "live",
+        "CHECK_YES"
+      ]
+    ]
+  }
+]
