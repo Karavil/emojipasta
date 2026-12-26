@@ -497,14 +497,18 @@
 
     const members = getPeople(channel);
     const people = members.length ? members : Object.keys(world.users).filter((id) => id !== getMyId() && !world.users[id].isBot && !world.users[id].orgBadge);
-    const inThread = target.parentId ? getThreadTexts(target).map((message) => message.user) : [];
+    const recentMsgs = getThreadTexts(target);
+    const prevNonMe = [...recentMsgs].reverse().find((m) => m.user !== getMyId() && world.users[m.user] && !world.users[m.user].isBot);
+    const prevAuthorId = prevNonMe ? prevNonMe.user : null;
+    const inThread = target.parentId ? recentMsgs.map((message) => message.user) : [];
     const key = target.parentId || target.channelId;
     const ranked = people.map((id) => {
-      let score = Math.random() * 2;
-      if (TOPICS[id] && TOPICS[id].test(text)) score += 3;
+      let score = Math.random() * 1.5;
+      if (TOPICS[id] && TOPICS[id].test(text)) score += 3.5;
+      if (id === prevAuthorId) score += 3.0;
       if (inThread.indexOf(id) !== -1) score += 4;
       if (inThread[0] === id) score += 1;
-      if (state.lastResponder[key] === id && people.length > 1 && !inThread.length) score -= 2.5;
+      if (state.lastResponder[key] === id && people.length > 1 && !inThread.length && id !== prevAuthorId) score -= 2.0;
       return { id: id, score: score };
     }).sort((a, b) => b.score - a.score);
     if (!ranked.length) return ['slackbot'];
@@ -540,7 +544,7 @@
       responderId: responderId,
       responderName: getUser(responderId).name,
       userMessage: text,
-      recentHistory: recent.slice(0, -1).map((message) => ({ user: message.user, text: message.text || '' })),
+      recentHistory: recent.slice(0, -1).map((message) => ({ user: (getUser(message.user) && getUser(message.user).displayName) || message.user, text: message.text || '' })),
       vibeLevel: state.level
     };
     const isEcho = (reply) => recent.some((message) => message.user === responderId && message.text === reply);

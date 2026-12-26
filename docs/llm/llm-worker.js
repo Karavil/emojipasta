@@ -408,15 +408,12 @@
     var histStr = "";
     if (Array.isArray(req.recentHistory) && req.recentHistory.length > 0) {
       var histItems = [];
-      var slice = req.recentHistory.slice(-2);
-      for (var i = 0; i < slice.length; i++) {
-        var h = slice[i];
-        if (!h) continue;
-        var line = typeof h === "string" ? h : ((h.user || h.author || h.name || "User") + ": " + (h.text || h.message || ""));
+      var lastMsg = req.recentHistory[req.recentHistory.length - 1];
+      if (lastMsg) {
+        var line = typeof lastMsg === "string" ? lastMsg : ((lastMsg.user || lastMsg.author || lastMsg.name || "User") + ": " + (lastMsg.text || lastMsg.message || ""));
         line = sanitizeAsciiText(line);
-        if (line) histItems.push(line.slice(0, 75));
+        if (line) histStr = line.slice(0, 140);
       }
-      if (histItems.length > 0) histStr = histItems.join(" | ").slice(0, 120);
     }
     var msg = sanitizeAsciiText(req.userMessage || "") || "hey";
     var userTxt = histStr ? ("[" + histStr + "] " + msg.slice(0, 240)) : msg.slice(0, 240);

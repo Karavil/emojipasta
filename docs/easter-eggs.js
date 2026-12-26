@@ -18,7 +18,7 @@
       },
       tom: {
         font: [
-          'Dropped both font files here. Use the 296 KB woff2 for web and the 513 KB ttf to install.',
+          'Dropped both font files here. Use the 405 KB woff2 for web and the 684 KB ttf to install.',
           'The font files are attached. Please do not install them on any of my servers.'
         ],
         repo: [
@@ -44,7 +44,7 @@
       },
       priya: {
         font: [
-          'Both font files are attached: the 296 KB woff2 is for web, and the 513 KB ttf is to install.',
+          'Both font files are attached: the 405 KB woff2 is for web, and the 684 KB ttf is to install.',
           'I put the font files right here. Nobody knows where they came from, which is on brand.'
         ],
         repo: [
@@ -109,7 +109,7 @@
       },
       lena: {
         font: [
-          'Both font files are ready here: 296 KB woff2 for web and 513 KB ttf to install.',
+          'Both font files are ready here: 405 KB woff2 for web and 684 KB ttf to install.',
           'I dropped the font files here. Whoever built them knew what they were doing.'
         ],
         repo: [
@@ -122,7 +122,7 @@
       },
       alp: {
         font: [
-          'Here are both font files: 296 KB woff2 for the web and 513 KB ttf if you want to install it locally.',
+          'Here are both font files: 405 KB woff2 for the web and 684 KB ttf if you want to install it locally.',
           'Grab the woff2 and ttf right here. Zero JavaScript, pure OpenType lookup tables.'
         ],
         repo: [
@@ -135,7 +135,7 @@
       },
       slackbot: {
         font: [
-          'Both font files are waiting here: 296 KB woff2 for web and 513 KB ttf to install. I had them ready.',
+          'Both font files are waiting here: 405 KB woff2 for web and 684 KB ttf to install. I had them ready.',
           'The font files are right here. I have been waiting for someone to ask.'
         ],
         repo: [
@@ -148,7 +148,7 @@
       },
       emojipasta: {
         font: [
-          'My font files are right here: 296 KB woff2 for web and 513 KB ttf to install.',
+          'My font files are right here: 405 KB woff2 for web and 684 KB ttf to install.',
           'Here are both font files. Install me anywhere you would like to feel understood.'
         ],
         repo: [
@@ -160,8 +160,8 @@
         ]
       }
     },
-    slashFont: 'Here is the 296 KB woff2 for web. Use /mild, /medium, /spicy, or /off whenever you are ready.',
-    slashFontTtf: 'The 513 KB ttf is right here too. Open it to install the font locally.',
+    slashFont: 'Here is the 405 KB woff2 for web. Use /mild, /medium, /spicy, or /off whenever you are ready.',
+    slashFontTtf: 'The 684 KB ttf is right here too. Open it to install the font locally.',
     slashGithub: 'GitHub link is below with the font files, training code, compiler, and weights. I kept a copy.',
     deploy: {
       sentry: [
@@ -290,7 +290,7 @@
   var WOFF2_CARD = {
     name: 'EmojipastaNeuralSans.woff2',
     kindLabel: 'WOFF2 Font',
-    size: '296 KB',
+    size: '405 KB',
     href: './EmojipastaNeuralSans.woff2',
     download: true,
     iconKind: 'font'
@@ -298,7 +298,7 @@
   var TTF_CARD = {
     name: 'EmojipastaNeuralSans.ttf',
     kindLabel: 'TrueType Font',
-    size: '513 KB',
+    size: '684 KB',
     href: './EmojipastaNeuralSans.ttf',
     download: true,
     iconKind: 'font'
@@ -306,7 +306,7 @@
   var GITHUB_UNFURL = {
     site: 'GitHub',
     title: 'Karavil/emojipasta',
-    description: 'A discrete-state recurrent neural network compiled into a 296 KB OpenType font that injects contextual emojis with zero JavaScript.',
+    description: 'A discrete-state recurrent neural network compiled into a 405 KB OpenType font that injects contextual emojis with zero JavaScript.',
     url: REPO_URL,
     accentColor: '#24292f',
     meta: 'github.com/Karavil/emojipasta'
