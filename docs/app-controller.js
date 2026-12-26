@@ -11,8 +11,8 @@
    * ------------------------------------------------------------------ */
 
   const LEVELS = ['mild', 'medium', 'spicy', 'off'];
-  const LLM_BOOT_TIMEOUT_MS = 15000;
-  const LLM_IDLE_TIMEOUT_MS = 9000;
+  const LLM_BOOT_TIMEOUT_MS = 45000;
+  const LLM_IDLE_TIMEOUT_MS = 20000;
   const COMPACT_WINDOW_MINUTES = 5;
   const SECOND_COWORKER_CHANCE = 0.35;
   const QUICK_REACTIONS = ['\u2705', '\uD83D\uDC40', '\uD83D\uDE4C'];

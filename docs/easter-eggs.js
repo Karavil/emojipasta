@@ -120,6 +120,19 @@
           'Its author compiled a 256-state network into 302 GSUB rules, letting the text shaper run it with no JavaScript. Allegedly. The files and GitHub repo are below.'
         ]
       },
+      alp: {
+        font: [
+          'Here are both font files: 296 KB woff2 for the web and 513 KB ttf if you want to install it locally.',
+          'Grab the woff2 and ttf right here. Zero JavaScript, pure OpenType lookup tables.'
+        ],
+        repo: [
+          'Here is the GitHub repo with the training code, OpenType compiler, weights, and both font files.',
+          'Dropped the GitHub link below. Full PyTorch RNN training code and GSUB compiler are inside.'
+        ],
+        how: [
+          'It is a 256-state discrete RNN compiled straight into 302 OpenType GSUB lookups, so your browser text shaper runs the neural net with zero JavaScript. Files and repo are right here.'
+        ]
+      },
       slackbot: {
         font: [
           'Both font files are waiting here: 296 KB woff2 for web and 513 KB ttf to install. I had them ready.',
