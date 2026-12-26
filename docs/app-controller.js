@@ -382,14 +382,16 @@
   const FALLBACK_REPLIES = {
     david: ['Noted. Thanks.', 'Good context. Keep me posted.', 'Let\'s circle back on this.'],
     tom: ['I\'ll get back to you after this deploy.', 'Buried in server logs at the moment. Give me a few.', 'Heard. Ping me again if it\'s blocking prod.'],
-    priya: ['Finishing up a PR, I\'ll get back to you.', 'Running tests at the moment, give me a few minutes.', 'Heads down on some backend work, I\'ll check in shortly.'],
-    lena: ['Waiting on a pipeline, I\'ll circle back.', 'Knee-deep in config files, give me a bit.', 'Caught up with a build, I\'ll reply soon.'],
+    priya: ['Running the database test suite, give me five minutes.', 'Checked the traces, it is the retry worker again.', 'Schema migration is green, shipping the fix after standup.'],
+    lena: ['Reviewing config diffs right now, give me five minutes.', 'Queue lag dropped after swapping replicas.', 'Added a guard so the worker stops leaking memory.'],
     samir: ['Watching the dashboards. I\'ll follow up shortly.', 'Copy that. Nothing is on fire yet.', 'On call at the moment, so give me a minute.'],
-    claire: ['Please tell me this doesn\'t cost extra.', 'In a budget review. I\'ll get back to you.', 'Halfway through the quarterly numbers, give me a bit.'],
-    dana: ['Thanks for sharing. My door is always open.', 'Appreciate you flagging this.', 'Love the transparency. Let\'s connect soon.'],
-    hannah: ['Deep in Figma, I\'ll get back to you in a bit.', 'Let me finish nudging a few pixels and I\'ll reply.', 'Wrapping up a mockup, give me a minute.'],
-    nadia: ['Stepping out of a customer call shortly, let\'s sync then.', 'Let me check the roadmap and get back to you.', 'In a planning meeting, I\'ll circle back.'],
-    any: ['Got it, thanks.', 'Give me a minute, I\'ll get back to you.', 'Thanks, I\'ll follow up shortly.']
+    claire: ['Checking the cloud invoice right now, give me five minutes.', 'Approved if the budget line stays under twenty dollars.', 'Log that line item in the Q4 spreadsheet before noon.'],
+    dana: ['Checking the calendar right now, give me five minutes.', 'Reminder to log your PTO hours before the building locks.', 'Appreciate the update, adding this to the handbook notes.'],
+    hannah: ['Adjusting the grid in Figma right now, five minutes.', 'Exporting the updated type scale right now.', 'Dropped the updated mock in the design canvas.'],
+    nadia: ['Checking the Q1 roadmap right now, five minutes.', 'Adding that scope item to the Q1 planning board.', 'Logged the customer metric in the sprint tracker.'],
+    elena: ['Logged as evidence item 15 for the audit.', 'Reviewing the SOC 2 scope list, five minutes.', 'Adding the font file to the vendor questionnaire.'],
+    alp: ['Glad the neural font is behaving in Slack. Try flipping it to Spicy.', 'Zero JavaScript in that font, pure OpenType GSUB lookup tables.', 'If anyone on the team has students at home, send them goblins.com/parents.'],
+    any: ['Got it, five minutes.', 'Checking on that right now.', 'Logged and tracking.']
   };
 
   const llm = {

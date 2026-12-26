@@ -15,16 +15,16 @@
       'Looks green on staging, do not jinx it.'
     ],
     priya: [
-      'Checked the traces, it is the retry loop again.',
-      'Schema migration is green, pushing the fix shortly.',
-      'Good catch, I can patch that right after standup.',
+      'Running the database test suite, give me five minutes.',
+      'Checked the traces, it is the retry worker again.',
+      'Schema migration is green, shipping the fix after standup.',
       'Benchmarks look solid, latency dropped forty percent.'
     ],
     lena: [
+      'Reviewing config diffs right now, give me five minutes.',
       'Queue lag dropped after swapping replicas.',
-      'We should delete that cron job before it achieves sentience.',
-      'Added a guard so the worker stops eating memory.',
-      'Clean fix, shipping it behind the feature flag.'
+      'Added a guard so the worker stops leaking memory.',
+      'We should retire that cron job before Q1.'
     ],
     samir: [
       'Freezing deploys until p99 drops back under two hundred ms.',
@@ -33,28 +33,33 @@
       'Keep speculation out of the channel until metrics settle.'
     ],
     hannah: [
-      'The kerning on that button is personally attacking me.',
-      'Obsessed with how clean this looks, zero notes.',
-      'Wait why does this font have opinions about my lunch order.',
-      'Dropping the updated mock in the canvas right now.'
+      'Adjusting the grid in Figma right now, five minutes.',
+      'Exporting the updated type scale right now.',
+      'Dropped the updated mock in the design canvas.',
+      'Zero notes on the layout, shipping the tokens now.'
     ],
     nadia: [
-      'Love the energy, adding that straight to the Q4 roadmap.',
-      'Can we get a clean demo ready before the board sync Thursday?',
-      'Great callout, let us scope a small v1 first.',
-      'Customers are going to lose their minds over this.'
+      'Checking the Q1 roadmap right now, five minutes.',
+      'Adding that scope item to the Q1 planning board.',
+      'Can we verify the demo flow before Thursday?',
+      'Logged the customer metric in the sprint tracker.'
     ],
     claire: [
-      'Approved if it stays under twenty dollars.',
-      'Finance reviewed the cloud bill and I need a strong coffee.',
-      'Put the line item in the Q4 forecast sheet before Friday.',
-      'Every single GPU minute is being watched with eagle eyes.'
+      'Checking the cloud invoice right now, give me five minutes.',
+      'Approved if the budget line stays under twenty dollars.',
+      'Finance audited the cloud bill and froze vendor renewals.',
+      'Log that line item in the Q4 spreadsheet before noon.'
     ],
     dana: [
-      'So glad we are bringing our authentic selves to this thread.',
-      'Reminder to log your wellness hours after the rollback.',
-      'Love the psychological safety in this channel today.',
-      'Sending good vibes and a calendar invite for the retro.'
+      'Checking the calendar right now, give me five minutes.',
+      'Reminder to log your PTO hours before the building locks.',
+      'Scheduled a five minute sync for the team retro.',
+      'Appreciate the update, adding this to the handbook notes.'
+    ],
+    elena: [
+      'Logged as evidence item 15 for the audit.',
+      'Reviewing the SOC 2 scope list, five minutes.',
+      'Adding the font file to the vendor questionnaire.'
     ],
     alp: [
       'Haha glad the neural font is behaving in Slack. Try flipping it to Spicy.',

@@ -327,41 +327,41 @@
       messages: [
         say(YDA, "slackbot", "9:00 AM", "Reminder: standup is open. What did you ship, what is next, and what is blocked? Three lines, please."),
         say(YDA, "tom", "9:04 AM", "Shipped: nothing. Next: nothing until January. Blocked by: the deploy freeze, which I support with my whole heart.", { reactions: [r("🧊", 6, true), r("🫡", 3)] }),
-        say(YDA, "priya", "9:06 AM", "Yesterday: fixed Friday's retry loop. Today: writing tests for Friday's retry loop. Blocked by: Tom, who is reading my diff three times.", { reactions: [r("🫂", 8, true)] }),
-        say(YDA, "lena", "9:11 AM", "Yesterday I closed 14 tickets. Eleven were duplicates of one ticket. That ticket asks us to stop filing duplicate tickets.", { reactions: [r("♻️", 5)] }),
-        say(YDA, "nadia", "9:15 AM", "Quick question, and it is small. Could search also work offline? No rush. The customer call is at 11.", {
+        say(YDA, "priya", "9:06 AM", "Yesterday: stopped the retry loop. Today: proving I stopped the retry loop. Blocked by: Tom reading my diff three times.", { reactions: [r("🫂", 8, true)] }),
+        say(YDA, "lena", "9:11 AM", "Yesterday I resolved 14 tickets. Eleven repeated the same ticket. That ticket tells us to stop creating duplicate tickets.", { reactions: [r("♻️", 5)] }),
+        say(YDA, "nadia", "9:15 AM", "Quick question. Can search also run offline? No rush. The customer sync is at 11.", {
           reactions: [r("💀", 7, true)],
           thread: [
             reply("priya", "9:16 AM", "How offline?"),
             reply("nadia", "9:16 AM", "Like on a plane."),
             reply("tom", "9:17 AM", "There is wifi on planes."),
-            reply("nadia", "9:18 AM", "The customer does not like the wifi on planes."),
+            reply("nadia", "9:18 AM", "The customer hates the wifi on planes."),
             reply("marcus", "9:20 AM", "I put it in the backlog. The backlog works offline.", { reactions: [r("🪦", 4)] })
           ]
         }),
         say(NOW, "slackbot", "9:00 AM", "Reminder: standup is open. Yesterday the longest update was 214 words. It was about being concise."),
         say(NOW, "samir", "9:01 AM", "The 4th-floor coffee machine is down. I have declared a P0 in #inc-2026-12-24-coffee-machine-p0. Standup can wait.", { reactions: [r("🚨", 9), r("☕", 6, true)] }),
-        say(NOW, "priya", "9:03 AM", "Yesterday: finished the tests. Today: reviewing the holiday on-call schedule. Blocked by: coffee."),
+        say(NOW, "priya", "9:03 AM", "Yesterday: finished the checks. Today: reviewing the December rotation schedule. Blocked by: coffee."),
         say(NOW, "tom", "9:05 AM", "Same as Priya, but without the first two."),
-        say(NOW, "hannah", "9:08 AM", "Design is blocked by whoever installed the new font. I typed one full stop and it came out with sparkles.", { reactions: [r("✨", 11, true), r("🕯️", 2)] }),
+        say(NOW, "hannah", "9:08 AM", "Design is blocked by whoever installed the new font. I typed one period and it came out with sparkles.", { reactions: [r("✨", 11, true), r("🫠", 2)] }),
         say(NOW, "lena", "9:10 AM", "Today I am cleaning the build cache. It is 340 GB. 290 GB of it is one video named standup-final."),
-        say(NOW, "nadia", "9:17 AM", "Today: Q1 planning. I moved three big launches into the first week of January so we can rest later.", { reactions: [r("🪦", 9, true), r("🫠", 5)] }),
+        say(NOW, "nadia", "9:17 AM", "Today: Q1 planning. I moved three big launches into the first week of January. We can rest later.", { reactions: [r("🪦", 9, true), r("🫠", 5)] }),
         say(NOW, "marcus", "9:22 AM", "@David for visibility: the pipeline is green, the rollback held, and nothing is on fire except the coffee machine.", {
           id: "standup-noted", pinned: true,
           reactions: [r("👀", 8), r("🧯", 4)],
           thread: [
             reply("david", "9:24 AM", "Noted. Thanks.", { reactions: [r("👀", 12, true), r("🙏", 1)] }),
-            reply("priya", "9:25 AM", "Is that a good noted or a bad noted?"),
+            reply("priya", "9:25 AM", "Is that a great noted or a bad noted?"),
             reply("tom", "9:25 AM", "There is a full stop after Thanks. That is a bad noted."),
-            reply("nadia", "9:26 AM", "There is always a full stop after Thanks."),
-            reply("hannah", "9:27 AM", "There is also a flame after Thanks. That could make it a good noted."),
+            reply("nadia", "9:26 AM", "He puts a period after Thanks every time."),
+            reply("hannah", "9:27 AM", "There is also a flame after Thanks. That could be a great noted."),
             reply("lena", "9:28 AM", "He did not type the flame. The font typed the flame."),
             reply("claire", "9:30 AM", "He is excited.", { reactions: [r("🤨", 7, true)] }),
             reply("david", "9:41 AM", "Noted."),
             reply("tom", "9:41 AM", "He dropped the Thanks.", { reactions: [r("😱", 10, true)] })
           ]
         }),
-        say(NOW, "dana", "9:45 AM", "The building locks at 3 today. Go home on schedule. HVAC shuts down at 4.", { reactions: [r("🎄", 13, true), r("🥶", 9)] })
+        say(NOW, "dana", "9:45 AM", "The building locks at 3 today. Please be out by then. The HVAC stops at 4.", { reactions: [r("🎄", 13, true), r("🥶", 9)] })
       ]
     },
     {
@@ -369,19 +369,19 @@
       topic: "Deploy freeze until January 4. Yes, this includes you.", members: 22, unread: 2, unreadLabel: "2 new",
       tabs: [MESSAGES, canvas("deploy-runbook", "Deploy Runbook", DEPLOY_RUNBOOK), PINS, FILES],
       messages: [
-        say(FRI, "priya", "4:51 PM", "Pushing one small change before the weekend. It is one line.", { reactions: [r("😬", 6), r("🕯️", 4, true)] }),
+        say(FRI, "priya", "4:51 PM", "Pushing one tiny change before Saturday. It is one line.", { reactions: [r("😬", 6), r("🙏", 4, true)] }),
         say(FRI, "tom", "4:52 PM", "It is Friday."),
         say(FRI, "priya", "4:52 PM", "It is one line, Tom."),
         say(FRI, "samir", "4:58 PM", "The deploy is live. Nobody touch production until the metrics settle.", { reactions: [r("🤞", 5)] }),
         say(FRI, "sentry", "5:03 PM", "New issue: RetryStormError in checkout-worker. 1 event."),
         say(FRI, "sentry", "5:04 PM", "RetryStormError in checkout-worker. 48k events. This issue is growing fast.", { reactions: [r("📈", 9), r("💀", 7, true)] }),
         say(FRI, "tom", "5:05 PM", "The one line is a while loop.", { reactions: [r("💀", 19, true), r("🏆", 3)] }),
-        say(FRI, "priya", "5:06 PM", "Rolling back."),
+        say(FRI, "priya", "5:06 PM", "Rollback in progress."),
         say(FRI, "samir", "5:19 PM", "The rollback is taking longer than expected. The rollback is also retrying.", {
           giphyCard: { query: "rolling back", caption: "Live view of the rollback", svgHtml: DEPLOY_GIF },
           reactions: [r("😭", 11, true)]
         }),
-        say(FRI, "nadia", "5:24 PM", "Hi team! Is checkout slow for anyone else? Not urgent. I am only doing a live demo.", { reactions: [r("🫣", 14, true)] }),
+        say(FRI, "nadia", "5:24 PM", "Team, is checkout slow right now? Not urgent. I am in a customer demo.", { reactions: [r("🫣", 14, true)] }),
         say(FRI, "david", "5:31 PM", "Following.", {
           reactions: [r("😨", 16, true)],
           thread: [
@@ -390,15 +390,15 @@
           ]
         }),
         say(SAT, "samir", "12:41 AM", "Rollback complete. All systems are green. Total impact: 7 hours 43 minutes, one demo, and my weekend.", { reactions: [r("🫡", 12, true), r("❤️", 6)] }),
-        say(SAT, "priya", "12:43 AM", "I am so sorry, everyone. I will never deploy on a Friday again."),
+        say(SAT, "priya", "12:43 AM", "I am truly sorry, everyone. No more last-minute deploys before Saturday."),
         say(SAT, "tom", "12:44 AM", "It is Saturday now. Technically you are clear to ship.", { reactions: [r("🚫", 9)] }),
         say(MON, "priya", "10:15 AM", "The postmortem is ready for review. Yes, Tom, I dated it Saturday.", {
           id: "postmortem", pinned: true,
           fileCard: { name: "postmortem-dec-19.pdf", kindLabel: "PDF", size: "2.4 MB", href: POSTMORTEM_PDF, download: true, iconKind: "pdf" },
           reactions: [r("📖", 5), r("🫂", 7, true)],
           thread: [
-            reply("claire", "10:31 AM", "Page 4 lists the cost as one demo. What is the dollar value of a demo?"),
-            reply("nadia", "10:32 AM", "Emotional or contractual?"),
+            reply("claire", "10:31 AM", "Page 4 records the cost as one demo. What is that in dollars?"),
+            reply("nadia", "10:32 AM", "Emotional? Contractual?"),
             reply("claire", "10:32 AM", "Contractual."),
             reply("nadia", "10:34 AM", "$240K."),
             reply("claire", "10:34 AM", "And emotional?"),
@@ -413,12 +413,12 @@
           reactions: [r("👀", 5)],
           thread: [
             reply("lena", "2:11 PM", "Yes."),
-            reply("nadia", "2:12 PM", "What if the flag is very small?"),
+            reply("nadia", "2:12 PM", "Even a tiny flag?"),
             reply("tom", "2:12 PM", "Nadia."),
             reply("nadia", "2:13 PM", "Understood.")
           ]
         }),
-        say(YDA, "lena", "4:40 PM", "Someone has booked a production deploy for Friday. Friday is December 25."),
+        say(YDA, "lena", "4:40 PM", "Someone booked a production deploy for December 25. That is Christmas."),
         say(YDA, "marcus", "4:44 PM", "That is the recurring invite. It has outlived three managers. Nobody has permission to delete it.", { reactions: [r("👻", 8)] }),
         say(NOW, "samir", "8:50 AM", "Error rate is flat. Latency is flat. Nobody has pushed anything in three days. Best uptime we have ever had.", { id: "best-uptime", reactions: [r("🤔", 10), r("📈", 4)] }),
         say(NOW, "tom", "8:53 AM", "I have been saying this for nine years.", { reactions: [r("🐐", 7, true)] })
@@ -429,8 +429,8 @@
       topic: "Announcements from leadership. Reply in threads. Claire reads the threads.", members: 148, unread: 1,
       tabs: [MESSAGES, canvas("q4-board-deck", "Q4 Board Deck", BOARD_DECK), PINS, FILES],
       messages: [
-        say(MON, "claire", "8:30 AM", "Fiscal Q3 is closed. Revenue is up 14%, and we beat the plan by $1 million. Thank you, everyone. This was a huge team effort.", { reactions: [r("🎉", 64, true), r("🚀", 31), r("💰", 18)] }),
-        say(MON, "claire", "8:34 AM", "We are also cutting Q4 spend by 20%. The slides have the details. These two messages are not related.", {
+        say(MON, "claire", "8:30 AM", "Fiscal Q3 is complete. Revenue grew 14%, and we beat the plan by $1 million. Thanks, everyone. That was a huge team effort.", { reactions: [r("🎉", 64, true), r("🚀", 31), r("💰", 18)] }),
+        say(MON, "claire", "8:34 AM", "We are also cutting Q4 spend by 20%. The slides cover the details. Those two updates are not related.", {
           id: "spend-cut", pinned: true,
           fileCard: { name: "q4-budget-slides.pdf", kindLabel: "PDF", size: "3.1 MB", href: BUDGET_PDF, download: true, iconKind: "pdf" },
           reactions: [r("📉", 22), r("🫠", 37, true), r("🎉", 1)],
@@ -441,8 +441,8 @@
             reply("claire", "8:38 AM", "Also less money.", { reactions: [r("🎯", 14, true)] }),
             reply("nadia", "8:41 AM", "Is the offsite affected?"),
             reply("claire", "8:42 AM", "The offsite is now an onsite."),
-            reply("dana", "8:43 AM", "There will be a theme!", { reactions: [r("😶", 9)] }),
-            reply("hannah", "8:44 AM", "Who reacted with the party popper?"),
+            reply("dana", "8:43 AM", "There is a theme.", { reactions: [r("😶", 9)] }),
+            reply("hannah", "8:44 AM", "Who reacted with the confetti?"),
             reply("claire", "8:45 AM", "I did.")
           ]
         }),
@@ -450,12 +450,12 @@
           reactions: [r("🫡", 41), r("🔥", 12)],
           thread: [
             reply("hannah", "8:55 AM", "Four words. He is emotional."),
-            reply("priya", "8:56 AM", "I am saving this for my performance review.")
+            reply("priya", "8:56 AM", "I am saving that for my annual review.")
           ]
         }),
-        say(YDA, "claire", "11:00 AM", "Reminder: all vendor contracts under $5K are paused as of Monday. If something in the office stops working, please file a ticket before you file a complaint.", { id: "vendor-pause", reactions: [r("🧾", 6), r("👀", 13, true)] }),
-        say(YDA, "dana", "3:02 PM", "The holiday party budget is now $11 per person. Pizza is confirmed. Drinks are tap water.", { reactions: [r("🍕", 38, true), r("🎄", 21)] }),
-        say(NOW, "claire", "8:20 AM", "The Q4 board deck is in the canvas tab. Please stop leaving comments on slide 9. Slide 9 is meant to look like that.", { reactions: [r("9️⃣", 17, true)] })
+        say(YDA, "claire", "11:00 AM", "Reminder: all vendor contracts under $5K were paused on Monday. When office equipment breaks, please file a ticket before you file a complaint.", { id: "vendor-pause", reactions: [r("🧾", 6), r("👀", 13, true)] }),
+        say(YDA, "dana", "3:02 PM", "The December lunch budget is now $11 per person. Slices are confirmed. Beverages are from the faucet.", { reactions: [r("🍕", 38, true), r("🎄", 21)] }),
+        say(NOW, "claire", "8:20 AM", "The Q4 board deck is in the canvas tab. Please stop adding comments on slide 9. Slide 9 is intentional.", { reactions: [r("9️⃣", 17, true)] })
       ]
     },
     {
@@ -463,34 +463,34 @@
       topic: "Post work early. Be kind and be specific. Do not say 'make it pop'.", members: 17, unread: 0,
       tabs: [MESSAGES, PINS, FILES],
       messages: [
-        say(TUE, "hannah", "10:02 AM", "Sharing brand system v4. New type scale, new spacing, same logo. Please do not ask about the logo.", {
+        say(TUE, "hannah", "10:02 AM", "Posting brand system v4. New type scale, new spacing, same logo. Please skip questions about the logo.", {
           id: "brand-v4", pinned: true,
           fileCard: { name: "brand-system-v4.fig", kindLabel: "Figma file", size: "48 MB", href: BRAND_FIG, download: true, iconKind: "fig" },
-          reactions: [r("😍", 7, true), r("📐", 3)]
+          reactions: [r("👏", 7, true), r("📐", 3)]
         }),
-        say(TUE, "nadia", "10:05 AM", "This looks great! Could the logo be bigger?"),
+        say(TUE, "nadia", "10:05 AM", "That is great. Can the logo be bigger?"),
         say(TUE, "hannah", "10:05 AM", "No.", { reactions: [r("👑", 5, true)] }),
         say(TUE, "nadia", "10:11 AM", "What about the text under the logo?"),
-        say(TUE, "hannah", "10:12 AM", "That is the name of the company, Nadia."),
-        say(YDA, "hannah", "1:20 PM", "Serious question. Who changed the workspace font? I typed 'Final header, ready for review' and it came back looking like a group chat.", { reactions: [r("👀", 8), r("🤐", 4, true)] }),
+        say(TUE, "hannah", "10:12 AM", "That is Northstar Systems, Nadia."),
+        say(YDA, "hannah", "1:20 PM", "Hold on. Somebody changed the Slack font. I typed 'Final header, ready for review' and it came out as a circus.", { reactions: [r("👀", 8), r("🤐", 4, true)] }),
         say(YDA, "nadia", "1:22 PM", "I like it. It has energy."),
         say(YDA, "hannah", "1:23 PM", "It is a header. It should have margins."),
-        say(YDA, "nadia", "1:24 PM", "Replies to my messages are up 40%. People think I have feelings about the roadmap."),
-        say(YDA, "hannah", "1:26 PM", "I copied the text into a blank document. There are no emojis in it. The letters are plain. The emojis are coming from inside the font.", {
+        say(YDA, "nadia", "1:24 PM", "Responses to my posts are up 40%. Everyone thinks I am invested in the roadmap."),
+        say(YDA, "hannah", "1:26 PM", "I copied the text into a blank document. There are no emojis in it. The characters are plain. The font is making them.", {
           id: "inside-the-font",
           reactions: [r("😱", 13, true), r("🔦", 6)],
           thread: [
-            reply("lena", "1:28 PM", "This is accurate. It happens when the text is shaped, before anything is drawn."),
-            reply("hannah", "1:29 PM", "Fonts are not supposed to have opinions."),
+            reply("lena", "1:28 PM", "That is accurate. It occurs when the text is shaped, before the screen draws it."),
+            reply("hannah", "1:29 PM", "Fonts should not hold opinions."),
             reply("tom", "1:31 PM", "You once made me sit through a talk about the letter g."),
             reply("hannah", "1:31 PM", "That was about respect.", { reactions: [r("🫡", 5, true)] })
           ]
         }),
-        say(YDA, "hannah", "2:02 PM", "I have now set the words 'please advise' in nine typefaces. Only one of them begs.", { reactions: [r("🥺", 9)] }),
-        say(NOW, "nadia", "9:50 AM", "Proposal: we launch the new header with the emojis in it and call it a brand refresh."),
+        say(YDA, "hannah", "2:02 PM", "I just set the words 'please advise' in nine typefaces. Eight panic. One remains calm.", { reactions: [r("😐", 9)] }),
+        say(NOW, "nadia", "9:50 AM", "Idea: we launch the new header with the emojis in it and market it as a brand refresh."),
         say(NOW, "hannah", "9:51 AM", "I have a master's degree.", { reactions: [r("🕊️", 6)] }),
         say(NOW, "marcus", "9:55 AM", "For what it is worth, the spacing around every emoji is perfect. Whoever built this cares about type.", { id: "perfect-spacing", reactions: [r("👀", 3)] }),
-        say(NOW, "hannah", "9:56 AM", "That is what scares me.", { reactions: [r("😱", 4, true)] })
+        say(NOW, "hannah", "9:56 AM", "That is what makes it terrifying.", { reactions: [r("😱", 4, true)] })
       ]
     },
     {
@@ -499,38 +499,38 @@
       tabs: [MESSAGES, PINS],
       messages: [
         say(YDA, "tom", "8:12 AM", "My espresso beans are gone again. Third bag this month. I labeled the bag. I labeled the label.", { id: "beans-gone", reactions: [r("🫘", 12, true), r("😢", 5)] }),
-        say(YDA, "dana", "8:20 AM", "A friendly reminder that the kitchen is a shared space built on trust."),
+        say(YDA, "dana", "8:20 AM", "A reminder that the breakroom is a common space built on trusting coworkers."),
         say(YDA, "tom", "8:21 AM", "The trust was single origin and cost $24.", { reactions: [r("💀", 15, true)] }),
         say(YDA, "samir", "8:26 AM", "I can pull the badge log for the 4th floor. Purely as a hobby."),
         say(YDA, "samir", "8:41 AM", "One badge at 6:38 AM. The name field says 'restricted'.", {
           id: "badge-log",
           reactions: [r("🕵️", 18, true), r("👀", 22)],
           thread: [
-            reply("lena", "8:42 AM", "Who has a restricted badge?"),
+            reply("lena", "8:42 AM", "How many staff hold a restricted badge?"),
             reply("samir", "8:42 AM", "Two people."),
             reply("tom", "8:42 AM", "Which two?"),
             reply("samir", "8:43 AM", "That is also restricted.", { reactions: [r("🫢", 9, true)] })
           ]
         }),
-        say(YDA, "claire", "8:44 AM", "I would let this one go.", { reactions: [r("👀", 34, true), r("🤨", 11)] }),
-        say(YDA, "dana", "11:30 AM", "I am ordering the pizza for tomorrow at noon. React with your choice. The budget allows three slices for every two people.", { reactions: [r("🍕", 23), r("🌶️", 9, true), r("🥬", 4), r("🍍", 2)] }),
+        say(YDA, "claire", "8:44 AM", "I would drop that one.", { reactions: [r("👀", 34, true), r("🤨", 11)] }),
+        say(YDA, "dana", "11:30 AM", "I am arranging lunch for tomorrow at noon. React with a topping choice. The budget allows 1.5 slices per person.", { reactions: [r("🍕", 23), r("🫒", 9, true), r("🥬", 4), r("🍍", 2)] }),
         say(YDA, "tom", "11:32 AM", "Two people want pineapple. I am opening a second investigation."),
-        say(YDA, "nadia", "4:15 PM", "Did you know you can type /spicy in here? I tried it while sharing my screen with a customer. We are much closer now.", {
+        say(YDA, "nadia", "4:15 PM", "There is a max mode on the font. I enabled it during a customer demo. The buyer signed on the spot.", {
           id: "try-spicy",
-          reactions: [r("🌶️", 14), r("😳", 10, true)],
+          reactions: [r("📈", 14), r("🫣", 10, true)],
           thread: [
-            reply("hannah", "4:17 PM", "Please type /off."),
-            reply("nadia", "4:18 PM", "I did. Everything looked so cold.")
+            reply("hannah", "4:17 PM", "Please disable it."),
+            reply("nadia", "4:18 PM", "Already disabled. Everything was bleak.")
           ]
         }),
-        say(NOW, "hannah", "8:31 AM", "Please stop sending me messages about the font. Ask Slackbot. Somehow it has the file."),
-        say(NOW, "priya", "8:34 AM", "Can confirm. I asked Slackbot for the font and it sent me the file immediately.", { reactions: [r("👁️", 7, true)] }),
+        say(NOW, "hannah", "8:31 AM", "Please stop pinging design about the font. Ping Slackbot. Somehow it has the file."),
+        say(NOW, "priya", "8:34 AM", "Can confirm. I pinged Slackbot for the font and it sent the file immediately.", { reactions: [r("👁️", 7, true)] }),
         say(NOW, "tom", "9:20 AM", "Lena can blame the boiler all she wants. The bean thief was the last one to touch that machine. I want a name.", {
           giphyCard: { query: "this is fine coffee", caption: "Artist's impression of the machine at 6:41 AM", svgHtml: COFFEE_GIF },
           reactions: [r("🧌", 16, true), r("☕", 8)]
         }),
         say(NOW, "david", "9:33 AM", "Let's stay focused.", { reactions: [r("🤔", 27, true)] }),
-        say(NOW, "dana", "12:04 PM", "The pizza is in the kitchen and it is hot. Please form a line and not a crowd.", { reactions: [r("🍕", 44, true), r("🏃", 19)] }),
+        say(NOW, "dana", "12:04 PM", "The slices are in the breakroom. Please form a line and not a crowd.", { reactions: [r("🍕", 44, true), r("🏃", 19)] }),
         say(NOW, "tom", "12:06 PM", "The two pineapple slices are still in the box. Nobody has come forward."),
         say(NOW, "samir", "12:09 PM", "I am standing next to the box. I can do this all day.", { reactions: [r("🍍", 21, true)] })
       ]
@@ -540,9 +540,9 @@
       topic: "How the font works. Nobody will say why.", members: 6, unread: 0,
       tabs: [MESSAGES, PINS],
       messages: [
-        say(TUE, "lena", "3:10 PM", "The mystery font does not call a server. I turned the network off and it still set my sentence on fire. There is a neural network inside the font file."),
+        say(TUE, "lena", "3:10 PM", "The mystery font never contacts a server. I disabled the network and it still put a flame on my text. There is a neural network in the font file."),
         say(TUE, "marcus", "3:12 PM", "Inside the woff2?"),
-        say(TUE, "lena", "3:13 PM", "Inside the woff2. It is a recurrent network with 256 states. Each state is a set of glyphs, and each step is a substitution rule in the GSUB table.", { id: "rnn-states", pinned: true, reactions: [r("🤯", 5, true), r("🧠", 3)] }),
+        say(TUE, "lena", "3:13 PM", "Yes, in the woff2. It is a recurrent network with 256 states. Each state maps to glyphs, and each transition is a substitution rule in GSUB.", { id: "rnn-states", pinned: true, reactions: [r("🤯", 5, true), r("🧠", 3)] }),
         say(TUE, "tom", "3:15 PM", "So the font reads the whole sentence before it reacts."),
         say(TUE, "lena", "3:15 PM", "Left to right, one word at a time."),
         say(TUE, "tom", "3:16 PM", "I have coworkers who do not do that.", { reactions: [r("💀", 6, true)] }),
@@ -553,17 +553,17 @@
             reply("marcus", "10:08 AM", "It is a font. The latency is reading."),
             reply("priya", "10:09 AM", "Can it hallucinate?"),
             reply("lena", "10:10 AM", "It put a rocket next to our Q4 budget."),
-            reply("priya", "10:10 AM", "So yes.", { reactions: [r("🚀", 5, true)] })
+            reply("priya", "10:10 AM", "That is a yes.", { reactions: [r("🚀", 5, true)] })
           ]
         }),
         say(YDA, "lena", "2:31 PM", "Compiling the network into OpenType took longer than training it. Packing the weights into lookup tables came out to 300 KB.", { reactions: [r("📐", 4)] }),
         say(YDA, "samir", "2:33 PM", "How do you know how long it took to train?"),
-        say(YDA, "lena", "2:41 PM", "I have to go to a meeting.", { id: "lena-meeting", reactions: [r("🤨", 5, true), r("🏃‍♀️", 3)] }),
+        say(YDA, "lena", "2:41 PM", "I am late for a meeting.", { id: "lena-meeting", reactions: [r("🤨", 5, true), r("🏃‍♀️", 3)] }),
         say(YDA, "marcus", "2:46 PM", "There are three levels. Mild, Medium, and Spicy use the same weights. Spicy just stops being polite about the result."),
         say(YDA, "tom", "2:48 PM", "Who would even use Spicy at work?"),
         say(YDA, "claire", "2:49 PM", "I wonder.", { reactions: [r("👀", 5, true)] }),
         say(YDA, "tom", "2:49 PM", "How long has Claire been in this channel?"),
-        say(NOW, "lena", "9:35 AM", "I tried to explain this to the auditor. She asked where the model is hosted. I said it is hosted in the letters.", { id: "hosted-in-letters", reactions: [r("🔤", 5, true), r("💀", 4)] }),
+        say(NOW, "lena", "9:35 AM", "The auditor's form requires a server region for the neural network. I typed 'the alphabet'.", { id: "hosted-in-letters", reactions: [r("🔤", 5, true), r("💀", 4)] }),
         say(NOW, "samir", "9:44 AM", "If the font goes down, who gets the page?"),
         say(NOW, "lena", "9:45 AM", "If the font goes down, how will you read the page?", { reactions: [r("🧘", 4), r("🤯", 3, true)] })
       ]
@@ -574,29 +574,29 @@
       topic: "Two members. Keep it that way.", members: 3, unread: 0,
       tabs: [MESSAGES, PINS],
       messages: [
-        say(MON, "claire", "6:02 PM", "Off the record. When Tom writes 'sounds good', is Tom happy?"),
+        say(MON, "claire", "6:02 PM", "Not for the minutes. When Tom types 'fine', is Tom actually fine?"),
         say(MON, "david", "6:04 PM", "I have never known."),
-        say(MON, "claire", "6:05 PM", "I turned that Emojipasta thing up to Spicy. For the first time in four years, I understand engineering."),
-        say(MON, "david", "6:07 PM", "I have had it on Spicy since October.", { id: "spicy-since-october", pinned: true, reactions: [r("😳", 1)] }),
+        say(MON, "claire", "6:05 PM", "I set that Emojipasta tool to the maximum. For the first time in four years, I understand engineering."),
+        say(MON, "david", "6:07 PM", "I have had it on Spicy since October.", { id: "spicy-since-october", pinned: true, reactions: [r("😨", 1)] }),
         say(MON, "claire", "6:07 PM", "David."),
         say(MON, "david", "6:09 PM", "Samir wrote 'the rollback is taking longer than expected' and I saw everything I needed to see.", { reactions: [r("💀", 1)] }),
-        say(MON, "claire", "6:10 PM", "Do they know we can see it?"),
+        say(MON, "claire", "6:10 PM", "Do they know that we see it?"),
         say(MON, "david", "6:11 PM", "They think I am reading the words.", { reactions: [r("🤝", 1)] }),
-        say(YDA, "claire", "8:46 AM", "You need to stop taking Tom's beans. Samir pulled the badge log."),
+        say(YDA, "claire", "8:46 AM", "David, stop raiding Tom's beans. Samir pulled the badge log."),
         say(YDA, "david", "8:48 AM", "They are very good beans."),
-        say(YDA, "claire", "8:49 AM", "You are the COO. You can buy beans."),
+        say(YDA, "claire", "8:49 AM", "The COO can buy beans."),
         say(YDA, "david", "8:50 AM", "Not after the 20% cut."),
         say(YDA, "claire", "8:50 AM", "That is fair.", { reactions: [r("🫘", 1)] }),
         say(YDA, "claire", "5:30 PM", "Why do you answer everything with 'Noted. Thanks.'?"),
         say(YDA, "david", "5:33 PM", "In 2021 I wrote three paragraphs. Eleven people updated their resumes."),
         say(YDA, "david", "5:34 PM", "Now the font puts a flame on the end. People feel supported.", { reactions: [r("🔥", 1)] }),
-        say(NOW, "claire", "8:44 AM", "They found the descaling contract. They know it was me."),
+        say(NOW, "claire", "8:44 AM", "They found the descaling contract. They know I am responsible."),
         say(NOW, "david", "8:46 AM", "I pulled the 6:41 shot. It made a noise."),
-        say(NOW, "claire", "8:46 AM", "What kind of noise?"),
+        say(NOW, "claire", "8:46 AM", "What was the noise?"),
         say(NOW, "david", "8:47 AM", "A final one."),
-        say(NOW, "claire", "8:48 AM", "So we did this together."),
-        say(NOW, "david", "8:49 AM", "Noted. Thanks.", { reactions: [r("❤️", 1)] }),
-        say(NOW, "claire", "11:02 AM", "David, why does this channel have three members?", { id: "three-members", reactions: [r("👀", 2, true)] })
+        say(NOW, "claire", "8:48 AM", "Then we both broke it."),
+        say(NOW, "david", "8:49 AM", "Noted. Thanks.", { reactions: [r("🤝", 1)] }),
+        say(NOW, "claire", "11:02 AM", "David, why is a third person in the channel?", { id: "three-members", reactions: [r("👀", 2, true)] })
       ]
     },
     {
@@ -607,12 +607,12 @@
         say(NOW, "samir", "8:02 AM", "Declaring a P0. The 4th-floor espresso machine is down. I am Incident Commander. Dana has comms. Please keep this channel free of speculation and grief.", { id: "coffee-p0", pinned: true, reactions: [r("🚨", 24), r("😭", 31, true)] }),
         say(NOW, "samir", "8:04 AM", "Impact: 100% of espresso and 100% of lattes. The drip coffee on the 2nd floor is up but degraded."),
         say(NOW, "tom", "8:06 AM", "The drip coffee on the 2nd floor has always been degraded.", { reactions: [r("💯", 17, true)] }),
-        say(NOW, "priya", "8:09 AM", "First look: there is no pressure at the group head, and the drip tray is wet. The heater is hot, so it is not power."),
+        say(NOW, "priya", "8:09 AM", "Initial check: there is power, no pressure. The outlet is fine. The machine is broken."),
         say(NOW, "samir", "8:11 AM", "For the timeline: the last good shot was pulled at 6:41 AM."),
         say(NOW, "tom", "8:12 AM", "Pulled by whom?"),
         say(NOW, "samir", "8:12 AM", "The badge log says 'restricted'.", { reactions: [r("🕵️", 20, true)] }),
-        say(NOW, "dana", "8:15 AM", "Company update: we know that some of you are tired. We hear you. We are also tired. The next update is in 30 minutes.", { reactions: [r("🫂", 26)] }),
-        say(NOW, "lena", "8:22 AM", "I opened the back panel. There is a thick white layer on the inside of the boiler. It needs a deep clean. Nobody has touched it since October."),
+        say(NOW, "dana", "8:15 AM", "Status update: we know everyone is tired. We acknowledge it. We are also tired. The next update is in 30 minutes.", { reactions: [r("🫂", 26)] }),
+        say(NOW, "lena", "8:22 AM", "I removed the rear panel. There is more limescale than boiler in there. No maintenance since October."),
         say(NOW, "nadia", "8:25 AM", "Is there a workaround? Customers are coming in at 10 and I promised them cappuccinos."),
         say(NOW, "marcus", "8:26 AM", "We have a failover region. It is the cafe across the street.", { id: "failover-cafe", reactions: [r("🧠", 23), r("🫡", 11)] }),
         say(NOW, "samir", "8:27 AM", "Failover approved. Marcus is routing traffic across the street. The rate limit is two drinks per person."),
@@ -620,21 +620,21 @@
           reactions: [r("🧾", 9)],
           thread: [
             reply("marcus", "8:30 AM", "$7 per request."),
-            reply("claire", "8:30 AM", "Is there a reserved instance?"),
+            reply("claire", "8:30 AM", "Is there a volume discount?"),
             reply("marcus", "8:33 AM", "There is a loyalty card. The tenth request is free."),
             reply("claire", "8:33 AM", "Approved.", { reactions: [r("🎟️", 13, true)] })
           ]
         }),
-        say(NOW, "lena", "8:41 AM", "Root cause found. The boiler was due for descaling on Monday. The contract costs $89 a month. The contract was paused on Monday.", { reactions: [r("😶", 28, true), r("🔍", 7)] }),
+        say(NOW, "lena", "8:41 AM", "Cause found. The boiler was due for descaling on Monday. The contract costs $89 a month. It was paused on Monday.", { reactions: [r("😶", 28, true), r("🔍", 7)] }),
         say(NOW, "tom", "8:42 AM", "Paused by whom?"),
-        say(NOW, "claire", "8:43 AM", "I would like to move this to a thread.", {
+        say(NOW, "claire", "8:43 AM", "Let us continue in a thread.", {
           id: "claire-thread",
           reactions: [r("🍿", 33, true), r("👀", 29)],
           thread: [
             reply("tom", "8:44 AM", "Here is the thread, Claire."),
             reply("claire", "8:45 AM", "The contract was under $5K. The policy was clear."),
             reply("priya", "8:47 AM", "We have spent $340 on lattes since 8:27."),
-            reply("claire", "8:51 AM", "How do I turn the contract back on?"),
+            reply("claire", "8:51 AM", "How can I reactivate the contract?"),
             reply("samir", "8:52 AM", "Added to the timeline. 8:52 AM: finance approves $89.", { reactions: [r("🎉", 22, true)] })
           ]
         }),
@@ -646,7 +646,7 @@
           unfurl: { site: "Linear", title: "NOR-1224: Add the coffee machine to the status page", description: "If it goes down, customers should know why we are like this.", url: "#", accentColor: "#5e6ad2", meta: "Urgent | Assigned to Marcus Bell" },
           reactions: [r("✅", 8)]
         }),
-        say(NOW, "dana", "11:45 AM", "All clear. The espresso machine is back. Thank you for your patience and for keeping this blameless.", { reactions: [r("🎉", 36, true), r("❤️", 19)] }),
+        say(NOW, "dana", "11:45 AM", "All green. The espresso machine is online. Thanks to everyone for waiting and for keeping the incident blameless.", { reactions: [r("🎉", 36, true), r("🙌", 19)] }),
         say(NOW, "david", "11:46 AM", "Noted. Thanks.", { reactions: [r("👀", 15), r("☕", 6)] })
       ]
     },
@@ -657,7 +657,7 @@
       messages: [
         say(TUE, "sentry", "5:04 PM", "Resolved: RetryStormError in checkout-worker. No events in the last 72 hours.", { reactions: [r("🙏", 6, true)] }),
         say(YDA, "sentry", "2:14 AM", "New issue: TypeError on the settings page. 1 user affected: nadia.", { reactions: [r("🙋", 4)] }),
-        say(YDA, "nadia", "9:22 AM", "I was testing how it feels to be a user."),
+        say(YDA, "nadia", "9:22 AM", "I was checking what a customer experiences."),
         say(YDA, "sentry", "2:15 PM", "Regression: TimeoutError in report-export. p95 latency is 31 seconds. Nothing was deployed. It is just getting older.", { reactions: [r("🧓", 7, true)] }),
         say(YDA, "samir", "2:16 PM", "Acknowledged. Same."),
         say(NOW, "sentry", "6:41 AM", "Warning: LowPressureWarning on device coffee-4f. Last reading: 0 bar.", { id: "coffee-sentry", reactions: [r("👀", 9, true)] }),
@@ -711,14 +711,14 @@
       topic: "Product Design Lead", members: 2, unread: 0,
       tabs: [MESSAGES, FILES],
       messages: [
-        say(YDA, "hannah", "1:40 PM", "Be honest with me. Did you install the font?"),
+        say(YDA, "hannah", "1:40 PM", "Direct question. Did you install the font?"),
         say(YDA, "marcus", "1:43 PM", "I did not install the font."),
         say(YDA, "hannah", "1:43 PM", "That was very specific."),
         say(YDA, "marcus", "1:47 PM", "I may have reviewed the pull request."),
         say(YDA, "hannah", "1:47 PM", "It is a font, Marcus. What was there to review?"),
         say(YDA, "marcus", "1:49 PM", "A recurrent neural network."),
-        say(YDA, "hannah", "1:50 PM", "I am going for a walk.", { reactions: [r("🫂", 1, true)] }),
-        say(NOW, "hannah", "10:02 AM", "I measured the spacing. You were right. It is better than ours. If you tell Nadia, I will deny it.", { reactions: [r("🤐", 1, true)] })
+        say(YDA, "hannah", "1:50 PM", "I am out for a walk.", { reactions: [r("🫂", 1, true)] }),
+        say(NOW, "hannah", "10:02 AM", "I measured the spacing. It beats ours. Tell Nadia and I deny everything.", { reactions: [r("🤐", 1, true)] })
       ]
     },
     {
@@ -726,11 +726,11 @@
       topic: "Backend Engineering Lead", members: 2, unread: 0,
       tabs: [MESSAGES, FILES],
       messages: [
-        say(MON, "priya", "9:20 AM", "Does the postmortem need a 'what went well' section?"),
+        say(MON, "priya", "9:20 AM", "Should the postmortem include a 'what went well' section?"),
         say(MON, "marcus", "9:22 AM", "Yes. That is the part where we heal."),
-        say(MON, "priya", "9:31 AM", "I wrote 'the logs were very detailed'."),
+        say(MON, "priya", "9:31 AM", "I wrote 'the logs were extremely detailed'."),
         say(MON, "marcus", "9:32 AM", "Perfect.", { reactions: [r("🥹", 1)] }),
-        say(MON, "priya", "9:34 AM", "Thank you for staying on the call until 1 AM. I owe you a coffee, infrastructure permitting."),
+        say(MON, "priya", "9:34 AM", "Thanks for debugging until Saturday. Buying the next coffee, infrastructure permitting."),
         say(NOW, "priya", "10:52 AM", "The infrastructure permits. Flat white?", { reactions: [r("☕", 1, true)] }),
         say(NOW, "marcus", "10:52 AM", "On my way. Do not push anything while I am in the elevator.")
       ]
@@ -740,12 +740,12 @@
       topic: "VP Finance", members: 2, unread: 1,
       tabs: [MESSAGES, FILES],
       messages: [
-        say(YDA, "claire", "1:15 PM", "Your cloud bill has a line called misc-do-not-delete. It costs $3100 a month. What is it?", { id: "misc-line" }),
+        say(YDA, "claire", "1:15 PM", "The cloud invoice includes a line labeled misc-do-not-delete. It costs $3100 a month. What is it?", { id: "misc-line" }),
         say(YDA, "marcus", "1:22 PM", "We are not sure. The person who named it left in 2019."),
-        say(YDA, "claire", "1:23 PM", "Can I turn it off?"),
+        say(YDA, "claire", "1:23 PM", "Can I disable it?"),
         say(YDA, "marcus", "1:23 PM", "You can turn it off once."),
-        say(YDA, "claire", "1:25 PM", "I will leave it on.", { reactions: [r("🙏", 1, true)] }),
-        say(NOW, "claire", "11:58 AM", "Someone has renamed the incident doc to 'The Claire Outage'. I can see the edit history, Marcus.")
+        say(YDA, "claire", "1:25 PM", "Let it keep running.", { reactions: [r("🙏", 1, true)] }),
+        say(NOW, "claire", "11:58 AM", "Someone has renamed the incident doc to 'The Claire Outage'. The edit history is public, Marcus.")
       ]
     },
     {
@@ -753,13 +753,13 @@
       topic: "Head of People Ops", members: 2, unread: 0,
       tabs: [MESSAGES, FILES],
       messages: [
-        say(YDA, "dana", "3:30 PM", "Hi Marcus! Quick check-in. You have 31 unused vacation days."),
+        say(YDA, "dana", "3:30 PM", "Morning, Marcus. Quick check-in. HR shows 31 remaining vacation days."),
         say(YDA, "marcus", "3:34 PM", "I have been meaning to take some."),
         say(YDA, "dana", "3:34 PM", "I know. It is a legal question now."),
         say(YDA, "marcus", "3:36 PM", "What if I take Friday off?"),
-        say(YDA, "dana", "3:36 PM", "Friday is Christmas. You already have Friday off."),
+        say(YDA, "dana", "3:36 PM", "That is Christmas. Everyone is already out for the day."),
         say(YDA, "marcus", "3:37 PM", "Then I am ahead of schedule.", { reactions: [r("😐", 1)] }),
-        say(NOW, "dana", "10:05 AM", "I have booked you off for all of next week. Leave your laptop with me. We take rest seriously.", { reactions: [r("🥲", 1, true)] })
+        say(NOW, "dana", "10:05 AM", "I booked next week as vacation. Drop the laptop at my desk. Rest is mandatory.", { reactions: [r("🥲", 1, true)] })
       ]
     },
     {
@@ -767,15 +767,15 @@
       topic: "Senior Product Manager", members: 2, unread: 0,
       tabs: [MESSAGES, FILES],
       messages: [
-        say(YDA, "nadia", "10:40 AM", "Hi! Quick question."),
+        say(YDA, "nadia", "10:40 AM", "Morning. Quick question."),
         say(YDA, "marcus", "11:02 AM", "Hi. What is the question?"),
         say(YDA, "nadia", "11:03 AM", "How hard would it be to rebuild search?"),
         say(YDA, "marcus", "11:04 AM", "Very hard."),
-        say(YDA, "nadia", "11:04 AM", "What about a small version?"),
+        say(YDA, "nadia", "11:04 AM", "What about a tiny version?"),
         say(YDA, "marcus", "11:05 AM", "The small version is the one we have."),
         say(YDA, "nadia", "11:06 AM", "Got it. I told the customer Thursday."),
         say(YDA, "marcus", "11:06 AM", "Which Thursday?"),
-        say(NOW, "nadia", "9:20 AM", "Good news! They do not know which Thursday either.", { reactions: [r("🫠", 1, true)] })
+        say(NOW, "nadia", "9:20 AM", "Great news. They are not sure which Thursday either.", { reactions: [r("🫠", 1, true)] })
       ]
     },
     {
@@ -817,15 +817,15 @@
       topic: "Lead Auditor at AuditGrid", members: 2, unread: 0,
       tabs: [MESSAGES, FILES],
       messages: [
-        say(YDA, "elena", "10:12 AM", "Hello Marcus. Evidence item 14 is a screenshot of your team chat. Can you confirm if the flame is part of the security control?"),
+        say(YDA, "elena", "10:12 AM", "Morning, Marcus. Evidence item 14 is a team chat screenshot. Please confirm whether the flame is a security control."),
         say(YDA, "marcus", "10:20 AM", "The flame is part of the font."),
         say(YDA, "elena", "10:21 AM", "Is the font in scope?"),
         say(YDA, "marcus", "10:21 AM", "I hope not."),
-        say(YDA, "elena", "10:24 AM", "What does the font have access to?"),
+        say(YDA, "elena", "10:24 AM", "What can the font read?"),
         say(YDA, "marcus", "10:26 AM", "The letters."),
-        say(YDA, "elena", "10:26 AM", "All of the letters?"),
+        say(YDA, "elena", "10:26 AM", "All 26?"),
         say(YDA, "marcus", "10:31 AM", "Yes. All of the letters.", { reactions: [r("📝", 1)] }),
-        say(NOW, "elena", "9:15 AM", "Thank you. I have recorded the font as a vendor. Please have it complete the security questionnaire by January 8.", { id: "font-vendor", reactions: [r("🫠", 1, true)] })
+        say(NOW, "elena", "9:15 AM", "Understood. I have recorded the font as a vendor. It must complete the security questionnaire by January 8.", { id: "font-vendor", reactions: [r("🫠", 1, true)] })
       ]
     },
     {
@@ -891,7 +891,7 @@
     { id: "act-5", kind: "thread", actorId: "david", channelId: "eng-standup", messageId: "standup-noted", preview: "Noted. Thanks.", time: "9:24 AM", unread: false },
     { id: "act-6", kind: "dm", actorId: "elena", channelId: "dm-elena", messageId: "font-vendor", preview: "I have recorded the font as a vendor.", time: "9:15 AM", unread: false },
     { id: "act-7", kind: "reaction", actorId: "samir", channelId: "inc-2026-12-24-coffee-machine-p0", messageId: "failover-cafe", preview: "We have a failover region. It is the cafe across the street.", emoji: "🫡", time: "8:27 AM", unread: false },
-    { id: "act-8", kind: "thread", actorId: "claire", channelId: "prod-deploys", messageId: "postmortem", preview: "Page 4 lists the cost as one demo. What is the dollar value of a demo?", time: "Monday", unread: false },
+    { id: "act-8", kind: "thread", actorId: "claire", channelId: "prod-deploys", messageId: "postmortem", preview: "Page 4 records the cost as one demo. What is that in dollars?", time: "Monday", unread: false },
     { id: "act-9", kind: "reaction", actorId: "priya", channelId: "prod-deploys", messageId: "freeze-starts", preview: "The deploy freeze starts now and ends January 4.", emoji: "🧊", time: "Monday", unread: false }
   ];
 

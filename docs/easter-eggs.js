@@ -31,28 +31,28 @@
       },
       hannah: {
         font: [
-          'Sending both font files now. Use woff2 for web and ttf to install. I did not approve this.',
+          'Sending both font files now: woff2 for web, ttf to install. I never approved it.',
           'Font files are ready below. Built on Inter, ruined by 86 emoji glyphs.'
         ],
         repo: [
-          'The GitHub link is below. Font files, training code, compiler, weights, all of it.',
-          'I left the GitHub repo here so you can see what someone did to Inter.'
+          'The GitHub repo is below. Font files, training code, compiler, weights, everything.',
+          'I posted the GitHub repo here. See what someone put into Inter.'
         ],
         how: [
-          'Someone took Inter and hid 86 emoji glyphs in the GSUB table. Copy the text and it stays plain ASCII. My job is fine. Files and repo are right here.'
+          'Someone modified Inter and hid 86 emoji glyphs in the GSUB rules. Copy the text and it remains plain ASCII. My job is fine. Files and GitHub repo are right here.'
         ]
       },
       priya: {
         font: [
           'Both font files are attached: the 296 KB woff2 is for web, and the 513 KB ttf is to install.',
-          'I put the font files right here. Nobody knows who built them, which feels on brand.'
+          'I put the font files right here. Nobody knows where they came from, which is on brand.'
         ],
         repo: [
-          'Sharing the GitHub link here. It includes the font files, compiler, training code, and weights.',
+          'Posting the GitHub repo here. It includes the font files, compiler, training code, and weights.',
           'The GitHub repo is attached. The compiler is cleaner than half the services we maintain.'
         ],
         how: [
-          'It handles 4,200 words through 302 GSUB lookups, and the text shaper runs it with no JavaScript. Nobody filed a ticket for any of it. Both the files and GitHub link are below.'
+          'It reads 4,200 words with 302 GSUB rules, and the text shaper runs it with no JavaScript. Nobody created a ticket for it. Both the files and GitHub repo are below.'
         ]
       },
       claire: {
@@ -62,36 +62,36 @@
         ],
         repo: [
           'The GitHub repo is here. It contains the font files, training code, compiler, and weights.',
-          'GitHub link is attached. Do not bill time spent reading it to a client code.'
+          'GitHub repo is attached. Never log time spent reading it to a client code.'
         ],
         how: [
-          'For audit purposes, the font runs with no JavaScript and leaves copied text as plain ASCII. There is no vendor to pay, which helps. The download and repo link are attached.'
+          'For audit records, the font runs with no JavaScript and keeps copied text as plain ASCII. There is no vendor to pay, which saves budget. The files and GitHub repo are attached.'
         ]
       },
       dana: {
         font: [
-          'The font files are ready for you: woff2 for web use and ttf to install on company devices.',
-          'Both font files are posted here. Please remember that Slack is a shared space.'
+          'The font files are ready here: woff2 for web and ttf to install on office devices.',
+          'Both font files are posted here. Please keep in mind that Slack is a common space.'
         ],
         repo: [
-          'Here is the GitHub link with the font files, compiler, training code, and weights.',
-          'I shared the GitHub repo here for your review. Please keep follow-up questions brief.'
+          'Here is the GitHub repo with the font files, compiler, training code, and weights.',
+          'I posted the GitHub repo here for review. Please keep additional questions brief.'
         ],
         how: [
-          'It is built on Inter and runs with no JavaScript, so copied text stays plain ASCII. People Ops considers this a neutral tool. The files and repo are ready for you.'
+          'It is built on Inter and runs with no JavaScript, and copied text remains plain ASCII. HR regards it as a neutral tool. The files and GitHub repo are ready here.'
         ]
       },
       nadia: {
         font: [
-          'Grab the font files right here: woff2 for web, ttf to install. Maybe skip Spicy on calls.',
-          'Left both font files here. Test them before you share your screen with a customer.'
+          'Grab the font files right here: woff2 for web, ttf to install. Probably skip the top setting during customer demos.',
+          'Both font files are right here. Check them before presenting to a customer.'
         ],
         repo: [
-          'The GitHub link is posted here with the compiler, training code, weights, and font files.',
-          'Dropped the GitHub repo here. Tell me if anything in the weights looks risky for demos.'
+          'The GitHub repo is posted here with the compiler, training code, weights, and font files.',
+          'Dropped the GitHub repo here. Flag whatever in the weights is risky for demos.'
         ],
         how: [
-          'It reads 4,200 words and draws 86 emoji glyphs in the browser, while copied text stays plain ASCII. That last part saved a customer email. Left the files and repo right here.'
+          'It reads 4,200 words and draws 86 emoji glyphs in the browser, while copied text remains plain ASCII. That detail saved a customer email. The files and GitHub repo are right here.'
         ]
       },
       samir: {
@@ -113,11 +113,11 @@
           'I dropped the font files here. Whoever built them knew what they were doing.'
         ],
         repo: [
-          'GitHub link is right here. Font files, compiler, training code, and weights are all inside.',
-          'Put the GitHub repo here. The compiler is worth reading. I have to go to a meeting.'
+          'GitHub repo is right here. Font files, compiler, training code, and weights are all included.',
+          'The GitHub repo is here. The compiler is worth reading. I am late for a meeting.'
         ],
         how: [
-          'Whoever wrote it compiled a 256-state network into 302 GSUB lookups, so the text shaper runs it with no JavaScript. Theoretically. The files and GitHub link are below.'
+          'Its author compiled a 256-state network into 302 GSUB rules, letting the text shaper run it with no JavaScript. Allegedly. The files and GitHub repo are below.'
         ]
       },
       slackbot: {
@@ -203,26 +203,26 @@
         },
         {
           user: 'lena',
-          text: 'I passed someone leaving the 4th-floor kitchen at 6:40 AM in a very nice coat. I decided not to make eye contact.'
+          text: 'I spotted someone by the espresso machine at 6:40 AM in an expensive blazer. I kept quiet.'
         },
         {
           user: 'priya',
-          text: 'Not to accuse anyone, Marcus, but your mug is always by the 4th-floor machine and nobody has seen you buy beans.'
+          text: 'No accusations, Marcus, but your mug is constantly by the upstairs machine and nobody has seen a receipt for beans.'
         },
         {
           user: 'claire',
-          text: 'People Ops reminds us the kitchen is built on trust. I would drop the bean search and return to actual work.'
+          text: 'HR notes that the breakroom runs on the honor system. I would drop the bean search and focus on actual priorities.'
         }
       ]
     },
     parrot: [
-      'Please stop summoning that bird. I spent six weeks on our color palette and it is undoing all of it.',
-      'Every time that parrot appears in Slack, I lose a little more belief in visual hierarchy.'
+      'Please stop summoning that parrot. I spent six weeks on our color palette and it is undoing everything.',
+      'Every time that parrot shows up in Slack, I lose a little more faith in visual hierarchy.'
     ],
     eggplant: [
-      'Hi Marcus! I just put a quick fifteen-minute sync on your calendar. Nothing to prepare.',
-      'A friendly note from People Ops: I have added a small bookmark to your file. Have a great rest of your day!',
-      'Hi Marcus, just checking in to make sure you still have the link to the employee handbook. Let me know!'
+      'Put 15 minutes on your calendar. Nothing to prepare.',
+      'Noted. I added a small note to your file.',
+      'Review the employee handbook. Stay focused.'
     ],
     notedReply: 'That is my line.',
     party: 'Party mode is on. Every message now looks thrilled, regardless of how anyone actually feels.',
@@ -1049,9 +1049,10 @@
       run: argueAgainst('prod')
     },
     {
+      interruptsDirectMessages: true,
       matches: function (t) { return /\beggplants?\b|\ud83c\udf46/.test(t); },
       run: function () {
-        return { addUserReactions: ['\ud83d\udc40'], botReplies: [buildReply(1600, 'dana', pickNext('eggplant', COPY.eggplant))] };
+        return { addUserReactions: ['\ud83d\udc40'], botReplies: [buildReply(1600, 'david', pickNext('eggplant', COPY.eggplant))] };
       }
     },
     {
@@ -1097,7 +1098,7 @@
     if (!egg) return null;
     var result = egg.run();
     if (isDirectMessage(ctx.channelId)) {
-      result.botReplies = result.botReplies.filter(function (r) { return r.user === ctx.responderId || r.user === 'dana'; });
+      result.botReplies = result.botReplies.filter(function (r) { return egg.interruptsDirectMessages || r.user === ctx.responderId; });
       result.alsoRunLlm = result.botReplies.length === 0;
     }
     return result;
