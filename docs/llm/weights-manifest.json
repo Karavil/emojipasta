@@ -1,16 +1,16 @@
 {
+  "name": "Northstar-Qwen2.5-16L-QAT-v2-Q4_0-Q8Emb",
   "format": "NSLM-v1",
-  "model": "Northstar-Qwen2.5-9L-Distilled-Q4_0-Q8Emb",
-  "baseModel": "Qwen/Qwen2.5-0.5B-Instruct (Apache-2.0, depth-pruned 24L->9L + KL-distilled, vocab trimmed 151936->12288)",
-  "params": 145220000,
-  "layers": 9,
+  "quant": "Q4_0_Q8Emb_QAT",
+  "params": 249609088,
+  "totalBytes": 146075200,
+  "vocabSize": 12288,
   "hiddenSize": 896,
   "intermediateSize": 4864,
+  "numLayers": 16,
   "numHeads": 14,
   "numKvHeads": 2,
-  "vocabSize": 12288,
-  "quantization": "Q4_0 weights + Q8_0 tied embeddings",
-  "totalBytes": 87286848,
+  "maxSeq": 512,
   "shards": [
     {
       "file": "weights.shard-00.bin",
@@ -26,7 +26,19 @@
     },
     {
       "file": "weights.shard-03.bin",
-      "bytes": 18080832
+      "bytes": 23068672
+    },
+    {
+      "file": "weights.shard-04.bin",
+      "bytes": 23068672
+    },
+    {
+      "file": "weights.shard-05.bin",
+      "bytes": 23068672
+    },
+    {
+      "file": "weights.shard-06.bin",
+      "bytes": 7663168
     }
   ]
 }

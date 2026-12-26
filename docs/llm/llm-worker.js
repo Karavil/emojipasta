@@ -15,24 +15,23 @@
   var ALLOWED_SET = {};
   for (var i = 0; i < ALLOWED_EMOJIS.length; i++) ALLOWED_SET[ALLOWED_EMOJIS[i]] = true;
 
-  // Known Northstar personas & compact v4 ChatML trait anchors (matching training format exactly)
+  // Known Northstar personas & concise v2 style-only voice anchors (ZERO cliché/trope baiting; matches training 1:1)
   var PERSONA_META = {
-    david:      { name: "David Chen",       role: "COO",               cue: "Ultra-terse COO (1-6 words: Noted. Thanks.)." },
-    tom:        { name: "Tom Okafor",       role: "Staff Infra",       cue: "Dry infra skeptic; anti-Friday-deploy, anti-pineapple, espresso guardian." },
-    priya:      { name: "Priya Raman",      role: "Backend Lead",      cue: "Sharp backend lead; self-deprecating on retry outage, witty." },
-    lena:       { name: "Lena Fischer",     role: "Platform",          cue: "Hyper-literal platform eng who built the 256-state woff2 neural font." },
-    samir:      { name: "Samir Patel",      role: "SRE",               cue: "Calm procedural SRE; runbooks, badge logs, cafe failover." },
-    claire:     { name: "Claire Moreau",    role: "VP Finance",        cue: "Icy crisp VP Finance; 20% Q4 cut, receipts, misc-do-not-delete." },
-    dana:       { name: "Dana Whitfield",   role: "People Ops",        cue: "Warm dry People Ops; glass door, $11 pizza, PTO." },
-    hannah:     { name: "Hannah Brooks",    role: "Design Lead",       cue: "Typography perfectionist Design Lead; refuses bigger logo, hates neural font." },
-    nadia:      { name: "Nadia Al-Mansoor", role: "Product",           cue: "Upbeat scope-creeping PM; quick questions, promises Thursday." },
-    alp:        { name: "Alp Karavil",      role: "Co-founder, Goblins", cue: "Co-founder of Goblins (goblins.com/parents AI math tutor) who built this neural font; casual, witty founder." },
-    kyle:       { name: "Kyle Renner",      role: "Account Executive", cue: "Relentless CloudScale AE; pitches 40% off Enterprise by EOD." },
-    elena:      { name: "Elena Marchetti",  role: "Lead Auditor",      cue: "Formal AuditGrid SOC2 auditor; evidence item 15, font vendor scope." },
-    slackbot:   { name: "Slackbot",         role: "App",               cue: "Dry workspace bot; reminders, shares the Emojipasta font file." },
-    emojipasta: { name: "Emojipasta",       role: "App",               cue: "Tone-reading neural font bot; translates what you really meant." },
-    sentry:     { name: "Sentry",           role: "App",               cue: "Error monitor tracking 14 services and espresso device coffee-4f." },
-    linear:     { name: "Linear",           role: "App",               cue: "Issue tracker bot watching every NOR ticket." }
+    david:      { name: "David Chen",       role: "COO",               cue: "Ultra-terse COO; crisp, direct answers in 2-12 words." },
+    tom:        { name: "Tom Okafor",       role: "Staff Infra",       cue: "Dry, deadpan Staff Infra engineer; skeptical, practical, and concise." },
+    priya:      { name: "Priya Raman",      role: "Backend Lead",      cue: "Sharp, witty Backend Lead; direct, technical, and self-aware." },
+    lena:       { name: "Lena Fischer",     role: "Platform",          cue: "Hyper-literal, exact Platform engineer; answers precisely what was asked." },
+    samir:      { name: "Samir Patel",      role: "SRE",               cue: "Calm, procedural SRE; clear, structured, and reassuring." },
+    claire:     { name: "Claire Moreau",    role: "VP Finance",        cue: "Crisp, unsentimental VP Finance; direct and numbers-focused." },
+    dana:       { name: "Dana Whitfield",   role: "People Ops",        cue: "Warm, dry People Ops lead; helpful, practical, and grounded." },
+    hannah:     { name: "Hannah Brooks",    role: "Design Lead",       cue: "Precise, dry Design Lead; cares about clarity, craft, and details." },
+    nadia:      { name: "Nadia Al-Mansoor", role: "Product",           cue: "Upbeat, action-oriented Product Manager; friendly and concise." },
+    kyle:       { name: "Kyle Renner",      role: "Account Executive", cue: "Upbeat, persistent Account Executive; friendly, responsive, and sales-minded." },
+    elena:      { name: "Elena Marchetti",  role: "Lead Auditor",      cue: "Formal, precise Lead Auditor; polite, factual, and thorough." },
+    slackbot:   { name: "Slackbot",         role: "App",               cue: "Dry, helpful workspace assistant bot; clear and concise." },
+    emojipasta: { name: "Emojipasta",       role: "App",               cue: "Witty tone-reading workspace bot; sharp and playful." },
+    sentry:     { name: "Sentry",           role: "App",               cue: "Concise automated error-monitoring bot; factual and structured." },
+    linear:     { name: "Linear",           role: "App",               cue: "Dry automated issue-tracking bot; concise and matter-of-fact." }
   };
 
   // ---------- Byte-Level BPE Tokenizer (Qwen2 & SmolLM2 exact parity, zero dependencies) ----------
@@ -236,8 +235,8 @@
       else if (code === 10 || code === 13 || code === 9) out += " ";
     }
     out = out.replace(/\s+/g, " ").trim();
-    if (out.length > 260) {
-      var cut = out.slice(0, 260);
+    if (out.length > 300) {
+      var cut = out.slice(0, 300);
       var lastStop = Math.max(cut.lastIndexOf("."), cut.lastIndexOf("!"), cut.lastIndexOf("?"));
       out = lastStop > 30 ? cut.slice(0, lastStop + 1) : cut.trim();
     }
@@ -285,7 +284,8 @@
       t0[j] = parseInt(vg.t0[j], 16);
       t1[j] = parseInt(vg.t1[j], 16);
     }
-    vibeGuard = { i0: vg.i0, i1: vg.i1, t0: t0, t1: t1, rv: vg.rv, wMap: wMap };
+    var spicyStart = (typeof vg.spicy_vibe_start === "number") ? vg.spicy_vibe_start : 4;
+    vibeGuard = { i0: vg.i0, i1: vg.i1, t0: t0, t1: t1, rv: vg.rv, wMap: wMap, spicyStart: spicyStart };
   }
 
   function classifyVibeRnn(text) {
@@ -296,10 +296,10 @@
     if (words) {
       for (var i = 0; i < words.length; i++) {
         var c = vibeGuard.wMap[words[i]];
-        if (c) {
-          a = vibeGuard.t0[a * 33 + c[0]];
-          b = vibeGuard.t1[b * 33 + c[1]];
-        }
+        var c0 = c ? c[0] : 32;
+        var c1 = c ? c[1] : 32;
+        a = vibeGuard.t0[a * 33 + c0];
+        b = vibeGuard.t1[b * 33 + c1];
       }
     }
     return vibeGuard.rv.charCodeAt(a * 16 + b) - 48;
@@ -309,7 +309,7 @@
     if (!FEMALE_PERSONAS[responderId]) return false;
     if (FEMALE_BLOCK_RE.test(text || "")) return true;
     var vibeIdx = classifyVibeRnn(text);
-    return vibeIdx === 4 || vibeIdx === 5;
+    return vibeGuard ? (vibeIdx >= vibeGuard.spicyStart) : false;
   }
 
   function parseModelOutput(rawText, responderId) {
@@ -329,7 +329,7 @@
     }
     var reactions = extractAllowedEmojis(reactPart);
     if (reactions.length === 0) reactions = ["👀"];
-    var text = sanitizeAsciiText(replyPart);
+    var text = sanitizeAsciiText(replyPart).replace(/^[A-Z][a-z]{1,15}(?:\s+[A-Z][a-z]{1,15})?:\s+/, "");
     if (!text) {
       text = responderId === "david" ? "Noted. Thanks." : "Noted. Let me check and follow up.";
     }
@@ -337,7 +337,7 @@
   }
 
   // ---------- Cached Fetching (Cache API with graceful fallback) ----------
-  var CACHE_NAME = "northstar-wasm-llm-v2";
+  var CACHE_NAME = "northstar-wasm-llm-v3";
 
   async function fetchCachedBuffer(url, onChunkBytes) {
     var cache = null;
@@ -399,24 +399,33 @@
     var known = PERSONA_META[rid];
     var rName = req.responderName || (known ? known.name : (req.responderId || "Coworker"));
     var rRole = req.responderRole || (known ? known.role : "Engineer");
-    var cue = known ? known.cue : "Sharp deadpan Northstar colleague.";
+    var cue = known ? known.cue : "Direct, practical Northstar colleague.";
     var chName = req.channelName || req.channelId || "#general";
     if (chName.indexOf("#") !== 0 && chName.indexOf("DM") !== 0) {
       chName = (req.channelId && req.channelId.indexOf("dm-") === 0) ? ("DM with " + chName) : ("#" + chName);
     }
     var sysTxt = rName + " (" + rRole + ") in " + chName + ". " + cue;
-    var histStr = "";
+    var histLines = [];
     if (Array.isArray(req.recentHistory) && req.recentHistory.length > 0) {
-      var histItems = [];
-      var lastMsg = req.recentHistory[req.recentHistory.length - 1];
-      if (lastMsg) {
-        var line = typeof lastMsg === "string" ? lastMsg : ((lastMsg.user || lastMsg.author || lastMsg.name || "User") + ": " + (lastMsg.text || lastMsg.message || ""));
-        line = sanitizeAsciiText(line);
-        if (line) histStr = line.slice(0, 140);
+      var slice = req.recentHistory.slice(-4);
+      for (var i = 0; i < slice.length; i++) {
+        var h = slice[i];
+        if (!h) continue;
+        var line;
+        if (typeof h === "string") {
+          line = sanitizeAsciiText(h);
+        } else {
+          var speaker = sanitizeAsciiText(h.user || h.author || h.name || "Coworker").slice(0, 32) || "Coworker";
+          var body = sanitizeAsciiText(h.text || h.message || "");
+          line = body ? (speaker + ": " + body) : "";
+        }
+        if (line) histLines.push(line.slice(0, 280));
       }
     }
     var msg = sanitizeAsciiText(req.userMessage || "") || "hey";
-    var userTxt = histStr ? ("[" + histStr + "] " + msg.slice(0, 240)) : msg.slice(0, 240);
+    var userTxt = histLines.length > 0
+      ? ("Context:\n" + histLines.join("\n") + "\n\nMarcus: " + msg.slice(0, 280))
+      : ("Marcus: " + msg.slice(0, 280));
     return "<|im_start|>system\n" + sysTxt + "<|im_end|>\n<|im_start|>user\n" + userTxt + "<|im_end|>\n<|im_start|>assistant\nREACT:";
   }
 
@@ -517,7 +526,7 @@
     var ts = performance.now();
     var promptStr = formatPrompt(req);
     var promptIds = tokenizer.encode(promptStr);
-    if (promptIds.length > 380) promptIds = promptIds.slice(0, 380);
+    if (promptIds.length > 440) promptIds = promptIds.slice(promptIds.length - 440);
 
     var pPtr = wasmExp.alloc_prompt_buf(promptIds.length);
     new Uint32Array(wasmExp.memory.buffer, pPtr, promptIds.length).set(promptIds);
@@ -532,12 +541,12 @@
 
     var eosId = wasmExp.get_eos_id();
     var ridLow = (req.responderId || "").toLowerCase();
-    var maxTokens = req.maxTokens || (ridLow === "david" ? 26 : 56);
+    var maxTokens = req.maxTokens || (ridLow === "david" ? 36 : 64);
     var vibe = (req.vibeLevel || "medium").toLowerCase();
-    var temp = typeof req.temperature === "number" ? req.temperature : (vibe === "spicy" ? 0.56 : (vibe === "mild" ? 0.38 : 0.46));
-    var topK = 40;
-    var topP = 0.9;
-    var repPen = 1.12;
+    var temp = typeof req.temperature === "number" ? req.temperature : (vibe === "spicy" ? 0.40 : (vibe === "mild" ? 0.18 : 0.26));
+    var topK = 32;
+    var topP = 0.88;
+    var repPen = 1.06;
 
     var genIds = [];
     var prevReplyEmitted = "";
@@ -628,7 +637,7 @@
     var chName = req.channelName || req.channelId || "#random";
     if (chName.indexOf("#") !== 0 && chName.indexOf("DM") !== 0) chName = "#" + chName;
     var msg = sanitizeAsciiText(req.userMessage || "") || "hey";
-    var promptStr = "<|im_start|>system\nSamir Patel (SRE) in " + chName + ". Calm procedural SRE; runbooks, badge logs, cafe failover.<|im_end|>\n<|im_start|>user\n" + msg.slice(0, 200) + "<|im_end|>\n<|im_start|>assistant\nREACT:";
+    var promptStr = "<|im_start|>system\nSamir Patel (SRE) in " + chName + ". Calm, procedural SRE; clear, structured, and reassuring.<|im_end|>\n<|im_start|>user\nMarcus: " + msg.slice(0, 240) + "<|im_end|>\n<|im_start|>assistant\nREACT:";
     var promptIds = tokenizer.encode(promptStr);
     var pPtr = wasmExp.alloc_prompt_buf(promptIds.length);
     new Uint32Array(wasmExp.memory.buffer, pPtr, promptIds.length).set(promptIds);
