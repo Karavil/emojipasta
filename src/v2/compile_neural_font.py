@@ -13,7 +13,7 @@ import uharfbuzz as hb
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 
-ALP_BANNED_SEXUAL = frozenset({
+BANNED_SEXUAL_EMOJIS = frozenset({
     "sweat_drops", "biting_lip", "lips", "kiss_heart", "kiss_mark",
     "eggplant", "peach", "drool", "hot", "tongue", "tongue_wink",
     "bed", "chains", "devil_smile", "devil_imp", "smirk", "wink",
@@ -116,33 +116,96 @@ def _make_sbix_bbox_glyph(xmin, ymin, xmax, ymax):
     g.recalcBounds(None)
     return g
 
-def validate_spec_bans(spec):
-    c2e = spec["concept_to_emojis"]
-    vend = spec["vibe_end_emojis"]
-    vbeat = spec["vibe_beat_emojis"]
+def _get_palettes(spec):
     n_vibes = int(spec.get("n_vibes", 8))
     spicy_start = int(spec.get("spicy_vibe_start", 6))
+    auto = spec["automaton"]
+    rv = auto["readout_vibe"]
+    SA, SB = len(rv), len(rv[0])
+
+    if "readout_end" in auto and "end_palettes" in spec:
+        readout_end = auto["readout_end"]
+        end_palettes = spec["end_palettes"]
+        end_vibe_of = spec.get("end_palette_vibe")
+        if end_vibe_of is None:
+            # Infer vibe for each end palette from readout_vibe
+            end_vibe_of = [0] * len(end_palettes)
+            for i in range(SA):
+                for j in range(SB):
+                    end_vibe_of[readout_end[i][j]] = rv[i][j]
+    else:
+        vend_raw = spec["vibe_end_emojis"]
+        end_palettes = [vend_raw[str(v)] if str(v) in vend_raw else vend_raw[v] for v in range(n_vibes)]
+        readout_end = rv
+        end_vibe_of = list(range(n_vibes))
+
+    if "readout_beat" in auto and "beat_palettes" in spec:
+        readout_beat = auto["readout_beat"]
+        beat_palettes = spec["beat_palettes"]
+        beat_vibe_of = spec.get("beat_palette_vibe")
+        if beat_vibe_of is None:
+            beat_vibe_of = [0] * len(beat_palettes)
+            for i in range(SA):
+                for j in range(SB):
+                    beat_vibe_of[readout_beat[i][j]] = rv[i][j]
+    else:
+        vbeat_raw = spec["vibe_beat_emojis"]
+        beat_palettes = [vbeat_raw[str(v)] if str(v) in vbeat_raw else vbeat_raw[v] for v in range(n_vibes)]
+        readout_beat = rv
+        beat_vibe_of = list(range(n_vibes))
+
+    return readout_end, end_palettes, end_vibe_of, readout_beat, beat_palettes, beat_vibe_of, n_vibes, spicy_start
+
+def validate_spec_bans(spec):
+    c2e = spec["concept_to_emojis"]
+    readout_end, end_palettes, end_vibe_of, readout_beat, beat_palettes, beat_vibe_of, n_vibes, spicy_start = _get_palettes(spec)
+    rv = spec["automaton"]["readout_vibe"]
+    SA, SB = len(rv), len(rv[0])
+
     for c, d in c2e.items():
-        for tier in ("mild", "medium", "spicy_ns"):
-            bad = [e for e in d[tier] if e in ALP_BANNED_SEXUAL]
+        for tier in ("mild", "medium", "spicy_ns", "spicy_lite_ns"):
+            if tier not in d:
+                continue
+            bad = [e for e in d[tier] if e in BANNED_SEXUAL_EMOJIS]
             assert not bad, f"STRUCTURAL BAN VIOLATION: {bad} in concept {c} tier {tier}"
-    for v in range(n_vibes):
-        tup = vend[str(v)] if str(v) in vend else vend[v]
+
+    # Verify every cell maps to a palette whose vibe agrees with spicy boundary
+    for i in range(SA):
+        for j in range(SB):
+            v = rv[i][j]
+            pe = readout_end[i][j]
+            pb = readout_beat[i][j]
+            if v < spicy_start:
+                for idx in (0, 1, 2, 3):
+                    bad_e = [e for e in end_palettes[pe][idx] if e in BANNED_SEXUAL_EMOJIS]
+                    assert not bad_e, f"STRUCTURAL BAN VIOLATION: {bad_e} in non-spicy end_palette[{pe}][{idx}] at cell ({i},{j}) v={v}"
+                    bad_b = [e for e in beat_palettes[pb][idx] if e in BANNED_SEXUAL_EMOJIS]
+                    assert not bad_b, f"STRUCTURAL BAN VIOLATION: {bad_b} in non-spicy beat_palette[{pb}][{idx}] at cell ({i},{j}) v={v}"
+
+    for p_idx, tup in enumerate(end_palettes):
         for idx, name in ((0, "mild"), (1, "medium")):
-            bad = [e for e in tup[idx] if e in ALP_BANNED_SEXUAL]
-            assert not bad, f"STRUCTURAL BAN VIOLATION: {bad} in vibe_end[{v}] {name}"
-        if v < spicy_start:
+            bad = [e for e in tup[idx] if e in BANNED_SEXUAL_EMOJIS]
+            assert not bad, f"STRUCTURAL BAN VIOLATION: {bad} in end_palettes[{p_idx}] {name}"
+        if end_vibe_of[p_idx] < spicy_start:
             for idx in (2, 3):
-                bad = [e for e in tup[idx] if e in ALP_BANNED_SEXUAL]
-                assert not bad, f"STRUCTURAL BAN VIOLATION: {bad} in non-spicy vibe_end[{v}][{idx}]"
-        btup = vbeat[str(v)] if str(v) in vbeat else vbeat[v]
+                bad = [e for e in tup[idx] if e in BANNED_SEXUAL_EMOJIS]
+                assert not bad, f"STRUCTURAL BAN VIOLATION: {bad} in non-spicy end_palettes[{p_idx}][{idx}]"
+
+    for p_idx, btup in enumerate(beat_palettes):
         for idx, name in ((0, "mild"), (1, "medium")):
-            bad = [e for e in btup[idx] if e in ALP_BANNED_SEXUAL]
-            assert not bad, f"STRUCTURAL BAN VIOLATION: {bad} in vibe_beat[{v}] {name}"
-        if v < spicy_start:
+            bad = [e for e in btup[idx] if e in BANNED_SEXUAL_EMOJIS]
+            assert not bad, f"STRUCTURAL BAN VIOLATION: {bad} in beat_palettes[{p_idx}] {name}"
+        if beat_vibe_of[p_idx] < spicy_start:
             for idx in (2, 3):
-                bad = [e for e in btup[idx] if e in ALP_BANNED_SEXUAL]
-                assert not bad, f"STRUCTURAL BAN VIOLATION: {bad} in non-spicy vibe_beat[{v}][{idx}]"
+                bad = [e for e in btup[idx] if e in BANNED_SEXUAL_EMOJIS]
+                assert not bad, f"STRUCTURAL BAN VIOLATION: {bad} in non-spicy beat_palettes[{p_idx}][{idx}]"
+
+    # Also validate short-reply override palette if present
+    if "short_end_palette" in spec:
+        st = spec["short_end_palette"]
+        for idx in (0, 1, 2, 3):
+            bad = [e for e in st[idx] if e in BANNED_SEXUAL_EMOJIS]
+            assert not bad, f"STRUCTURAL BAN VIOLATION: {bad} in short_end_palette[{idx}]"
 
 def compile_font(spec_path, base_inter_path, emoji_dir, out_dir, verify_sentences=None):
     t0 = time.time()
@@ -153,15 +216,15 @@ def compile_font(spec_path, base_inter_path, emoji_dir, out_dir, verify_sentence
     auto = spec["automaton"]
     lex = spec["lexicon"]
     c2e = spec["concept_to_emojis"]
-    vend_raw = spec["vibe_end_emojis"]
-    vbeat_raw = spec["vibe_beat_emojis"]
-    n_vibes = int(spec.get("n_vibes", 8))
-    spicy_start = int(spec.get("spicy_vibe_start", 6))
     drama_vibes = set(spec.get("drama_vibes", [2, 3, 4]))
     glue_words = set(spec.get("glue_words", []))
+    cooldown_on_medium = bool(spec.get("cooldown_on_medium", False))
 
-    vend = {v: (vend_raw[str(v)] if str(v) in vend_raw else vend_raw[v]) for v in range(n_vibes)}
-    vbeat = {v: (vbeat_raw[str(v)] if str(v) in vbeat_raw else vbeat_raw[v]) for v in range(n_vibes)}
+    readout_end, end_palettes, end_vibe_of, readout_beat, beat_palettes, beat_vibe_of, n_vibes, spicy_start = _get_palettes(spec)
+    n_end_pal = len(end_palettes)
+    n_beat_pal = len(beat_palettes)
+    default_end_idx = int(spec.get("default_end_idx", 0))
+    default_beat_idx = int(spec.get("default_beat_idx", 0))
 
     w_codes = auto["w_codes"]
     chA, chB = auto["chains"][0], auto["chains"][1]
@@ -200,8 +263,11 @@ def compile_font(spec_path, base_inter_path, emoji_dir, out_dir, verify_sentence
     for d in c2e.values():
         for lst in d.values():
             used_set.update(lst)
-    for tup in list(vend.values()) + list(vbeat.values()):
+    for tup in end_palettes + beat_palettes:
         for lst in tup:
+            used_set.update(lst)
+    if "short_end_palette" in spec:
+        for lst in spec["short_end_palette"]:
             used_set.update(lst)
     USED_EMOJIS = sorted(used_set)
     for e in USED_EMOJIS:
@@ -253,9 +319,9 @@ def compile_font(spec_path, base_inter_path, emoji_dir, out_dir, verify_sentence
                 sc_glyphs.append(f"sc.t{t}.{mode}.{c}")
 
     end_trig = "end.trig"
-    end_v = [f"end.v{v}" for v in range(n_vibes)]
+    end_v = [f"end.p{k:02d}" for k in range(n_end_pal)]
     beat_trig = "beat.trig"
-    beat_v = [f"beat.v{v}" for v in range(n_vibes)]
+    beat_v = [f"beat.p{k:02d}" for k in range(n_beat_pal)]
     m_null = "m.null"
     em_sp, em_gap = "em.sp", "em.gap"
     em_glyphs = [f"em.{e}" for e in USED_EMOJIS]
@@ -454,20 +520,25 @@ def compile_font(spec_path, base_inter_path, emoji_dir, out_dir, verify_sentence
     ]
     lookups[4] = _lookup(6, l4_subs, extension=True)
 
+    # Joint cell signature: (vibe_mode, end_palette_idx, beat_palette_idx)
+    # Row/col deduplication merges identical rows/cols while preserving exact cell -> (vibe, end_pal, beat_pal)!
+    def cell_sig(i, j):
+        return (rv[i][j], readout_end[i][j], readout_beat[i][j])
+
     row_key, col_key = {}, {}
-    row_cls = [row_key.setdefault(tuple(rv[i]), len(row_key)) for i in range(SA)]
-    col_cls = [col_key.setdefault(tuple(rv[i][j] for i in range(SA)), len(col_key)) for j in range(SB)]
+    row_cls = [row_key.setdefault(tuple(cell_sig(i, j) for j in range(SB)), len(row_key)) for i in range(SA)]
+    col_cls = [col_key.setdefault(tuple(cell_sig(i, j) for i in range(SA)), len(col_key)) for j in range(SB)]
     rep_r = {c: i for i, c in reversed(list(enumerate(row_cls)))}
     rep_c = {c: j for j, c in reversed(list(enumerate(col_cls)))}
     n_rc, n_cc = len(row_key), len(col_key)
-    cells = {(rc, cc): rv[rep_r[rc]][rep_c[cc]] for rc in range(n_rc) for cc in range(n_cc)}
+    cells = {(rc, cc): cell_sig(rep_r[rc], rep_c[cc]) for rc in range(n_rc) for cc in range(n_cc)}
     bt_ro = {hB_g[j]: col_cls[j] + 1 for j in range(SB)}
     bt_ro.update({hA_g[i]: n_cc + 1 + row_cls[i] for i in range(SA)})
 
     in_sl = {g: 1 for g in slot_tuples}
     in_sl[slot_glue] = 2
     sl_rules = []
-    for (rc, cc), v in sorted(cells.items()):
+    for (rc, cc), (v, _ep, _bp) in sorted(cells.items()):
         if v >= spicy_start:
             sl_rules.append(_class_rule([cc + 1, n_cc + 1 + rc], [], [_record(0, aux_sl_to_spicy)]))
         elif v in drama_vibes:
@@ -475,26 +546,27 @@ def compile_font(spec_path, base_inter_path, emoji_dir, out_dir, verify_sentence
     sl_rules.append(_class_rule([], [], [_record(0, aux_sl_to_base)]))
 
     glue_rules = [
-        _class_rule([cc + 1, n_cc + 1 + rc], [], [_record(0, aux_glue_to_beat[v])])
-        for (rc, cc), v in sorted(cells.items())
+        _class_rule([cc + 1, n_cc + 1 + rc], [], [_record(0, aux_glue_to_beat[bp])])
+        for (rc, cc), (_v, _ep, bp) in sorted(cells.items())
     ]
-    glue_rules.append(_class_rule([], [], [_record(0, aux_glue_to_beat[0])]))
+    glue_rules.append(_class_rule([], [], [_record(0, aux_glue_to_beat[default_beat_idx])]))
     sub_5a = _class_subtable(glyph_map, slot_tuples + [slot_glue], bt_ro, in_sl, {}, {1: sl_rules, 2: glue_rules}, 3)
 
     in_eb = {end_trig: 1, beat_trig: 2}
     end_rules = [
-        _class_rule([0, cc + 1, n_cc + 1 + rc], [], [_record(0, aux_set_end[v])])
-        for (rc, cc), v in sorted(cells.items())
+        _class_rule([0, cc + 1, n_cc + 1 + rc], [], [_record(0, aux_set_end[ep])])
+        for (rc, cc), (_v, ep, _bp) in sorted(cells.items())
     ]
-    end_rules.append(_class_rule([], [], [_record(0, aux_set_end[0])]))
+    end_rules.append(_class_rule([], [], [_record(0, aux_set_end[default_end_idx])]))
     beat_rules = [
-        _class_rule([0, cc + 1, n_cc + 1 + rc], [], [_record(0, aux_set_beat[v])])
-        for (rc, cc), v in sorted(cells.items())
+        _class_rule([0, cc + 1, n_cc + 1 + rc], [], [_record(0, aux_set_beat[bp])])
+        for (rc, cc), (_v, _ep, bp) in sorted(cells.items())
     ]
-    beat_rules.append(_class_rule([], [], [_record(0, aux_set_beat[0])]))
+    beat_rules.append(_class_rule([], [], [_record(0, aux_set_beat[default_beat_idx])]))
     sub_5b = _class_subtable(glyph_map, [end_trig, beat_trig], bt_ro, in_eb, {}, {1: end_rules, 2: beat_rules}, 3)
     lookups[5] = _lookup(6, [sub_5a, sub_5b], flag=IGNORE_BASE, extension=True)
 
+    # Lookup 6: 1-word cooldown (ONLY enabled on Mild ss01, and optionally Medium calt; NEVER on Spicy ss02/ss03!)
     bt_cd6, in_cd6 = {}, {}
     for g in sc_glyphs:
         if g.startswith("sc.t0."):
@@ -524,9 +596,8 @@ def compile_font(spec_path, base_inter_path, emoji_dir, out_dir, verify_sentence
         m = {}
         if mode == "off":
             for g in sc_glyphs: m[g] = [m_null]
-            for v in range(n_vibes):
-                m[f"end.v{v}"] = [m_null]
-                m[f"beat.v{v}"] = [m_null]
+            for k in range(n_end_pal): m[f"end.p{k:02d}"] = [m_null]
+            for k in range(n_beat_pal): m[f"beat.p{k:02d}"] = [m_null]
         elif mode == "mild":
             for c in CONCEPTS:
                 seq = em_seq(c2e[c]["mild"])
@@ -536,9 +607,8 @@ def compile_font(spec_path, base_inter_path, emoji_dir, out_dir, verify_sentence
                 m[f"sc.t1.s.{c}"] = [m_null]
                 m[f"sc.t2.i.{c}"] = [m_null]
                 m[f"sc.t2.s.{c}"] = [m_null]
-            for v in range(n_vibes):
-                m[f"end.v{v}"] = em_seq(vend[v][0])
-                m[f"beat.v{v}"] = em_seq(vbeat[v][0])
+            for k in range(n_end_pal): m[f"end.p{k:02d}"] = em_seq(end_palettes[k][0])
+            for k in range(n_beat_pal): m[f"beat.p{k:02d}"] = em_seq(beat_palettes[k][0])
         elif mode == "medium":
             for c in CONCEPTS:
                 seq = em_seq(c2e[c]["medium"])
@@ -548,19 +618,19 @@ def compile_font(spec_path, base_inter_path, emoji_dir, out_dir, verify_sentence
                 m[f"sc.t1.s.{c}"] = seq
                 m[f"sc.t2.i.{c}"] = [m_null]
                 m[f"sc.t2.s.{c}"] = [m_null]
-            for v in range(n_vibes):
-                m[f"end.v{v}"] = em_seq(vend[v][1])
-                m[f"beat.v{v}"] = em_seq(vbeat[v][1])
+            for k in range(n_end_pal): m[f"end.p{k:02d}"] = em_seq(end_palettes[k][1])
+            for k in range(n_beat_pal): m[f"beat.p{k:02d}"] = em_seq(beat_palettes[k][1])
         elif mode == "spicy_ss02":
             for c in CONCEPTS:
-                seq_i = em_seq(c2e[c]["spicy_ns"])
-                seq_s = em_seq(c2e[c]["spicy_sp"])
+                ns_list = c2e[c].get("spicy_lite_ns", c2e[c]["spicy_ns"][:2])
+                sp_list = c2e[c].get("spicy_lite_sp", c2e[c]["spicy_sp"][:2])
+                seq_i = em_seq(ns_list)
+                seq_s = em_seq(sp_list)
                 for t in (0, 1, 2):
                     m[f"sc.t{t}.i.{c}"] = seq_i
                     m[f"sc.t{t}.s.{c}"] = seq_s
-            for v in range(n_vibes):
-                m[f"end.v{v}"] = em_seq(vend[v][2])
-                m[f"beat.v{v}"] = em_seq(vbeat[v][2])
+            for k in range(n_end_pal): m[f"end.p{k:02d}"] = em_seq(end_palettes[k][2])
+            for k in range(n_beat_pal): m[f"beat.p{k:02d}"] = em_seq(beat_palettes[k][2])
         elif mode == "spicy_ss03":
             for c in CONCEPTS:
                 seq_i = em_seq(c2e[c]["spicy_ns"])
@@ -568,9 +638,8 @@ def compile_font(spec_path, base_inter_path, emoji_dir, out_dir, verify_sentence
                 for t in (0, 1, 2):
                     m[f"sc.t{t}.i.{c}"] = seq_i
                     m[f"sc.t{t}.s.{c}"] = seq_s
-            for v in range(n_vibes):
-                m[f"end.v{v}"] = em_seq(vend[v][3])
-                m[f"beat.v{v}"] = em_seq(vbeat[v][3])
+            for k in range(n_end_pal): m[f"end.p{k:02d}"] = em_seq(end_palettes[k][3])
+            for k in range(n_beat_pal): m[f"beat.p{k:02d}"] = em_seq(beat_palettes[k][3])
         return _lookup(2, [otl.buildMultipleSubstSubtable(m)])
 
     lookups[7]  = make_expand("off")
@@ -607,12 +676,24 @@ def compile_font(spec_path, base_inter_path, emoji_dir, out_dir, verify_sentence
         fr.Feature.LookupCount = len(idxs)
         return fr
 
-    CORE = [0, 1, 2, 3, 4, 5, 6]
+    # v6 CRITICAL: Lookup 6 (word cooldown) is REMOVED from CORE!
+    # - ss01 (Mild): runs CORE_BASE + [6, 8, 12] (clean cooldown)
+    # - calt (Medium): runs CORE_BASE + ([6] if cooldown_on_medium else []) + [11, 12]
+    # - ss02 (Spicy-lite): runs CORE_BASE + [9, 12] (NO word cooldown!)
+    # - ss03 (Spicy OG): runs CORE_BASE + [10, 12] (NO word cooldown!)
+    # - ss04 (Off): [7] (100% clean Inter text)
+    # Note: HarfBuzz applies active lookups in LookupListIndex order!
+    # Since calt is default-on when ss01/ss02/ss03 is also enabled, if calt included lookup 6,
+    # enabling (calt=1, ss03=1) would STILL run lookup 6!
+    # Therefore, lookup 6 MUST NOT be in calt if we want (calt=1, ss03=1) to have NO cooldown!
+    # And for ss01 (calt=1, ss01=1), lookup 6 IS in ss01 so Mild gets cooldown while Medium/Spicy do NOT!
+    CORE_BASE = [0, 1, 2, 3, 4, 5]
+    calt_lks = CORE_BASE + ([6] if cooldown_on_medium else []) + [11, 12]
     feats = [
-        mkf("calt", CORE + [11, 12]),
-        mkf("ss01", CORE + [8, 12]),
-        mkf("ss02", CORE + [9, 12]),
-        mkf("ss03", CORE + [10, 12]),
+        mkf("calt", calt_lks),
+        mkf("ss01", CORE_BASE + [6, 8, 12]),
+        mkf("ss02", CORE_BASE + [9, 12]),
+        mkf("ss03", CORE_BASE + [10, 12]),
         mkf("ss04", [7]),
     ]
     fl = ot.FeatureList()
@@ -648,7 +729,7 @@ def compile_font(spec_path, base_inter_path, emoji_dir, out_dir, verify_sentence
         elif rec.nameID == 6:
             rec.string = ps_name.encode(rec.getEncoding())
         elif rec.nameID == 3:
-            rec.string = f"3.000;NEURAL-RL;{ps_name}".encode(rec.getEncoding())
+            rec.string = f"6.000;NEURAL-RL-V6;{ps_name}".encode(rec.getEncoding())
 
     os.makedirs(out_dir, exist_ok=True)
     ttf_path = os.path.join(out_dir, "EmojipastaNeuralSans.ttf")
@@ -660,7 +741,7 @@ def compile_font(spec_path, base_inter_path, emoji_dir, out_dir, verify_sentence
     dt = time.time() - t0
     ttf_kb = os.path.getsize(ttf_path) / 1024
     woff2_kb = os.path.getsize(woff2_path) / 1024
-    print(f"Compiled v3 Neural Sans in {dt:.1f}s -> TTF={ttf_kb:.1f} KB, WOFF2={woff2_kb:.1f} KB, glyphs={len(order)}, lookups={len(lookups)}, emojis={len(USED_EMOJIS)}", flush=True)
+    print(f"Compiled v6 Neural Sans in {dt:.1f}s -> TTF={ttf_kb:.1f} KB, WOFF2={woff2_kb:.1f} KB, glyphs={len(order)}, lookups={len(lookups)}, emojis={len(USED_EMOJIS)}, end_pals={n_end_pal}, beat_pals={n_beat_pal}", flush=True)
 
     parity = None
     if verify_sentences:
@@ -705,7 +786,6 @@ def compile_font(spec_path, base_inter_path, emoji_dir, out_dir, verify_sentence
                         if i_t + 2 < n_t and text[i_t + 1] == " " and ("a" <= text[i_t + 2] <= "z"):
                             i_t += 1
                             continue
-                    # Sentence boundary end.trig resets L2/L3 recurrence cleanly for next sentence!
                     sA, sB = chA["init"], chB["init"]
                     i_t += 1
                 else:
@@ -731,7 +811,7 @@ def compile_font(spec_path, base_inter_path, emoji_dir, out_dir, verify_sentence
 if __name__ == "__main__":
     spec_p = sys.argv[1] if len(sys.argv) > 1 else os.path.join(SCRIPT_DIR, "vibe_rnn_final_spec.json")
     out_d = sys.argv[2] if len(sys.argv) > 2 else os.path.join(SCRIPT_DIR, "dist")
-    repo_d = sys.argv[3] if len(sys.argv) > 3 else os.path.expanduser("~/.capy/work/emojipasta-font-rl/repo")
+    repo_d = sys.argv[3] if len(sys.argv) > 3 else "/home/user/mounts/org/handoffs/emojipasta-font-rl/repo"
     eval_p = sys.argv[4] if len(sys.argv) > 4 else None
     vsents = [x["text"] for x in json.load(open(eval_p))] if eval_p and os.path.exists(eval_p) else None
     compile_font(

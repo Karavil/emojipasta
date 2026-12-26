@@ -1,6 +1,6 @@
 @font-face {
   font-family: "EmojipastaNeuralSans";
-  src: url("./EmojipastaNeuralSans.woff2") format("woff2"), url("./EmojipastaNeuralSans.ttf") format("truetype");
+  src: url("./EmojipastaNeuralSans.woff2?v=6") format("woff2"), url("./EmojipastaNeuralSans.ttf?v=6") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: block;
