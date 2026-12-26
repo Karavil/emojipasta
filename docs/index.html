@@ -32,7 +32,7 @@
 </head>
 <body>
 <div id="slack-root">
-<div id="slack-app" data-level="medium" data-palette="graphite" data-mobile-drawer="closed">
+<div id="slack-app" data-level="mild" data-palette="graphite" data-mobile-drawer="closed">
 
   <header id="topbar">
     <div class="topbar-side topbar-left">
@@ -42,6 +42,12 @@
     </div>
     <button id="top-search-trigger" type="button" aria-haspopup="dialog"><i data-icon="search"></i><span>Search Northstar Systems</span></button>
     <div class="topbar-side topbar-right">
+      <div id="topbar-vibe-pills" role="group" aria-label="Emoji level">
+        <button type="button" data-vibe="off" aria-pressed="false">Off</button>
+        <button type="button" data-vibe="mild" aria-pressed="true">Mild</button>
+        <button type="button" data-vibe="medium" aria-pressed="false">Medium</button>
+        <button type="button" data-vibe="spicy" aria-pressed="false">Spicy</button>
+      </div>
       <button id="btn-help" class="top-btn" type="button" aria-label="Help"><i data-icon="help"></i></button>
     </div>
   </header>
@@ -166,8 +172,8 @@
             <div class="composer-end">
               <div id="composer-vibe-pills" role="group" aria-label="Emoji level">
                 <button type="button" data-vibe="off" aria-pressed="false">Off</button>
-                <button type="button" data-vibe="mild" aria-pressed="false">Mild</button>
-                <button type="button" data-vibe="medium" aria-pressed="true">Medium</button>
+                <button type="button" data-vibe="mild" aria-pressed="true">Mild</button>
+                <button type="button" data-vibe="medium" aria-pressed="false">Medium</button>
                 <button type="button" data-vibe="spicy" aria-pressed="false">Spicy</button>
               </div>
               <div class="send-split" data-ready="false">

@@ -355,7 +355,7 @@
             reply("tom", "9:41 AM", "He dropped the Thanks.", { reactions: [r("😱", 10, true)] })
           ]
         }),
-        say(NOW, "dana", "9:45 AM", "The office closes at 3 today. Please actually leave. The heat turns off at 4.", { reactions: [r("🎄", 13, true), r("🥶", 9)] })
+        say(NOW, "dana", "9:45 AM", "The building locks at 3 today. Go home on schedule. HVAC shuts down at 4.", { reactions: [r("🎄", 13, true), r("🥶", 9)] })
       ]
     },
     {

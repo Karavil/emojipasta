@@ -155,7 +155,7 @@
       || world.channels.find((channel) => !channel.isHidden);
     const route = { view: 'channel', channelId: first ? first.id : null, tabId: 'messages' };
     return {
-      level: 'medium',
+      level: 'mild',
       route: route,
       history: [route],
       historyIndex: 0,
@@ -2820,13 +2820,22 @@
   function openChannelMenu(anchor) {
     const channel = getCurrentChannel();
     if (!channel) return;
+    const levelLabels = { off: 'Off', mild: 'Mild', medium: 'Medium', spicy: 'Spicy' };
     openMenu(anchor, [
       { label: channel.section === 'favorites' ? 'Remove from favorites' : 'Add to favorites', icon: 'star', run: () => toggleFavorite(channel) },
       { label: channel.muted ? 'Unmute' : 'Mute', icon: 'bellOff', run: () => { channel.muted = !channel.muted; renderSidebar(); renderRail(); } },
       { label: 'Search in conversation', icon: 'search', kbd: modKey + 'F', run: () => toggleSearch(true) },
       { label: 'Add a note', icon: 'canvas', run: addNote }
-    ].concat(isDirect(channel) ? [{ label: 'View profile', icon: 'members', run: () => openProfile(getPartnerId(channel), $('chan-header-title')) }]
-      : [{ label: 'View members', icon: 'members', run: () => openMembers($('chan-header-meta')) }]));
+    ].concat(
+      isDirect(channel) ? [{ label: 'View profile', icon: 'members', run: () => openProfile(getPartnerId(channel), $('chan-header-title')) }]
+        : [{ label: 'View members', icon: 'members', run: () => openMembers($('chan-header-meta')) }],
+      [null],
+      ['off', 'mild', 'medium', 'spicy'].map((level) => ({
+        label: 'Emojipasta: ' + levelLabels[level],
+        icon: state.level === level ? 'check' : 'sparkles',
+        run: () => { setLevel(level); playSfx('pop'); }
+      }))
+    ));
   }
 
   function openMembers(anchor) {
