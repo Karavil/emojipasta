@@ -4,7 +4,7 @@ A discrete-state recurrent neural network compiled directly into a **296 KB Open
 
 ## Live Interactive Slack Clone
 
-Try **Emojipasta Neural Sans** live in a full Slack clone (with `Off | Mild | Medium | Spicy` switcher, shimmer animation, live message sending, reactions, threads, and a Plain ASCII byte inspector) at **https://karavil.github.io/emojipasta/** (or open the RNN State X-Ray at **https://karavil.github.io/emojipasta/xray.html**).
+Try **Emojipasta Neural Sans** live in a full Slack clone (with Mild / Medium / Spicy switcher, live in-browser Rust WASM coworker LLM, reactions, threads, and easter eggs) at **https://emojipasta.alpkv.com**.
 
 ## Highlights
 
