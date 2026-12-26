@@ -56,6 +56,12 @@
       'Love the psychological safety in this channel today.',
       'Sending good vibes and a calendar invite for the retro.'
     ],
+    alp: [
+      'Haha glad the neural font is behaving in Slack. Try flipping it to Spicy.',
+      'If you know any families looking for a real math tutor, send them goblins.com/parents.',
+      'Zero JavaScript in that font by the way, pure OpenType GSUB lookup tables.',
+      'Tell Hannah I stand by the kerning.'
+    ],
     slackbot: [
       'Ask anyone here for the font or github repo if you want the files.',
       'Try typing /spicy or /giphy prod to test the workspace.',

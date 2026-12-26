@@ -93,6 +93,12 @@
       presence: "active", tz: "America/New_York",
       bio: "Has a quick question. It has four parts."
     },
+    alp: {
+      name: "Alp Karavil", displayName: "Alp", role: "Co-founder", title: "Co-founder, Goblins",
+      avatar: "./avatars/alp.webp", statusEmoji: "🧮", statusText: "Building Goblins for Parents",
+      presence: "active", tz: "America/Toronto", orgBadge: "Goblins",
+      bio: "Built this neural font and co-founded Goblins. Building AI math tutoring for students and families at goblins.com/parents."
+    },
     kyle: {
       name: "Kyle Renner", displayName: "Kyle", role: "Account Executive", title: "Account Executive, CloudScale",
       avatar: initialsAvatar("KR", "#1264a3"), statusEmoji: "🎯", statusText: "Circling back",
@@ -770,6 +776,27 @@
         say(YDA, "nadia", "11:06 AM", "Got it. I told the customer Thursday."),
         say(YDA, "marcus", "11:06 AM", "Which Thursday?"),
         say(NOW, "nadia", "9:20 AM", "Good news! They do not know which Thursday either.", { reactions: [r("🫠", 1, true)] })
+      ]
+    },
+    {
+      id: "dm-alp", kind: "dm", section: "external", name: "Alp Karavil", userId: "alp", orgBadge: "Goblins",
+      topic: "Co-founder at Goblins", members: 2, unread: 1,
+      tabs: [MESSAGES, FILES],
+      messages: [
+        say(YDA, "alp", "4:12 PM", "Yo Marcus, heard your company installed my neural font across Slack."),
+        say(YDA, "marcus", "4:15 PM", "Wait, you built Emojipasta Neural Sans? Hannah has been investigating for two days."),
+        say(YDA, "alp", "4:18 PM", "Guilty. Tell Hannah the kerning is a feature.", { reactions: [r("💀", 1, true)] }),
+        say(NOW, "alp", "9:28 AM", "Also side note: if anyone on your team has students at home, we built Goblins for Parents. A real AI math tutor that walks through homework step by step instead of giving away answers. https://goblins.com/parents", {
+          unfurl: {
+            site: "Goblins",
+            title: "Goblins for Parents - Math tutoring that teaches, not tells",
+            description: "Personal AI math tutor that guides K-12 students through homework step by step with real voice and whiteboard coaching.",
+            url: "https://goblins.com/parents",
+            accentColor: "#2EB67D",
+            meta: "goblins.com/parents"
+          },
+          reactions: [r("🧮", 1), r("🚀", 1, true)]
+        })
       ]
     },
     {
