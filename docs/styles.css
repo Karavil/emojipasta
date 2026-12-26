@@ -881,3 +881,213 @@ i[data-icon] svg { width: 100%; height: 100%; }
 @media (prefers-reduced-motion: reduce) {
   #slack-app *, #slack-app *::before, #slack-app *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* ============================================================================
+ * Adaptive Device Theme (All Light in Light Mode, All Dark in Dark Mode)
+ * ============================================================================ */
+
+@media (prefers-color-scheme: light) {
+  html, body { background: #EDEEF0; }
+  #slack-app,
+  #slack-app[data-palette="graphite"] {
+    --frame: #EDEEF0;
+    --rail: #E8E9EC;
+    --sidebar: #F6F6F7;
+    --search: rgba(29, 28, 29, .08);
+    --side-line: rgba(29, 28, 29, .10);
+    --side-text: #454447;
+    --side-strong: #1D1C1D;
+    --side-hover: rgba(29, 28, 29, .06);
+    --side-active: #1D1C1D;
+    --badge: #D93448;
+    --badge-quiet: #76757A;
+  }
+
+  #topbar { color: var(--ink); }
+  #slack-app .top-btn { color: var(--ink-2); }
+  #slack-app .top-btn:hover:not(:disabled) { background: rgba(29, 28, 29, .08); }
+  #slack-app .top-btn:disabled { color: rgba(29, 28, 29, .28); }
+  #slack-app #top-search-trigger {
+    background: rgba(29, 28, 29, .08);
+    color: var(--ink-2);
+  }
+  #slack-app #top-search-trigger:hover { background: rgba(29, 28, 29, .12); color: var(--ink); }
+
+  #topbar-vibe-pills {
+    background: rgba(29, 28, 29, .08);
+    box-shadow: inset 0 0 0 1px rgba(29, 28, 29, .08);
+  }
+  #slack-app #topbar-vibe-pills button { color: var(--ink-3); }
+  #slack-app #topbar-vibe-pills button:hover { color: var(--ink); }
+  #slack-app #topbar-vibe-pills button[aria-pressed="true"] {
+    background: #FFFFFF;
+    color: var(--ink);
+    box-shadow: 0 0 0 1px rgba(29, 28, 29, .10), 0 1px 2px rgba(0, 0, 0, .08);
+  }
+
+  #rail { color: var(--ink); }
+  .rail-btn:hover .rail-tile { background: rgba(29, 28, 29, .08); }
+  .rail-btn[aria-current="page"] .rail-tile { background: rgba(29, 28, 29, .14); color: var(--ink); }
+  #slack-app .rail-round { background: rgba(29, 28, 29, .09); color: var(--ink); }
+  #slack-app .rail-round:hover { background: rgba(29, 28, 29, .15); }
+  .rail-badge { box-shadow: 0 0 0 2px var(--rail); }
+
+  #sidebar { border-color: var(--side-line); }
+  #slack-app #ws-header-btn { color: var(--ink); }
+  #slack-app .side-btn { color: var(--ink-2); }
+  #slack-app #sidebar-find-btn {
+    border: 1px solid rgba(29, 28, 29, .16);
+    background: #FFFFFF;
+    color: var(--ink-3);
+  }
+  #slack-app #sidebar-find-btn:hover { background: #FFFFFF; border-color: rgba(29, 28, 29, .28); color: var(--ink); }
+  #sidebar-find-btn i { color: var(--ink-3); }
+  #slack-app .section-head:hover { color: var(--ink); }
+  .chan-org { color: var(--ink-3); }
+  .chan-add .chan-glyph { background: rgba(29, 28, 29, .08); color: var(--ink-2); }
+  #slack-app .chan-row[aria-current="page"] {
+    background: #1264A3;
+    color: #FFFFFF;
+    --main-bg: #1264A3;
+  }
+  #slack-app .chan-row[aria-current="page"] .chan-org { color: rgba(255, 255, 255, .78); }
+  #canvas-frame { box-shadow: 0 0 0 1px rgba(29, 28, 29, .08); }
+
+  @media (max-width: 820px) {
+    html, body, #slack-app { background: #FFFFFF; }
+    #nav-shell { background: var(--rail); }
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  html, body { background: #1A1D21; }
+  #slack-app,
+  #slack-app[data-palette="graphite"] {
+    --frame: #111214;
+    --rail: #191B1F;
+    --sidebar: #1D2024;
+    --search: #2D3136;
+    --side-line: rgba(255, 255, 255, .10);
+    --side-text: #BCBEC2;
+    --side-strong: #F4F5F7;
+    --side-hover: rgba(255, 255, 255, .07);
+    --side-active: #1164A3;
+    --badge: #F57829;
+    --badge-quiet: #5B5E64;
+
+    --ink: #D1D2D3;
+    --ink-2: #B0B2B6;
+    --ink-3: #8E9196;
+    --line: #2F3237;
+    --line-soft: #272A2E;
+    --wash: #222529;
+    --hover: rgba(255, 255, 255, .07);
+    --link: #58B4F2;
+    --green: #007A5A;
+    --online: #2BAC76;
+    --main-bg: #1A1D21;
+    --raise: 0 0 0 1px rgba(255, 255, 255, .12), 0 8px 24px rgba(0, 0, 0, .55);
+    --lift: 0 0 0 1px rgba(255, 255, 255, .14), 0 18px 48px rgba(0, 0, 0, .7);
+  }
+
+  #slack-app .chan-row[aria-current="page"] {
+    background: #1164A3;
+    color: #FFFFFF;
+    --main-bg: #1164A3;
+  }
+  #slack-app .chan-row[aria-current="page"] .chan-org { color: rgba(255, 255, 255, .78); }
+
+  #canvas-frame, #thread-pane { background: #1A1D21; color: var(--ink); }
+  .facepile img, .facepile > i { box-shadow: 0 0 0 2px #1A1D21; }
+  .tag-vip { background: #3A3D42; color: #FFFFFF; }
+  .tag-app { background: #2D3035; color: var(--ink-2); }
+  #slack-app kbd { background: #2D3035; color: var(--ink-2); }
+
+  #chan-inline-search {
+    background: #222529;
+    box-shadow: 0 0 0 1px #383B40, 0 4px 12px rgba(0, 0, 0, .4);
+  }
+
+  #slack-app .mention { background: rgba(29, 155, 209, .18); color: #6CC4FF; }
+  #slack-app .mention:hover { background: rgba(29, 155, 209, .28); }
+  #slack-app .mention[data-self="true"] { background: rgba(232, 165, 0, .24); color: #F7D469; }
+  .msg code { border-color: #383B40; background: #222529; color: #F27292; }
+  .msg-code { border-color: #383B40; background: #222529; color: #D1D2D3; }
+  .msg-quote::before { background: #4A4D52; }
+  .msg mark { background: rgba(232, 165, 0, .32); color: #FFFFFF; }
+  .msg mark[aria-current="true"] { background: rgba(255, 201, 74, .55); }
+  .msg[data-pinned="true"] { background: rgba(232, 165, 0, .09); }
+  .msg[data-saved="true"] { background: rgba(29, 155, 209, .10); }
+  .msg-toolbar { background: #222529; box-shadow: 0 0 0 1px #383B40, 0 4px 12px rgba(0, 0, 0, .45); }
+
+  #slack-app .day-divider button {
+    background: #1A1D21;
+    color: var(--ink);
+    box-shadow: 0 0 0 1px #383B40, 0 1px 3px rgba(0, 0, 0, .35);
+  }
+  .new-divider span { background: #1A1D21; color: #F26B8A; }
+
+  .file-card, .unfurl { background: #222529; border-color: #35383E; }
+  .file-card:hover { border-color: #4D5158; box-shadow: 0 2px 6px rgba(0, 0, 0, .35); }
+  .file-icon[data-kind="fig"] { background: #3B3E44; }
+  .unfurl::before { background: var(--accent, #4A4D52); }
+
+  #slack-app .reaction { background: #26292E; color: var(--ink); }
+  #slack-app .reaction:hover { background: #2E3238; box-shadow: inset 0 0 0 1px #5A5E66; }
+  #slack-app .reaction[aria-pressed="true"] {
+    background: rgba(29, 155, 209, .22);
+    box-shadow: inset 0 0 0 1px #58B4F2;
+    color: #8CD3FF;
+  }
+  #slack-app .thread-bar:hover { border-color: #383B40; background: #222529; }
+
+  .composer { border-color: #43464C; background: #222529; }
+  .composer:focus-within { border-color: #6B6F76; box-shadow: 0 1px 4px rgba(0, 0, 0, .35); }
+  .format-bar { background: #222529; border-bottom-color: #2F3237; }
+  #slack-app .format-bar button:hover { background: rgba(255, 255, 255, .10); color: #FFFFFF; }
+  .bar-rule { background: #383B40; }
+  #slack-app .composer-input::placeholder { color: #8A8D93; }
+  #slack-app .comp-plus { background: #2F3238; }
+  #slack-app .comp-plus:hover { background: #3B3F46; }
+  #composer-vibe-pills { background: #2C2F35; }
+  #slack-app #composer-vibe-pills button { color: #9A9DA3; }
+  #slack-app #composer-vibe-pills button:hover { color: #FFFFFF; }
+  #slack-app #composer-vibe-pills button[aria-pressed="true"] {
+    background: #1A1D21;
+    color: #FFFFFF;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, .12), 0 1px 2px rgba(0, 0, 0, .35);
+  }
+  .send-split { color: #6E7177; }
+  .suggest { background: #222529; box-shadow: var(--raise); }
+
+  .popover, .switcher { background: #222529; color: var(--ink); }
+  #emoji-tabs { background: #1C1F23; }
+  .emoji-field { background: #1A1D21; border-color: #3D4046; }
+  #slack-app .emoji-cells button:hover { background: rgba(29, 155, 209, .22); }
+  #slack-app .btn { border-color: #45484E; color: var(--ink); }
+  #slack-app .btn:hover { background: #2C2F35; }
+  #slack-app .menu-item[data-tone="danger"] { color: #F26B8A; }
+  .canvas-doc blockquote { border-left-color: #4A4D52; }
+  .toast { background: #2C3036; color: #FFFFFF; box-shadow: var(--raise); }
+
+  /* App-controller injected views in dark mode */
+  #slack-app .ac-org, #slack-app .ac-done, #slack-app .ac-lede { color: var(--ink-3); }
+  #slack-app .ac-channel-lead { background: #2C2F35; color: var(--ink-2); }
+  #slack-app .ac-row > .head-btn { background: #1A1D21; }
+  #slack-app .ac-kbd { border-color: #383B40; background: #222529; color: var(--ink-2); }
+  #slack-app .ac-field { border-color: #43464C; color: var(--ink-3); }
+  #slack-app .ac-field input { color: var(--ink); }
+  #slack-app .ac-card { border-color: #35383E; }
+  #slack-app .ac-card-head { color: var(--ink); }
+  #slack-app .ac-card-link, .canvas-doc code[data-action] { color: var(--link); }
+
+  @media (max-width: 820px) {
+    html, body, #slack-app { background: #1A1D21; }
+    .modal-layer { background: #1A1D21; }
+    #composer-vibe-pills::before { background: #2C2F35; }
+    #composer-vibe-pills button[aria-pressed="true"]::before {
+      background: #1A1D21;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, .14), 0 1px 2px rgba(0, 0, 0, .4);
+    }
+  }
+}
